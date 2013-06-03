@@ -1,5 +1,5 @@
-#N canvas 1030 439 728 608 10;
-#N canvas 618 351 1247 660 init_gem__ 0;
+#N canvas 1028 445 728 608 10;
+#N canvas 616 357 1247 660 init_gem__ 0;
 #X msg 211 333 create;
 #X msg 236 454 destroy;
 #X msg 193 380 1;
@@ -124,7 +124,6 @@
 #X restore 192 261 pd speedlim 222;
 #X obj 193 237 change -1;
 #X obj 430 411 pack f f;
-#X obj 382 370 r lb4;
 #X msg 544 328 1920 1080;
 #X connect 0 0 25 0;
 #X connect 1 0 25 0;
@@ -175,7 +174,7 @@
 #X connect 38 4 15 0;
 #X connect 38 5 21 0;
 #X connect 38 6 20 0;
-#X connect 38 7 64 0;
+#X connect 38 7 63 0;
 #X connect 39 0 62 0;
 #X connect 40 0 9 0;
 #X connect 40 1 25 0;
@@ -213,7 +212,6 @@
 #X connect 61 0 60 0;
 #X connect 62 0 11 0;
 #X connect 63 0 62 0;
-#X connect 64 0 62 0;
 #X restore 116 210 pd init_gem__;
 #X obj 70 51 vradio 15 1 0 8 empty empty empty 0 -6 0 8 -262144 -1
 -1 0;
