@@ -1,6 +1,6 @@
-#N canvas 1068 349 501 352 10;
-#X declare -lib Gem -lib iemtab -path src/abs;
-#X obj 15 230 rec_play_egregore ___________;
+#N canvas 1279 152 501 352 10;
+#X declare -lib Gem -lib iemtab -lib pmpd -lib shmem -path src/abs
+-path src/bin -path src/bin_extended;
 #N canvas 696 490 450 300 patch 0;
 #X obj 15 35 src/mouches/mouches mouches 1;
 #X obj 15 55 src/emergence/emergence emergence 2;
@@ -10,8 +10,9 @@
 #X obj 15 135 src/test/test test 6;
 #X restore 15 30 pd patch ____________________;
 #X obj 15 210 render/list_to_render _______;
-#N canvas 889 303 450 300 initialisation 0;
-#X obj 22 17 declare -lib Gem -lib iemtab -path src/abs;
+#N canvas 881 327 450 300 initialisation 0;
+#X obj 22 17 declare -lib Gem -lib iemtab -lib pmpd -lib shmem -path
+src/abs -path src/bin -path src/bin_extended;
 #X restore 16 8 pd initialisation ___________;
 #X obj 15 110 egregore_clock;
 #X obj 15 150 egregore_cpu;
