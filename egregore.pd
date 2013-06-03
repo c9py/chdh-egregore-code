@@ -1,9 +1,9 @@
-#N canvas 624 206 501 352 10;
+#N canvas 561 240 501 352 10;
 #X declare -lib Gem -lib iem_tab -lib pmpd -lib shmem -path src/abs
 -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path src/lib/pmpd
 -path src/lib/rendu_egregore -path src/lib/share_mem -path src/bin_extended
 ;
-#N canvas 696 490 450 300 patch 0;
+#N canvas 318 505 450 300 patch 0;
 #X obj 15 35 src/mouches/mouches mouches 1;
 #X obj 15 55 src/emergence/emergence emergence 2;
 #X obj 15 74 src/fluide/fluide fluide 3;
@@ -11,7 +11,7 @@
 #X obj 15 115 src/chaos/chaos chaos 5;
 #X obj 15 135 src/test/test test 6;
 #X restore 15 30 pd patch ____________________;
-#N canvas 710 532 475 461 initialisation 0;
+#N canvas 715 340 847 560 initialisation 0;
 #X obj 22 17 declare -lib Gem -lib iem_tab -lib pmpd -lib shmem -path
 src/abs -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path
 src/lib/pmpd -path src/lib/rendu_egregore -path src/lib/share_mem -path
@@ -29,12 +29,20 @@ src/bin_extended;
 #X obj 52 359 s lb3;
 #X obj 29 388 s lb4;
 #X obj 238 204 loadbang;
-#X msg 272 276 1;
-#X obj 272 298 s metro;
-#X obj 238 248 t b b;
-#X msg 233 314 dsp 1;
-#X obj 233 336 s pd;
+#X msg 255 285 1;
+#X obj 255 307 s metro;
+#X msg 238 340 dsp 1;
+#X obj 238 362 s pd;
 #X obj 238 226 delay 200;
+#X obj 238 248 t b b b;
+#X obj 380 237 loadbang;
+#X msg 381 259 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
+symbol mouches \; 2-chdh_nom_patch symbol emergence \; 2-chdh_nom_repertoire
+symbol emergence \; 3-chdh_nom_patch symbol fluide \; 3-chdh_nom_repertoire
+symbol fluide \; 4-chdh_nom_patch symbol morphing \; 4-chdh_nom_repertoire
+symbol morphing \; 5-chdh_nom_patch symbol chaos \; 5-chdh_nom_repertoire
+symbol chaos \; 6-chdh_nom_patch symbol test \; 6-chdh_nom_repertoire
+symbol test \;;
 #X connect 1 0 2 0;
 #X connect 2 0 6 0;
 #X connect 4 0 3 0;
@@ -45,12 +53,13 @@ src/bin_extended;
 #X connect 6 3 9 0;
 #X connect 6 4 8 0;
 #X connect 6 5 7 0;
-#X connect 13 0 19 0;
+#X connect 13 0 18 0;
 #X connect 14 0 15 0;
 #X connect 16 0 17 0;
-#X connect 16 1 14 0;
-#X connect 17 0 18 0;
+#X connect 18 0 19 0;
 #X connect 19 0 16 0;
+#X connect 19 1 14 0;
+#X connect 20 0 21 0;
 #X restore 16 8 pd initialisation ___________;
 #X obj 15 110 egregore_clock;
 #X obj 15 150 egregore_cpu;
