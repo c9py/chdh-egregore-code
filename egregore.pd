@@ -1,4 +1,4 @@
-#N canvas 1277 158 501 352 10;
+#N canvas 683 186 501 352 10;
 #X declare -lib Gem -lib iemtab -lib pmpd -lib shmem -path src/abs
 -path src/bin -path src/bin_extended;
 #N canvas 696 490 450 300 patch 0;
