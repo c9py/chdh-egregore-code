@@ -1,4 +1,4 @@
-#N canvas 1279 152 501 352 10;
+#N canvas 1277 158 501 352 10;
 #X declare -lib Gem -lib iemtab -lib pmpd -lib shmem -path src/abs
 -path src/bin -path src/bin_extended;
 #N canvas 696 490 450 300 patch 0;
@@ -9,7 +9,6 @@
 #X obj 15 115 src/chaos/chaos chaos 5;
 #X obj 15 135 src/test/test test 6;
 #X restore 15 30 pd patch ____________________;
-#X obj 15 210 render/list_to_render _______;
 #N canvas 881 327 450 300 initialisation 0;
 #X obj 22 17 declare -lib Gem -lib iemtab -lib pmpd -lib shmem -path
 src/abs -path src/bin -path src/bin_extended;
@@ -21,3 +20,4 @@ src/abs -path src/bin -path src/bin_extended;
 #X obj 15 50 egregore_interface int__ 1 __;
 #X obj 210 10 egregore_gemwin 50;
 #X obj 15 170 egregore_dac;
+#X obj 15 210 src/render/render ___________;

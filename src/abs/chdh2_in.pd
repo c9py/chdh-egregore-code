@@ -1,4 +1,4 @@
-#N canvas 1 107 450 300 10;
+#N canvas 1 113 727 338 10;
 #X obj 39 46 r \$1-on;
 #X obj 171 115 spigot 0;
 #X obj 41 213 outlet;
@@ -9,8 +9,8 @@
 #X obj 265 119 spigot 0;
 #X obj 265 218 outlet;
 #X obj 264 51 r syncro2;
-#X obj 39 73 _rec_play rec_\$1_on;
-#X obj 365 79 _rec_play rec_\$1_data;
+#X obj 39 73 f;
+#X obj 365 79 f;
 #X connect 0 0 10 0;
 #X connect 1 0 3 0;
 #X connect 4 0 1 0;
