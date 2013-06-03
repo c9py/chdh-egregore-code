@@ -171,7 +171,7 @@ void *rendu_egregore_new(void)
 
 void rendu_egregore_setup(void)
 {
-    post("rendu_egregore_setup");
+    post("rendu_egregore : loading external");
     rendu_egregore_class = class_new(gensym("rendu_egregore"), (t_newmethod)rendu_egregore_new, 0,
     	sizeof(t_rendu_egregore), 0, 0);
     class_addmethod(rendu_egregore_class, (t_method)rendu_egregore_update, gensym("update"), A_DEFSYMBOL, A_DEFSYMBOL, A_DEFSYMBOL, A_DEFSYMBOL, 0);
