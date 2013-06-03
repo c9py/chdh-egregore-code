@@ -1,6 +1,6 @@
 #N canvas 683 186 501 352 10;
 #X declare -lib Gem -lib iemtab -lib pmpd -lib shmem -path src/abs
--path src/bin -path src/bin_extended;
+-path src/lib -path src/bin_extended;
 #N canvas 696 490 450 300 patch 0;
 #X obj 15 35 src/mouches/mouches mouches 1;
 #X obj 15 55 src/emergence/emergence emergence 2;
@@ -9,9 +9,9 @@
 #X obj 15 115 src/chaos/chaos chaos 5;
 #X obj 15 135 src/test/test test 6;
 #X restore 15 30 pd patch ____________________;
-#N canvas 881 327 450 300 initialisation 0;
+#N canvas 431 334 450 300 initialisation 0;
 #X obj 22 17 declare -lib Gem -lib iemtab -lib pmpd -lib shmem -path
-src/abs -path src/bin -path src/bin_extended;
+src/abs -path src/lib -path src/bin_extended;
 #X restore 16 8 pd initialisation ___________;
 #X obj 15 110 egregore_clock;
 #X obj 15 150 egregore_cpu;
@@ -21,3 +21,4 @@ src/abs -path src/bin -path src/bin_extended;
 #X obj 210 10 egregore_gemwin 50;
 #X obj 15 170 egregore_dac;
 #X obj 15 210 src/render/render ___________;
+#X obj 53 272 nusmuk-utils/line3;
