@@ -1,5 +1,5 @@
-#N canvas 1191 267 501 352 10;
-#X declare -lib Gem -lib iemtab -lib pmpd -lib shmem -path src/abs
+#N canvas 136 298 501 352 10;
+#X declare -lib Gem -lib iem_tab -lib pmpd -lib shmem -path src/abs
 -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path src/lib/pmpd
 -path src/lib/rendu_egregore -path src/lib/share_mem -path src/bin_extended
 ;
@@ -11,8 +11,8 @@
 #X obj 15 115 src/chaos/chaos chaos 5;
 #X obj 15 135 src/test/test test 6;
 #X restore 15 30 pd patch ____________________;
-#N canvas 1105 689 450 300 initialisation 0;
-#X obj 22 17 declare -lib Gem -lib iemtab -lib pmpd -lib shmem -path
+#N canvas 321 229 450 300 initialisation 0;
+#X obj 22 17 declare -lib Gem -lib iem_tab -lib pmpd -lib shmem -path
 src/abs -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path
 src/lib/pmpd -path src/lib/rendu_egregore -path src/lib/share_mem -path
 src/bin_extended;
