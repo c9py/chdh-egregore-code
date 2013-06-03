@@ -1,0 +1,5 @@
+0': au debut: monter rnd + lop,
+2': entree emergence - baisser rnd_ct,
+3': pour sortir baisser rnd + lop+monter un peu hip,
+4': a la fin juste avant d arreter monter hip,
+5': fin 5min30
