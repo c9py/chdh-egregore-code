@@ -1,6 +1,6 @@
-#N canvas 782 183 1137 704 10;
+#N canvas 778 195 1137 704 10;
 #X declare -path ../lib/share_mem -path ../lib/pmpd -path ../bin_extended
--path iem_tab;
+-path iem_tab -path ../lib/nusmuk-audio -path ../abs;
 #N canvas 74 177 1073 709 creation 0;
 #X obj 207 53 t b b b;
 #X obj 86 -26 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
@@ -415,7 +415,8 @@ centre point -111 33 0 1 \, setL border 0 \, setL border2 0;
 #X obj 216 416 stdout;
 #X obj 70 320 pmpd2d;
 #X obj 167 35 declare -path ../lib/share_mem -path ../lib/pmpd -path
-../bin_extended -path iem_tab;
+../bin_extended -path iem_tab -path ../lib/nusmuk-audio -path ../abs
+;
 #X connect 0 0 93 0;
 #X connect 1 0 0 0;
 #X connect 2 0 0 0;
