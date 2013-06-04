@@ -1,8 +1,8 @@
 SUBDIRS = share_mem pmpd nusmuk-utils nusmuk-audio rendu_egregore
 
-all: $(SUBDIRS)
+.PHONY: all clean
 
-$(SUBDIRS):
-	$(MAKE) -C $@
-
-.PHONY: $(SUBDIRS)
+all clean:
+	for dir in $(SUBDIRS); do \
+		$(MAKE) -C $$dir $@; \
+	done
