@@ -1,5 +1,7 @@
-0': au debut: monter rnd + lop,
-2': entree emergence - baisser rnd_ct,
-3': pour sortir baisser rnd + lop+monter un peu hip,
-4': a la fin juste avant d arreter monter hip,
-5': fin 5min30
+rnd1 : amplitude of movement of 1st group,
+lop1 : amplitude of low frequency movement of 1st group,
+hip1 : stopping the movement of 1st group,
+rnd2 : amplitude of movement of 2nd group,
+lop2 : amplitude of low frequency movement of 2nd group,
+hip2 : stopping the movement of 2nd group,
+rnd_ct : initial random position,
