@@ -1,4 +1,4 @@
-#N canvas 96 78 501 352 10;
+#N canvas 94 84 501 352 10;
 #X declare -lib Gem -lib iem_tab -lib pmpd -lib shmem -path src/abs
 -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path src/lib/pmpd
 -path src/lib/rendu_egregore -path src/lib/share_mem -path src/bin_extended
@@ -75,3 +75,7 @@ symbol test \;;
 #X obj 15 115 src/chaos/chaos chaos 5;
 #X obj 15 135 src/test/test test 6;
 #X restore 15 30 pd instruments_______________;
+#X floatatom 341 254 5 10 50 0 - - -;
+#X msg 343 277 frame \$1;
+#X connect 10 0 11 0;
+#X connect 11 0 6 0;
