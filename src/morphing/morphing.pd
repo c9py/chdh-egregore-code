@@ -1,4 +1,4 @@
-#N canvas 451 141 1064 498 10;
+#N canvas 127 165 1064 498 10;
 #X obj 20 9 route 0 1 2 3 4 5 6 7;
 #N canvas 245 57 1173 667 creation 0;
 #X obj 321 35 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
@@ -982,7 +982,7 @@
 #N canvas 94 22 1240 756 sound 0;
 #X obj 364 490 hip~ 11;
 #X obj 994 284 hip~ 11;
-#X obj 353 -63 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+#X obj 353 -63 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
 1;
 #X floatatom 39 -6 5 0 0 0 - - -;
 #X obj 364 431 sig~;
@@ -1898,7 +1898,7 @@ massesForcesXT tab_forceX-\$1 \, massesForcesYT tab_forceY-\$1;
 #X obj 765 287 hip~ 80;
 #X obj -116 39 s \$0-on_off;
 #X obj 628 136 r \$0-on_off;
-#N canvas 0 22 450 300 D2 0;
+#N canvas 200 221 450 300 D2 0;
 #X obj 169 239 s \$0-msd;
 #X msg 169 199 setDEnv mobile \$1;
 #X obj 169 107 / 127;
@@ -2322,10 +2322,12 @@ massesForcesXT tab_forceX-\$1 \, massesForcesYT tab_forceY-\$1;
 #X obj 627 305 *~ 0.35;
 #X obj 764 306 *~ 0.35;
 #X floatatom 568 132 5 0 0 0 - - -;
-#X obj 556 181 / 90;
+#X obj 550 181 / 90;
 #X obj 415 208 list_to_pdtilde \$1 \$2 2;
 #X obj 628 388 dac_egregore \$1 \$2 2000;
 #X obj -80 93 s data_morphing;
+#X obj 550 134 loadbang;
+#X msg 550 157 127;
 #X connect 0 0 22 0;
 #X connect 0 1 26 0;
 #X connect 0 2 14 0;
@@ -2346,7 +2348,6 @@ massesForcesXT tab_forceX-\$1 \, massesForcesYT tab_forceY-\$1;
 #X connect 6 4 28 0;
 #X connect 6 5 25 0;
 #X connect 6 6 23 0;
-#X connect 6 7 50 0;
 #X connect 7 0 20 0;
 #X connect 7 1 9 0;
 #X connect 7 2 37 0;
@@ -2376,3 +2377,5 @@ massesForcesXT tab_forceX-\$1 \, massesForcesYT tab_forceY-\$1;
 #X connect 49 0 50 0;
 #X connect 50 0 51 1;
 #X connect 52 0 5 0;
+#X connect 54 0 55 0;
+#X connect 55 0 50 0;
