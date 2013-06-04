@@ -3,14 +3,6 @@
 -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path src/lib/pmpd
 -path src/lib/rendu_egregore -path src/lib/share_mem -path src/bin_extended
 ;
-#N canvas 757 186 450 300 patch 0;
-#X obj 15 35 src/mouches/mouches mouches 1;
-#X obj 15 55 src/emergence/emergence emergence 2;
-#X obj 15 74 src/fluide/fluide fluide 3;
-#X obj 15 95 src/morphing/morphing morphing 4;
-#X obj 15 115 src/chaos/chaos chaos 5;
-#X obj 15 135 src/test/test test 6;
-#X restore 15 30 pd patch ____________________;
 #N canvas 1072 495 847 560 initialisation 0;
 #X obj 22 17 declare -lib Gem -lib iem_tab -lib pmpd -lib shmem -path
 src/abs -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path
@@ -61,7 +53,7 @@ symbol test \;;
 #X connect 18 1 13 0;
 #X connect 19 0 20 0;
 #X connect 21 0 3 0;
-#X restore 16 8 pd initialisation ___________;
+#X restore 15 9 pd initialisation ___________;
 #X obj 15 110 egregore_clock;
 #X obj 15 150 egregore_cpu;
 #X obj 15 90 egregore_server nusmuk ______;
@@ -70,3 +62,11 @@ symbol test \;;
 #X obj 210 10 egregore_gemwin 50;
 #X obj 15 170 egregore_dac;
 #X obj 15 210 src/render/render ___________;
+#N canvas 757 186 450 300 instruments_______________ 0;
+#X obj 15 35 src/mouches/mouches mouches 1;
+#X obj 15 55 src/emergence/emergence emergence 2;
+#X obj 15 74 src/fluide/fluide fluide 3;
+#X obj 15 95 src/morphing/morphing morphing 4;
+#X obj 15 115 src/chaos/chaos chaos 5;
+#X obj 15 135 src/test/test test 6;
+#X restore 15 30 pd instruments_______________;
