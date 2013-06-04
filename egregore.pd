@@ -1,4 +1,4 @@
-#N canvas 1269 487 501 352 10;
+#N canvas 67 378 501 352 10;
 #X declare -lib Gem -lib iem_tab -lib pmpd -lib shmem -path src/abs
 -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path src/lib/pmpd
 -path src/lib/rendu_egregore -path src/lib/share_mem -path src/bin_extended
@@ -59,7 +59,6 @@ symbol test \;;
 #X connect 22 0 23 0;
 #X connect 23 0 24 0;
 #X restore 15 9 pd initialisation ___________;
-#X obj 15 110 egregore_clock;
 #X obj 15 150 egregore_cpu;
 #X obj 15 90 egregore_server nusmuk ______;
 #X obj 15 70 egregore_metro ______________;
@@ -77,5 +76,5 @@ symbol test \;;
 #X floatatom 210 3 5 10 50 0 - - -;
 #X msg 209 23 frame \$1;
 #X obj 15 50 egregore_interface local 1 __;
-#X connect 9 0 10 0;
-#X connect 10 0 5 0;
+#X connect 8 0 9 0;
+#X connect 9 0 4 0;
