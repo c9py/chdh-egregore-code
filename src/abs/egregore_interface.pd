@@ -1,4 +1,4 @@
-#N canvas 179 22 940 737 10;
+#N canvas 572 111 940 737 10;
 #X obj -127 -14 cnv 15 800 700 empty empty empty 20 12 0 14 -1 -228856
 0;
 #N canvas 255 563 347 492 save 0;
@@ -448,8 +448,8 @@
 #X connect 18 0 10 7;
 #X coords 0 -1 1 1 600 75 2 100 100;
 #X restore -114 107 pd rot;
-#N canvas 131 498 753 243 nom 0;
-#X obj 100 129 cnv 15 732 2 empty empty empty 0 12 0 25 -228856 -262144
+#N canvas 119 534 753 243 nom 0;
+#X obj 100 129 cnv 2 732 2 empty empty empty 0 12 0 25 -228856 -262144
 0;
 #X symbolatom 341 34 15 0 0 0 - #0-nom_patch -;
 #X obj 218 37 r \$0-nom_patch;
@@ -461,7 +461,7 @@
 #X connect 2 0 4 0;
 #X connect 4 0 5 0;
 #X connect 5 0 3 0;
-#X coords 0 -1 1 1 732 31 2 100 100;
+#X coords 0 -1 1 1 732 32 2 100 100;
 #X restore -114 79 pd nom;
 #N canvas 128 92 819 525 slider 0;
 #N canvas 55 83 808 375 symbol2cnv 0;
@@ -1135,7 +1135,7 @@
 #X restore -114 194 pd slider;
 #N canvas 683 102 256 582 vol 0;
 #X obj 100 102 vsl 75 350 0 127 0 0 empty empty empty 0 -8 0 8 -258113
--1 -1 11041 1;
+-1 -1 10443 1;
 #N canvas 0 50 366 430 vol 0;
 #X obj 118 400 outlet;
 #X obj 19 12 inlet;
@@ -1544,13 +1544,13 @@ s;
 #X obj 424 203 vradio 30 1 0 6 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 100 100 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
+-1 -1 0;
 #X obj 223 100 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
+-1 -1 0;
 #X obj 346 100 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 3;
+-1 -1 0;
 #X obj 468 100 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
+-1 -1 0;
 #X obj 590 100 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 712 100 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
@@ -1793,10 +1793,6 @@ color 1 22 \; 3-chdh_nom_patch_l color 1 22 \; 4-chdh_nom_patch_l color
 #X connect 12 2 1 0;
 #X restore 699 530 pd control;
 #X msg -110 559 rnd1 : amplitude of movement of 1st group \; lop1 :
-amplitude of low frequency movement of 1st group \; hip1 : stopping
-the movement of 1st group \; rnd2 : amplitude of movement of 2nd group
-\; lop2 : amplitude of low frequency movement of 2nd group \; hip2
-: stopping the movement of 2nd group \; rnd_ct : initial random position
-\;;
+amplitude of low frequency movement of 1st group \;;
 #X connect 9 0 12 0;
 #X connect 11 0 7 0;
