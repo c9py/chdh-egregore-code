@@ -1,15 +1,15 @@
-#N canvas 401 258 266 216 10;
+#N canvas 268 311 266 216 10;
 #X declare -path ../lib/share_mem -path ../lib/pmpd -path ../bin_extended
--path iem_tab -path ../lib/nusmuk-audio -path ../abs;
-#N canvas 1 83 450 300 initialisation 0;
-#X obj 18 11 declare -path ../lib/share_mem -path ../lib/pmpd -path
-../bin_extended -path iem_tab -path ../lib/nusmuk-audio -path ../abs
-;
+-lib iem_tab -path ../lib/nusmuk-audio -path ../abs;
+#N canvas 239 129 450 300 initialisation 0;
 #X obj 19 103 s pd;
 #X obj 19 63 loadbang;
 #X msg 19 83 dsp 1;
-#X connect 2 0 3 0;
-#X connect 3 0 1 0;
+#X obj 18 11 declare -path ../lib/share_mem -path ../lib/pmpd -path
+../bin_extended -lib iem_tab -path ../lib/nusmuk-audio -path ../abs
+;
+#X connect 1 0 2 0;
+#X connect 2 0 0 0;
 #X restore 17 24 pd initialisation ______________;
 #N canvas 1 83 450 300 syncro 0;
 #X obj 20 20 r syncro;
