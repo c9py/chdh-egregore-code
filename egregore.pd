@@ -1,13 +1,8 @@
-#N canvas 67 378 501 352 10;
-#X declare -lib Gem -lib iem_tab -lib pmpd -lib shmem -path src/abs
--path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path src/lib/pmpd
--path src/lib/rendu_egregore -path src/lib/share_mem -path src/bin_extended
-;
-#N canvas 414 175 847 560 initialisation 0;
-#X obj 22 17 declare -lib Gem -lib iem_tab -lib pmpd -lib shmem -path
-src/abs -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path
-src/lib/pmpd -path src/lib/rendu_egregore -path src/lib/share_mem -path
-src/bin_extended;
+#N canvas 36 334 501 352 10;
+#X declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
+-path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
+-path src/lib/share_mem -path src/bin_extended;
+#N canvas 489 619 847 560 initialisation 0;
 #X obj 21 191 loadbang;
 #X obj 21 213 delay 100;
 #X obj 21 153 s gemwin;
@@ -39,42 +34,45 @@ symbol test \;;
 #X obj 464 30 r lb4;
 #X msg 464 51 vis 1;
 #X obj 464 71 s pd-egregore_interface.pd;
-#X connect 1 0 2 0;
-#X connect 2 0 5 0;
-#X connect 4 0 21 0;
-#X connect 5 0 11 0;
-#X connect 5 1 10 0;
-#X connect 5 2 9 0;
-#X connect 5 3 8 0;
-#X connect 5 4 7 0;
-#X connect 5 5 6 0;
-#X connect 12 0 17 0;
-#X connect 13 0 14 0;
-#X connect 15 0 16 0;
-#X connect 17 0 18 0;
-#X connect 18 0 15 0;
-#X connect 18 1 13 0;
-#X connect 19 0 20 0;
-#X connect 21 0 3 0;
+#X obj 22 17 declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
+-path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
+-path src/lib/share_mem -path src/bin_extended;
+#X connect 0 0 1 0;
+#X connect 1 0 4 0;
+#X connect 3 0 20 0;
+#X connect 4 0 10 0;
+#X connect 4 1 9 0;
+#X connect 4 2 8 0;
+#X connect 4 3 7 0;
+#X connect 4 4 6 0;
+#X connect 4 5 5 0;
+#X connect 11 0 16 0;
+#X connect 12 0 13 0;
+#X connect 14 0 15 0;
+#X connect 16 0 17 0;
+#X connect 17 0 14 0;
+#X connect 17 1 12 0;
+#X connect 18 0 19 0;
+#X connect 20 0 2 0;
+#X connect 21 0 22 0;
 #X connect 22 0 23 0;
-#X connect 23 0 24 0;
-#X restore 15 9 pd initialisation ___________;
+#X restore 15 49 pd initialisation ___________;
 #X obj 15 150 egregore_cpu;
-#X obj 15 90 egregore_server nusmuk ______;
-#X obj 15 70 egregore_metro ______________;
+#X obj 15 130 egregore_server nusmuk ______;
+#X obj 15 110 egregore_metro ______________;
 #X obj 210 46 egregore_gemwin 50;
 #X obj 15 170 egregore_dac;
 #X obj 15 210 src/render/render ___________;
-#N canvas 757 186 450 300 instruments_______________ 0;
+#N canvas 755 192 450 300 instruments_______________ 0;
 #X obj 15 35 src/mouches/mouches mouches 1;
 #X obj 15 55 src/emergence/emergence emergence 2;
 #X obj 15 74 src/fluide/fluide fluide 3;
 #X obj 15 95 src/morphing/morphing morphing 4;
 #X obj 15 115 src/chaos/chaos chaos 5;
 #X obj 15 135 src/test/test test 6;
-#X restore 15 30 pd instruments_______________;
+#X restore 15 70 pd instruments_______________;
 #X floatatom 210 3 5 10 50 0 - - -;
 #X msg 209 23 frame \$1;
-#X obj 15 50 egregore_interface local 1 __;
+#X obj 15 90 egregore_interface local 1 __;
 #X connect 8 0 9 0;
 #X connect 9 0 4 0;
