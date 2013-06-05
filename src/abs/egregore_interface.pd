@@ -1,7 +1,7 @@
-#N canvas 651 248 1080 754 16;
-#N canvas 257 539 347 492 save 0;
+#N canvas 689 257 1080 754 16;
+#N canvas 255 563 347 492 save 0;
 #X obj 16 34 vradio 15 1 0 6 empty empty empty 0 -6 0 8 -66577 -262144
--262144 0;
+-262144 5;
 #X text 36 32 1;
 #X text 36 48 2;
 #X text 36 64 3;
@@ -92,7 +92,7 @@
 #X connect 11 0 12 0;
 #X connect 15 0 16 0;
 #X connect 16 0 12 0;
-#X restore 653 603 pd save;
+#X restore 653 493 pd save;
 #N canvas 847 245 819 389 rot 0;
 #X obj 100 100 cnv 15 580 85 empty empty empty 20 12 0 14 -191407 -66577
 0;
@@ -429,7 +429,7 @@
 #X connect 8 0 1 6;
 #X connect 9 0 1 7;
 #X coords 0 -1 1 1 580 85 2 100 100;
-#X restore -24 207 pd rot;
+#X restore -24 97 pd rot;
 #N canvas 131 498 753 243 nom 0;
 #X obj 100 100 cnv 15 580 30 empty \$0-titre_inter mouches 20 12 0
 25 -191407 -66577 0;
@@ -442,7 +442,7 @@
 #X connect 4 0 5 0;
 #X connect 5 0 3 0;
 #X coords 0 -1 1 1 580 30 2 100 100;
-#X restore -23 167 pd nom;
+#X restore -23 57 pd nom;
 #N canvas 311 139 819 525 slider 0;
 #X obj 100 100 cnv 15 580 195 empty empty empty 20 12 0 14 -191407
 -66577 0;
@@ -457,7 +457,7 @@
 #X obj 369 106 vsl 30 128 0 127 0 0 empty empty empty 0 -8 0 8 -258699
 -1 -1 0 1;
 #X obj 489 106 vsl 30 128 0 127 0 0 empty empty empty 0 -8 0 8 -233017
--1 -1 0 1;
+-1 -1 12700 1;
 #X obj 547 106 vsl 30 128 0 127 0 0 empty empty empty 0 -8 0 8 -262144
 -1 -1 0 1;
 #X obj 427 106 vsl 30 128 0 127 0 0 empty empty empty 0 -8 0 8 -262144
@@ -1098,10 +1098,10 @@
 #X connect 9 6 6 0;
 #X connect 9 7 7 0;
 #X coords 0 -1 1 1 580 195 2 100 100;
-#X restore -24 296 pd slider;
+#X restore -24 186 pd slider;
 #N canvas 683 102 256 582 vol 0;
 #X obj 100 126 vsl 40 370 0 127 0 0 empty empty empty 0 -8 0 8 -258113
--1 -1 0 1;
+-1 -1 11041 1;
 #N canvas 0 50 366 430 vol 0;
 #X obj 118 400 outlet;
 #X obj 19 12 inlet;
@@ -1129,8 +1129,8 @@
 #X connect 0 0 1 0;
 #X connect 1 0 0 0;
 #X coords 0 -1 1 1 40 399 2 100 100;
-#X restore 755 145 pd vol;
-#N canvas 554 293 941 550 nom 0;
+#X restore 755 35 pd vol;
+#N canvas 457 83 1149 718 nom 0;
 #X obj 100 131 tgl 30 0 empty empty empty 0 -6 0 8 -262144 -1 -1 0
 1;
 #X obj 230 131 tgl 30 0 empty empty empty 0 -6 0 8 -262144 -1 -1 0
@@ -1511,7 +1511,7 @@ s;
 #X obj 100 100 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 231 100 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 357 100 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 484 100 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
@@ -1609,6 +1609,32 @@ color 1 22 \; 3-chdh_nom_patch_l color 1 22 \; 4-chdh_nom_patch_l color
 #X connect 25 0 16 0;
 #X restore 98 175 pd interface_rythm _________________________________________
 ;
+#X obj 681 469 r chdh_post;
+#X obj 896 504 r \$0-nom_patch2;
+#X obj 681 515 route \$1;
+#X obj 816 576 list trim;
+#X obj 758 547 list split 1;
+#X obj 680 488 route interface dump;
+#X obj 778 514 route \$1;
+#X obj 779 662 s \$0-paramettres;
+#N canvas 587 344 450 300 sel_route 0;
+#X obj 280 30 inlet;
+#X obj 43 29 inlet;
+#X obj 52 238 outlet;
+#X obj 42 71 list split 1;
+#X obj 52 184 list;
+#X obj 52 208 list trim;
+#X obj 48 100 select null;
+#X connect 0 0 6 1;
+#X connect 1 0 3 0;
+#X connect 3 0 6 0;
+#X connect 3 1 4 1;
+#X connect 4 0 5 0;
+#X connect 5 0 2 0;
+#X connect 6 0 4 0;
+#X restore 779 605 pd sel_route;
+#X obj 896 537 symbol;
+#X obj 779 634 route paramettre;
 #X connect 0 0 42 0;
 #X connect 1 0 42 1;
 #X connect 2 0 42 2;
@@ -1647,11 +1673,22 @@ color 1 22 \; 3-chdh_nom_patch_l color 1 22 \; 4-chdh_nom_patch_l color
 #X connect 39 0 19 0;
 #X connect 40 0 19 0;
 #X connect 41 0 19 0;
+#X connect 43 0 48 0;
+#X connect 44 0 52 0;
+#X connect 45 1 47 0;
+#X connect 46 0 51 0;
+#X connect 47 1 46 0;
+#X connect 48 0 45 0;
+#X connect 48 1 49 0;
+#X connect 49 0 51 0;
+#X connect 51 0 53 0;
+#X connect 52 0 51 1;
+#X connect 53 0 50 0;
 #X coords 0 -1 1 1 770 61 2 100 100;
-#X restore -23 103 pd nom;
-#X obj 653 656 tgl 15 0 \$1-keyon empty empty 0 -6 0 8 -262144 -1 -1
+#X restore -23 -7 pd nom;
+#X obj 653 546 tgl 15 0 \$1-keyon empty empty 0 -6 0 8 -262144 -1 -1
 0 1;
-#X text 670 651 Key;
+#X text 670 541 Key;
 #N canvas 158 185 622 517 indications 0;
 #X obj 69 228 textfile;
 #X obj 37 62 symbol;
@@ -1685,9 +1722,9 @@ color 1 22 \; 3-chdh_nom_patch_l color 1 22 \; 4-chdh_nom_patch_l color
 #X connect 10 0 7 0;
 #X connect 12 0 11 0;
 #X connect 14 0 5 0;
-#X restore -23 498 pd indications;
-#X obj 5 593 cnv 15 627 170 empty empty empty 20 12 0 14 -233017 -66577
-0;
+#X restore -23 388 pd indications;
+#X obj -27 417 cnv 15 627 170 empty empty empty 20 12 0 14 -233017
+-66577 0;
 #N canvas 452 160 450 300 control 0;
 #X obj 28 33 keyname;
 #X msg 22 109 0;
@@ -1719,9 +1756,12 @@ color 1 22 \; 3-chdh_nom_patch_l color 1 22 \; 4-chdh_nom_patch_l color
 #X connect 12 0 1 0;
 #X connect 12 1 1 0;
 #X connect 12 2 1 0;
-#X restore 653 630 pd control;
-#X msg -20 501 rnd1 : amplitude of movement of 1st group \; lop1 :
-amplitude of low frequency movement of 1st group \;;
-#X obj 756 103 egregore_clock;
+#X restore 653 520 pd control;
+#X msg -20 425 rnd1 : amplitude of movement of 1st group \; lop1 :
+amplitude of low frequency movement of 1st group \; hip1 : stopping
+the movement of 1st group \; rnd2 : amplitude of movement of 2nd group
+\; lop2 : amplitude of low frequency movement of 2nd group \; hip2
+: stopping the movement of 2nd group \; rnd_ct : initial random position
+\;;
 #X connect 8 0 11 0;
 #X connect 10 0 6 0;
