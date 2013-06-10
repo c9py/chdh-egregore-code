@@ -31,12 +31,6 @@ architecture client/serveur
 patch cote serveur:
 -------------------
 
-repository:
-- comment gerer double patch client/serveur?
-
-interface
-- faire patch pour jouer perf distance
-
 architecture client/serveur
 - finir rec parametres
 - faire upload param
