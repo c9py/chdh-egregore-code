@@ -4,10 +4,10 @@ patch cote client:
 ------------------
 
 clean patchs
-- verifier interieur patch
-- faire petit texte pr chaque instrument
-- finir interface graphique
-- faire touches droite - gauche pr sel patch
+nm : - verifier interieur patch
+nm : - faire petit texte pr chaque instrument
+nm : - finir interface graphique
+ch : - faire touches droite - gauche pr sel patch
 
 crossplateforme
 - gerer share_mem
@@ -15,12 +15,12 @@ crossplateforme
 - version de Gem : gemvertexbuffer existe sur la version de pd-extended
 
 optimisation
-- faire sous patch de config
+ch : - faire sous patch de config
 	- qualité graphique (taille de fenettre / fsaa / fps / ...)
 	- qualité physique (nb de points)
-- adaptation auto du fps (calcule du temps de rendu avec realtime et adaptation si trop lent)
-- optimiser emergence
-- optimiser mouche / morphing et le reste des patchs
+ch : - adaptation auto du fps (calcule du temps de rendu avec realtime et adaptation si trop lent)
+ch : - optimiser emergence
+ch : - optimiser mouche / morphing et le reste des patchs
 
 architecture client/serveur
 - faire download parametres
@@ -32,5 +32,5 @@ patch cote serveur:
 -------------------
 
 architecture client/serveur
-- finir rec parametres
-- faire upload param
+ch : - finir rec parametres
+nm : - faire upload param
