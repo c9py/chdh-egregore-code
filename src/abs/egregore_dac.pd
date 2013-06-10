@@ -1,4 +1,4 @@
-#N canvas 377 227 1033 757 10;
+#N canvas 375 233 1033 757 10;
 #X obj 3 50 r lb3;
 #X floatatom 3 120 5 0 166 0 - - all_vol;
 #X floatatom 126 103 5 0 0 1 L - -;
@@ -174,4 +174,4 @@
 #X connect 83 0 44 1;
 #X connect 84 0 86 0;
 #X connect 87 0 1 0;
-#X coords 0 -1 1 1 179 37 1 0 100;
+#X coords 0 -1 1 1 178 37 1 0 100;
