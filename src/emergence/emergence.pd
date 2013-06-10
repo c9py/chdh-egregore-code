@@ -1,7 +1,7 @@
-#N canvas 669 283 417 226 10;
-#X obj 48 108 list_to_pdtilde \$1 \$2 7;
-#X msg 203 109 1.27;
-#X obj 203 87 r lb4;
+#N canvas 127 102 697 320 10;
+#X obj 48 218 list_to_pdtilde \$1 \$2 7;
+#X msg 203 219 1.27;
+#X obj 203 197 r lb4;
 #N canvas 117 218 813 599 pd_tilde_emergence 0;
 #X obj 342 423 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
@@ -118,7 +118,7 @@
 #X connect 27 0 10 1;
 #X connect 28 0 7 2;
 #X connect 29 0 4 0;
-#X restore 49 43 pd pd_tilde_emergence _________;
+#X restore 49 103 pd pd_tilde_emergence _________;
 #N canvas 1 83 547 300 interface 0;
 #X obj 35 16 chdh2_in \$1;
 #N canvas 341 272 686 489 interpol_D 0;
@@ -396,7 +396,7 @@
 #X connect 9 1 6 0;
 #X connect 9 2 4 0;
 #X connect 9 3 5 0;
-#X restore 49 23 pd interface __________________;
+#X restore 49 53 pd interface __________________;
 #N canvas 1 83 450 300 tables 0;
 #X obj 31 62 table tab_oldX-\$2 377;
 #X obj 31 81 table tab_oldY-\$2 377;
@@ -404,6 +404,14 @@
 #X obj 31 119 table tab_posY-\$2-b 377;
 #X obj 31 24 table sqrX-\$2 377;
 #X obj 31 43 table sqrY-\$2 377;
-#X restore 49 63 pd tables _____________________;
+#X restore 49 123 pd tables _____________________;
+#X text 49 29 CONTROL INTERFACE;
+#X text 48 81 ALGORITHM;
+#X text 48 183 PARTICULES POSITIONS;
+#X text 333 51 EMERGENCE - particules interaction;
+#X text 332 69 There is 188 particules. Each particule is connected
+to every other particule with a complex string-damper relation. The
+different parameters changes this string-damper interaction. The main
+algorithm is in another process (pd~) for performance reasons.;
 #X connect 1 0 0 1;
 #X connect 2 0 1 0;
