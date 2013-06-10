@@ -23,9 +23,9 @@ ch : - optimiser emergence
 ch : - optimiser mouche / morphing et le reste des patchs
 
 architecture client/serveur
-- faire download parametres
-	- telecharger les fichiers sequenciellement
-	- faire un buffer
+# - faire download parametres
+# 	- telecharger les fichiers sequenciellement
+#	- faire un buffer
 #	- jouer a partir de fichiers texte
 
 patch cote serveur:
