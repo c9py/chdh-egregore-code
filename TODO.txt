@@ -26,11 +26,11 @@ architecture client/serveur
 - faire download parametres
 	- telecharger les fichiers sequenciellement
 	- faire un buffer
-	- jouer a partir d'un fichier texte
+#	- jouer a partir de fichiers texte
 
 patch cote serveur:
 -------------------
 
 architecture client/serveur
-ch : - finir rec parametres
-nm : - faire upload param
+# ch : - finir rec parametres
+# nm : - faire upload param
