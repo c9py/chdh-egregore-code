@@ -1,0 +1,33 @@
+TODO
+
+patch cote client:
+------------------
+
+clean patchs
+- verifier interieur patch
+- faire petit texte pr chaque instrument
+- finir interface graphique
+- faire touches droite - gauche pr sel patch
+
+crossplateforme
+- gerer share_mem
+- verif dispo objets http
+
+optimisation
+- faire sous patch de config
+
+architecture client/serveur
+- faire download parametres
+
+patch cote serveur:
+-------------------
+
+repository:
+- comment gerer double patch client/serveur?
+
+interface
+- faire patch pour jouer perf distance
+
+architecture client/serveur
+- finir rec parametres
+- faire upload param
