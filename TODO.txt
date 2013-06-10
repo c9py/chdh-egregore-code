@@ -12,6 +12,7 @@ clean patchs
 crossplateforme
 - gerer share_mem
 - verif dispo objets http
+- version de Gem : gemvertexbuffer existe sur la version de pd-extended
 
 optimisation
 - faire sous patch de config
