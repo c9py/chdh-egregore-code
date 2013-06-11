@@ -7,7 +7,7 @@ clean patchs
 nm : - verifier interieur patch
 nm : - faire petit texte pr chaque instrument
 nm : - finir interface graphique
-ch : - faire touches droite - gauche pr sel patch
+# ch : - faire touches droite - gauche pr sel patch
 
 crossplateforme
 - gerer share_mem
