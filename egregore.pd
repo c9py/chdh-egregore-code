@@ -1,4 +1,4 @@
-#N canvas 85 530 735 399 10;
+#N canvas 86 392 735 399 10;
 #X declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
 -path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
 -path src/lib/share_mem -path src/bin_extended;
@@ -72,3 +72,4 @@ symbol chaos \;;
 #X obj 15 70 egregore_interface local 1 __;
 #X obj 15 232 src/live/param_read _________;
 #X obj 15 212 src/live/param_down _________;
+#X obj 15 252 src/live/text_display _______;
