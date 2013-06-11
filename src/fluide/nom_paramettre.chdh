@@ -1,1 +1,1 @@
-list F_image F_imag2 Damp offset_D2 speed_osc amplitude_osc init K_centre     _ rnd_imgX_Y posY_image Rnd_force Rnd_pos_indep split10 sound scale   _ _ _ _ _ _ _ _ 
+list K_img K_img2 D off_D2 spd_osc amp_osc K_init K_centre     _ rnd_img posY_img rnd_f rnd_pos split10 sound _   _ _ _ _ _ _ _ _ 

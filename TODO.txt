@@ -5,9 +5,10 @@ patch cote client:
 
 clean patchs
 nm : - verifier interieur patch
-nm : - faire petit texte pr chaque instrument
 nm : - finir interface graphique
-# ch : - faire touches droite - gauche pr sel patch
+	- deplacer un max de chose dans interface (cpu, ...)?
+	- faire preset defaut pr chaque instrument
+- virer test et remplacer par un instrument qui peut afficher du texte
 
 crossplateforme
 - gerer share_mem
@@ -23,18 +24,19 @@ ch : - optimiser emergence
 ch : - optimiser mouche / morphing et le reste des patchs
 
 architecture client/serveur
-# - faire download parametres
-# 	- telecharger les fichiers sequenciellement
-#	- faire un buffer
-#	- jouer a partir de fichiers texte
+- penser demarrage automatique du download
 
 patch cote serveur:
 -------------------
 
 architecture client/serveur
+<<<<<<< HEAD
 # ch : - finir rec parametres
 # nm : - faire upload param
 
 
-----------------------
-ajout de l'envoie de paramettres de control extern
+general:
+-------------------
+- faire mode d'emploi
+- ajout de l'envoie de paramettres de control extern
+- tester!
