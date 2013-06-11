@@ -1,4 +1,4 @@
-#N canvas 55 86 1012 736 10;
+#N canvas 83 31 1012 736 10;
 #X obj -127 -14 cnv 15 800 700 empty empty egregore 14 12 0 26 -1 -262144
 0;
 #N canvas 255 563 347 492 save 0;
@@ -95,7 +95,7 @@
 #X connect 15 0 16 0;
 #X connect 16 0 12 0;
 #X restore 700 493 pd save;
-#N canvas 331 74 819 389 rot 0;
+#N canvas 302 282 819 389 rot 0;
 #N canvas 55 83 1303 564 symbol2cnv 0;
 #X msg 159 116 label \$1;
 #X msg 309 116 label \$1;
@@ -178,22 +178,6 @@
 #X connect 38 0 29 0;
 #X connect 39 0 28 0;
 #X restore 712 78 pd symbol2cnv;
-#X obj 100 313 cnv 15 120 25 empty \$0-nom_p9_l empty 5 12 0 18 -233017
--66577 0;
-#X obj 166 261 cnv 15 120 25 empty \$0-nom_p10_l empty 5 12 0 18 -233017
--66577 0;
-#X obj 231 313 cnv 15 120 25 empty \$0-nom_p11_l empty 5 12 0 18 -233017
--66577 0;
-#X obj 297 261 cnv 15 120 25 empty \$0-nom_p12_l empty 5 12 0 18 -233017
--66577 0;
-#X obj 362 313 cnv 15 120 25 empty \$0-nom_p13_l empty 5 12 0 18 -233017
--66577 0;
-#X obj 428 261 cnv 15 120 25 empty \$0-nom_p14_l empty 5 12 0 18 -233017
--66577 0;
-#X obj 493 313 cnv 15 120 25 empty \$0-nom_p15_l empty 5 12 0 18 -233017
--66577 0;
-#X obj 560 261 cnv 15 120 25 empty \$0-nom_p16_l empty 5 12 0 18 -233017
--66577 0;
 #X obj 100 100 cnv 15 600 75 empty empty rotary_fader 0 12 0 10 -1
 -191407 0;
 #N canvas 1188 71 1327 764 paramettre_9_16_____________________________________
@@ -403,7 +387,7 @@
 #X obj 184 122 nbx 3 22 0 127 0 0 empty empty empty 0 -8 0 16 -262144
 -1 -1 0 256;
 #X obj 258 122 nbx 3 22 0 127 0 0 empty empty empty 0 -8 0 16 -262144
--1 -1 0 256;
+-1 -1 70 256;
 #X obj 333 122 nbx 3 22 0 127 0 0 empty empty empty 0 -8 0 16 -262144
 -1 -1 0 256;
 #X obj 408 122 nbx 3 22 0 127 0 0 empty empty empty 0 -8 0 16 -262144
@@ -414,38 +398,38 @@
 -1 -1 0 256;
 #X obj 633 122 nbx 3 22 0 127 0 0 empty empty empty 0 -8 0 16 -262144
 -1 -1 0 256;
-#X obj 100 155 cnv 15 74 20 empty \$0-nom_p9_l empty 5 9 0 14 -233017
--66577 0;
-#X obj 176 155 cnv 15 73 20 empty \$0-nom_p10_l empty 5 9 0 14 -233017
--66577 0;
-#X obj 251 155 cnv 15 73 20 empty \$0-nom_p11_l empty 5 9 0 14 -233017
--66577 0;
-#X obj 401 155 cnv 15 73 20 empty \$0-nom_p13_l empty 5 9 0 14 -233017
--66577 0;
-#X obj 476 155 cnv 15 73 20 empty \$0-nom_p14_l empty 5 9 0 14 -233017
--66577 0;
-#X obj 551 155 cnv 15 73 20 empty \$0-nom_p15_l empty 5 9 0 14 -233017
--66577 0;
-#X obj 626 155 cnv 15 74 20 empty \$0-nom_p16_l empty 5 9 0 14 -233017
--66577 0;
-#X obj 326 155 cnv 15 73 20 empty \$0-nom_p12_l empty 5 9 0 14 -233017
--66577 0;
-#X connect 10 0 11 0;
-#X connect 10 1 12 0;
-#X connect 10 2 13 0;
-#X connect 10 3 14 0;
-#X connect 10 4 15 0;
-#X connect 10 5 16 0;
-#X connect 10 6 17 0;
-#X connect 10 7 18 0;
-#X connect 11 0 10 0;
-#X connect 12 0 10 1;
-#X connect 13 0 10 2;
-#X connect 14 0 10 3;
-#X connect 15 0 10 4;
-#X connect 16 0 10 5;
-#X connect 17 0 10 6;
-#X connect 18 0 10 7;
+#X obj 100 155 cnv 15 74 20 empty \$0-nom_p9_l empty 5 9 0 14 -66577
+-228856 0;
+#X obj 176 155 cnv 15 73 20 empty \$0-nom_p10_l rnd_img 5 9 0 14 -66577
+-228856 0;
+#X obj 251 155 cnv 15 73 20 empty \$0-nom_p11_l posY_img 5 9 0 14 -66577
+-228856 0;
+#X obj 401 155 cnv 15 73 20 empty \$0-nom_p13_l rnd_pos 5 9 0 14 -66577
+-228856 0;
+#X obj 476 155 cnv 15 73 20 empty \$0-nom_p14_l split10 5 9 0 14 -66577
+-228856 0;
+#X obj 551 155 cnv 15 73 20 empty \$0-nom_p15_l sound 5 9 0 14 -66577
+-228856 0;
+#X obj 626 155 cnv 15 74 20 empty \$0-nom_p16_l empty 5 9 0 14 -66577
+-228856 0;
+#X obj 326 155 cnv 15 73 20 empty \$0-nom_p12_l rnd_f 5 9 0 14 -66577
+-228856 0;
+#X connect 2 0 3 0;
+#X connect 2 1 4 0;
+#X connect 2 2 5 0;
+#X connect 2 3 6 0;
+#X connect 2 4 7 0;
+#X connect 2 5 8 0;
+#X connect 2 6 9 0;
+#X connect 2 7 10 0;
+#X connect 3 0 2 0;
+#X connect 4 0 2 1;
+#X connect 5 0 2 2;
+#X connect 6 0 2 3;
+#X connect 7 0 2 4;
+#X connect 8 0 2 5;
+#X connect 9 0 2 6;
+#X connect 10 0 2 7;
 #X coords 0 -1 1 1 600 75 2 100 100;
 #X restore -113 152 pd rot;
 #N canvas 119 534 753 243 nom 0;
@@ -456,7 +440,7 @@
 #X obj 520 64 s \$0-titre_inter;
 #X obj 293 65 list prepend label;
 #X obj 437 64 list trim;
-#X obj 100 100 cnv 15 732 30 empty \$0-titre_inter mouches 0 12 0 25
+#X obj 100 100 cnv 15 732 30 empty \$0-titre_inter fluide 0 12 0 25
 -1 -262144 0;
 #X connect 2 0 4 0;
 #X connect 4 0 5 0;
@@ -546,20 +530,6 @@
 #X connect 39 0 31 0;
 #X connect 39 1 7 0;
 #X restore 722 248 pd symbol2cnv;
-#X obj 152 462 cnv 15 120 25 empty \$0-nom_p2_l lop1 5 12 0 18 -233017
--66577 0;
-#X obj 208 434 cnv 15 120 25 empty \$0-nom_p3_l hip1 5 12 0 18 -233017
--66577 0;
-#X obj 381 449 cnv 15 120 25 empty \$0-nom_p5_l lop2 5 12 0 18 -233017
--66577 0;
-#X obj 449 477 cnv 15 120 25 empty \$0-nom_p6_l hip2 5 12 0 18 -233017
--66577 0;
-#X obj 505 449 cnv 15 120 25 empty \$0-nom_p7_l rnd_ct 5 12 0 18 -233017
--66577 0;
-#X obj 573 477 cnv 15 120 25 empty \$0-nom_p8_l empty 5 12 0 18 -233017
--66577 0;
-#X obj 84 434 cnv 15 120 25 empty \$0-nom_p1_l rnd1 5 12 0 18 -233017
--66577 0;
 #X obj 100 100 cnv 15 600 302 empty empty fader 0 12 0 10 -1 -191407
 0;
 #X obj 100 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -191407
@@ -567,17 +537,17 @@
 #X obj 175 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
 -1 -1 0 1;
 #X obj 250 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -233017
--1 -1 0 1;
+-1 -1 25500 1;
 #X obj 325 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
 -1 -1 0 1;
-#X obj 400 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -258699
+#X obj 400 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -191407
 -1 -1 0 1;
 #X obj 550 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -233017
 -1 -1 25500 1;
 #X obj 625 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
 -1 -1 0 1;
 #X obj 475 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
--1 -1 0 1;
+-1 -1 6024 1;
 #N canvas 87 299 1192 764 paramettre_1_8 0;
 #X obj 16 721 outlet;
 #X obj 19 12 inlet;
@@ -1099,43 +1069,43 @@
 #X connect 74 0 73 0;
 #X restore 179 72 pd paramettre_1_8 \$1 _______________________________________
 ;
-#X obj 100 382 cnv 15 74 20 empty \$0-nom_p1_l rnd1 5 9 0 14 -233017
--66577 0;
-#X obj 176 382 cnv 15 73 20 empty \$0-nom_p2_l lop1 5 9 0 14 -233017
--66577 0;
-#X obj 251 382 cnv 15 73 20 empty \$0-nom_p3_l hip1 5 9 0 14 -233017
--66577 0;
-#X obj 401 382 cnv 15 73 20 empty \$0-nom_p5_l lop2 5 9 0 14 -233017
--66577 0;
-#X obj 476 382 cnv 15 73 20 empty \$0-nom_p6_l hip2 5 9 0 14 -233017
--66577 0;
-#X obj 551 382 cnv 15 73 20 empty \$0-nom_p7_l rnd_ct 5 9 0 14 -233017
--66577 0;
-#X obj 626 382 cnv 15 74 20 empty \$0-nom_p8_l empty 5 9 0 14 -233017
--66577 0;
-#X obj 326 382 cnv 15 73 20 empty \$0-nom_p4_l rnd2 5 9 0 14 -233017
--66577 0;
-#X connect 9 0 17 0;
-#X connect 10 0 17 1;
-#X connect 11 0 17 2;
-#X connect 12 0 17 3;
-#X connect 13 0 17 4;
-#X connect 14 0 17 6;
-#X connect 15 0 17 7;
-#X connect 16 0 17 5;
-#X connect 17 0 9 0;
-#X connect 17 1 10 0;
-#X connect 17 2 11 0;
-#X connect 17 3 12 0;
-#X connect 17 4 13 0;
-#X connect 17 5 16 0;
-#X connect 17 6 14 0;
-#X connect 17 7 15 0;
+#X obj 100 382 cnv 15 74 20 empty \$0-nom_p1_l K_img 5 9 0 14 -66577
+-228856 0;
+#X obj 176 382 cnv 15 73 20 empty \$0-nom_p2_l K_img2 5 9 0 14 -66577
+-228856 0;
+#X obj 251 382 cnv 15 73 20 empty \$0-nom_p3_l D 5 9 0 14 -66577 -228856
+0;
+#X obj 401 382 cnv 15 73 20 empty \$0-nom_p5_l spd_osc 5 9 0 14 -66577
+-228856 0;
+#X obj 476 382 cnv 15 73 20 empty \$0-nom_p6_l amp_osc 5 9 0 14 -66577
+-228856 0;
+#X obj 551 382 cnv 15 73 20 empty \$0-nom_p7_l K_init 5 9 0 14 -66577
+-228856 0;
+#X obj 626 382 cnv 15 74 20 empty \$0-nom_p8_l K_centre 5 9 0 14 -66577
+-228856 0;
+#X obj 326 382 cnv 15 73 20 empty \$0-nom_p4_l off_D2 5 9 0 14 -66577
+-228856 0;
+#X connect 2 0 10 0;
+#X connect 3 0 10 1;
+#X connect 4 0 10 2;
+#X connect 5 0 10 3;
+#X connect 6 0 10 4;
+#X connect 7 0 10 6;
+#X connect 8 0 10 7;
+#X connect 9 0 10 5;
+#X connect 10 0 2 0;
+#X connect 10 1 3 0;
+#X connect 10 2 4 0;
+#X connect 10 3 5 0;
+#X connect 10 4 6 0;
+#X connect 10 5 9 0;
+#X connect 10 6 7 0;
+#X connect 10 7 8 0;
 #X coords 0 -1 1 1 600 302 2 100 100;
 #X restore -113 234 pd slider;
 #N canvas 683 102 256 582 vol 0;
-#X obj 100 102 vsl 75 350 0 127 0 0 empty empty empty 0 -8 0 8 -258113
--1 -1 10443 1;
+#X obj 100 102 vsl 75 350 0 127 0 0 empty empty empty 0 -8 0 8 -191407
+-1 -1 9343 1;
 #N canvas 0 50 366 430 vol 0;
 #X obj 118 400 outlet;
 #X obj 19 12 inlet;
@@ -1159,17 +1129,17 @@
 #X connect 9 0 4 0;
 #X connect 10 0 9 0;
 #X restore 9 531 pd vol;
-#X obj 100 456 cnv 15 75 20 empty empty volume 5 9 0 14 -233017 -66577
+#X obj 100 456 cnv 15 75 20 empty empty volume 5 9 0 14 -66577 -228856
 0;
 #X connect 0 0 1 0;
 #X connect 1 0 0 0;
 #X coords 0 -1 1 1 75 377 2 100 100;
 #X restore 544 160 pd vol;
-#N canvas 55 22 1149 718 nom 0;
+#N canvas 55 22 1149 718 nom 1;
 #X obj 100 100 cnv 15 732 85 empty empty instrument_selection 0 12
 0 10 -1 -191407 0;
-#X obj 100 155 tgl 30 0 empty empty empty 0 -6 0 8 -258113 -1 -1 0
-1;
+#X obj 100 155 tgl 30 0 empty empty empty 0 -6 0 8 -262144 -1 -166441
+0 1;
 #X obj 223 155 tgl 30 0 empty empty empty 0 -6 0 8 -258113 -1 -1 0
 1;
 #X obj 345 155 tgl 30 0 empty empty empty 0 -6 0 8 -258113 -1 -1 0
@@ -1544,25 +1514,25 @@ s;
 #X connect 18 15 17 0;
 #X restore 47 53 pd on_off ----------;
 #X obj 431 296 vradio 30 1 0 6 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 2;
 #X obj 100 124 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 2;
 #X obj 223 124 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 345 124 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 2;
 #X obj 467 124 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 589 124 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 711 124 hradio 30 1 0 4 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 101 124 cnv 15 120 30 empty 1-chdh_nom_patch_l mouches 5 14
-0 18 -258699 -262144 0;
+0 18 -166441 -1 0;
 #X obj 223 124 cnv 15 120 30 empty 2-chdh_nom_patch_l emergence 5 14
 0 18 -166441 -1 0;
 #X obj 345 124 cnv 15 120 30 empty 3-chdh_nom_patch_l fluide 5 14 0
-18 -166441 -1 0;
+18 -258699 -262144 0;
 #X obj 467 124 cnv 15 120 30 empty 4-chdh_nom_patch_l morphing 5 14
 0 18 -166441 -1 0;
 #X obj 589 124 cnv 15 120 30 empty 5-chdh_nom_patch_l chaos 5 14 0
@@ -1722,6 +1692,19 @@ color 1 22 \; 3-chdh_nom_patch_l color 1 22 \; 4-chdh_nom_patch_l color
 #X msg 577 313 0;
 #X floatatom 652 334 5 0 0 0 - - -;
 #X msg 655 372 color \$1 0;
+#X msg 42 296 color 0 1;
+#N canvas 176 369 450 300 colors 0;
+#X obj 69 42 inlet;
+#X obj 69 151 outlet;
+#X obj 69 73 sel 1 0;
+#X msg 69 99 color 13 13;
+#X msg 88 127 color 0 0;
+#X connect 0 0 2 0;
+#X connect 2 0 3 0;
+#X connect 2 1 4 0;
+#X connect 3 0 1 0;
+#X connect 4 0 1 0;
+#X restore 73 317 pd colors;
 #X connect 1 0 42 0;
 #X connect 2 0 42 1;
 #X connect 3 0 42 2;
@@ -1779,19 +1762,20 @@ color 1 22 \; 3-chdh_nom_patch_l color 1 22 \; 4-chdh_nom_patch_l color
 #X connect 60 0 20 0;
 #X connect 61 0 62 0;
 #X connect 62 0 35 0;
+#X connect 63 0 1 0;
 #X coords 0 -1 1 1 732 85 2 100 100;
 #X restore -113 23 pd nom;
 #N canvas 331 74 819 389 rot 0;
 #X obj 100 100 cnv 15 732 140 empty empty help 0 12 0 10 -1 -191407
 0;
-#X obj 100 124 cnv 15 100 15 empty \$0-comment-ligne0 rnd1_:_amplitude_of_movement_of_1st_group
+#X obj 100 124 cnv 15 100 15 empty \$0-comment-ligne0 K_img_:_rigidity_with_image_1
 0 8 0 10 -1 -191407 0;
-#X obj 100 138 cnv 15 100 15 empty \$0-comment-ligne1 empty 0 8 0 10
--1 -191407 0;
-#X obj 100 153 cnv 15 100 15 empty \$0-comment-ligne2 empty 0 8 0 10
--1 -191407 0;
-#X obj 100 167 cnv 15 100 15 empty \$0-comment-ligne3 empty 0 8 0 10
--1 -191407 0;
+#X obj 100 138 cnv 15 100 15 empty \$0-comment-ligne1 K_img2_:_rigidity_with_image_2
+0 8 0 10 -1 -191407 0;
+#X obj 100 153 cnv 15 100 15 empty \$0-comment-ligne2 D_:_damping 0
+8 0 10 -1 -191407 0;
+#X obj 100 167 cnv 15 100 15 empty \$0-comment-ligne3 off_D2_:_damping_offset
+0 8 0 10 -1 -191407 0;
 #N canvas 302 155 622 517 indications 0;
 #X obj 318 70 r \$0-comment;
 #X obj 318 101 route set add;
@@ -1820,26 +1804,26 @@ color 1 22 \; 3-chdh_nom_patch_l color 1 22 \; 4-chdh_nom_patch_l color
 #X connect 9 0 10 0;
 #X connect 10 0 11 0;
 #X restore 97 323 pd indications;
-#X obj 100 181 cnv 15 100 15 empty \$0-comment-ligne4 empty 0 8 0 10
--1 -191407 0;
-#X obj 100 195 cnv 15 100 15 empty \$0-comment-ligne5 empty 0 8 0 10
--1 -191407 0;
-#X obj 100 210 cnv 15 100 15 empty \$0-comment-ligne6 empty 0 8 0 10
--1 -191407 0;
-#X obj 100 224 cnv 15 100 15 empty \$0-comment-ligne7 empty 0 8 0 10
--1 -191407 0;
-#X obj 441 124 cnv 15 100 15 empty \$0-comment-ligne8 empty 0 8 0 10
--1 -191407 0;
-#X obj 441 139 cnv 15 100 15 empty \$0-comment-ligne9 empty 0 8 0 10
--1 -191407 0;
-#X obj 441 153 cnv 15 100 15 empty \$0-comment-ligne10 empty 0 8 0
-10 -1 -191407 0;
-#X obj 441 167 cnv 15 100 15 empty \$0-comment-ligne11 empty 0 8 0
-10 -1 -191407 0;
-#X obj 441 181 cnv 15 100 15 empty \$0-comment-ligne12 empty 0 8 0
-10 -1 -191407 0;
-#X obj 441 196 cnv 15 100 15 empty \$0-comment-ligne13 empty 0 8 0
-10 -1 -191407 0;
+#X obj 100 181 cnv 15 100 15 empty \$0-comment-ligne4 spd_osc_:_oscillator_movement_speed
+0 8 0 10 -1 -191407 0;
+#X obj 100 195 cnv 15 100 15 empty \$0-comment-ligne5 amp_osc_:_oscillator_movement_amplitude
+0 8 0 10 -1 -191407 0;
+#X obj 100 210 cnv 15 100 15 empty \$0-comment-ligne6 K_init_:_rigidity_with_other_patch_positions
+0 8 0 10 -1 -191407 0;
+#X obj 100 224 cnv 15 100 15 empty \$0-comment-ligne7 K_centre_:_rogidity_with_centre
+0 8 0 10 -1 -191407 0;
+#X obj 441 124 cnv 15 100 15 empty \$0-comment-ligne8 rnd_img_:_random_position_of_image
+0 8 0 10 -1 -191407 0;
+#X obj 441 139 cnv 15 100 15 empty \$0-comment-ligne9 posY_img_:_vertical_position_of_image
+0 8 0 10 -1 -191407 0;
+#X obj 441 153 cnv 15 100 15 empty \$0-comment-ligne10 rnd_f_:_random_forces
+0 8 0 10 -1 -191407 0;
+#X obj 441 167 cnv 15 100 15 empty \$0-comment-ligne11 rnd_pos_:_random_positions
+0 8 0 10 -1 -191407 0;
+#X obj 441 181 cnv 15 100 15 empty \$0-comment-ligne12 split10_:_separation_in_10_groups
+0 8 0 10 -1 -191407 0;
+#X obj 441 196 cnv 15 100 15 empty \$0-comment-ligne13 sound_:_change_the_sound_synthesis_engine
+0 8 0 10 -1 -191407 0;
 #X obj 441 210 cnv 15 100 15 empty \$0-comment-ligne14 empty 0 8 0
 10 -1 -191407 0;
 #X obj 441 225 cnv 15 100 15 empty \$0-comment-ligne15 empty 0 8 0
