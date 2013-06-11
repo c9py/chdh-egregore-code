@@ -1,4 +1,4 @@
-#N canvas 16 632 735 399 10;
+#N canvas 85 530 735 399 10;
 #X declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
 -path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
 -path src/lib/share_mem -path src/bin_extended;
@@ -59,7 +59,7 @@ symbol chaos \;;
 #X obj 15 130 egregore_cpu;
 #X obj 15 110 egregore_server nusmuk ______;
 #X obj 15 90 egregore_metro ______________;
-#X obj 210 46 egregore_gemwin 50;
+#X obj 198 30 egregore_gemwin 50;
 #X obj 15 151 egregore_dac;
 #X obj 15 192 src/render/render ___________;
 #N canvas 749 210 450 300 instruments_______________ 0;
@@ -69,10 +69,6 @@ symbol chaos \;;
 #X obj 15 95 src/morphing/morphing morphing 4;
 #X obj 15 115 src/chaos/chaos chaos 5;
 #X restore 15 50 pd instruments_______________;
-#X floatatom 210 3 5 10 50 0 - - -;
-#X msg 210 23 frame \$1;
 #X obj 15 70 egregore_interface local 1 __;
 #X obj 15 232 src/live/param_read _________;
 #X obj 15 212 src/live/param_down _________;
-#X connect 8 0 9 0;
-#X connect 9 0 4 0;

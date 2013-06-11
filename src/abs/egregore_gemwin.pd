@@ -1,4 +1,4 @@
-#N canvas 606 231 811 432 10;
+#N canvas 604 237 811 432 10;
 #N canvas 411 169 1475 666 init_gem__ 0;
 #X msg 221 333 create;
 #X msg 236 454 destroy;
@@ -284,7 +284,7 @@
 ;
 #X obj 35 325 inlet;
 #X obj 419 18 tgl 50 0 start_stop start_stop_ext empty 0 -6 0 8 -258699
--1 -1 1 1;
+-1 -1 0 1;
 #N canvas 205 89 589 314 destroy 0;
 #X obj 103 104 gemkeyname;
 #X obj 103 133 sel Escape;
@@ -445,4 +445,4 @@
 #X connect 36 0 0 3;
 #X connect 47 0 48 0;
 #X connect 48 0 45 0;
-#X coords 0 0 1 1 500 300 1 0 0;
+#X coords 0 0 1 1 500 300 2 0 0;
