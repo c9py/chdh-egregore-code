@@ -1,8 +1,8 @@
-#N canvas 22 621 735 399 10;
+#N canvas 16 632 735 399 10;
 #X declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
 -path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
 -path src/lib/share_mem -path src/bin_extended;
-#N canvas 482 495 847 560 initialisation 0;
+#N canvas 478 495 847 560 initialisation 0;
 #X obj 21 191 loadbang;
 #X obj 21 213 delay 100;
 #X obj 21 153 s gemwin;
@@ -21,13 +21,6 @@
 #X obj 238 362 s pd;
 #X obj 238 226 delay 200;
 #X obj 238 248 t b b b;
-#X msg 386 245 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
-symbol mouches \; 2-chdh_nom_patch symbol emergence \; 2-chdh_nom_repertoire
-symbol emergence \; 3-chdh_nom_patch symbol fluide \; 3-chdh_nom_repertoire
-symbol fluide \; 4-chdh_nom_patch symbol morphing \; 4-chdh_nom_repertoire
-symbol morphing \; 5-chdh_nom_patch symbol chaos \; 5-chdh_nom_repertoire
-symbol chaos \; 6-chdh_nom_patch symbol test \; 6-chdh_nom_repertoire
-symbol test \;;
 #X msg 20 132 perspec -1 1 -1 1 4 150 \, view 0 0 4 \, dimen 800 600
 ;
 #X obj 464 30 r lb4;
@@ -37,9 +30,15 @@ symbol test \;;
 -path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
 -path src/lib/share_mem -path src/bin_extended;
 #X obj 385 211 r lb3;
+#X msg 386 245 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
+symbol mouches \; 2-chdh_nom_patch symbol emergence \; 2-chdh_nom_repertoire
+symbol emergence \; 3-chdh_nom_patch symbol fluide \; 3-chdh_nom_repertoire
+symbol fluide \; 4-chdh_nom_patch symbol morphing \; 4-chdh_nom_repertoire
+symbol morphing \; 5-chdh_nom_patch symbol chaos \; 5-chdh_nom_repertoire
+symbol chaos \;;
 #X connect 0 0 1 0;
 #X connect 1 0 4 0;
-#X connect 3 0 19 0;
+#X connect 3 0 18 0;
 #X connect 4 0 10 0;
 #X connect 4 1 9 0;
 #X connect 4 2 8 0;
@@ -52,10 +51,10 @@ symbol test \;;
 #X connect 16 0 17 0;
 #X connect 17 0 14 0;
 #X connect 17 1 12 0;
-#X connect 19 0 2 0;
+#X connect 18 0 2 0;
+#X connect 19 0 20 0;
 #X connect 20 0 21 0;
-#X connect 21 0 22 0;
-#X connect 24 0 18 0;
+#X connect 23 0 24 0;
 #X restore 15 29 pd initialisation ___________;
 #X obj 15 130 egregore_cpu;
 #X obj 15 110 egregore_server nusmuk ______;
@@ -63,13 +62,12 @@ symbol test \;;
 #X obj 210 46 egregore_gemwin 50;
 #X obj 15 151 egregore_dac;
 #X obj 15 192 src/render/render ___________;
-#N canvas 755 192 450 300 instruments_______________ 0;
+#N canvas 749 210 450 300 instruments_______________ 0;
 #X obj 15 35 src/mouches/mouches mouches 1;
 #X obj 15 55 src/emergence/emergence emergence 2;
 #X obj 15 74 src/fluide/fluide fluide 3;
 #X obj 15 95 src/morphing/morphing morphing 4;
 #X obj 15 115 src/chaos/chaos chaos 5;
-#X obj 15 135 src/test/test test 6;
 #X restore 15 50 pd instruments_______________;
 #X floatatom 210 3 5 10 50 0 - - -;
 #X msg 210 23 frame \$1;

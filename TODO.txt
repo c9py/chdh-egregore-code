@@ -9,6 +9,7 @@ nm : - finir interface graphique
 	- deplacer un max de chose dans interface (cpu, ...)?
 	- faire preset defaut pr chaque instrument
 - virer test et remplacer par un instrument qui peut afficher du texte
+ch - cleaner render
 
 crossplateforme
 - gerer share_mem
@@ -30,7 +31,6 @@ patch cote serveur:
 -------------------
 
 architecture client/serveur
-<<<<<<< HEAD
 # ch : - finir rec parametres
 # nm : - faire upload param
 
@@ -40,3 +40,4 @@ general:
 - faire mode d'emploi
 - ajout de l'envoie de paramettres de control extern
 - tester!
+# ch : - suprimer l'instrument test
