@@ -8,6 +8,7 @@ nm : - verifier interieur patch
 nm : - finir interface graphique
 	- deplacer un max de chose dans interface (cpu, ...)?
 	- faire preset defaut pr chaque instrument
+- virer test et remplacer par un instrument qui peut afficher du texte
 
 crossplateforme
 - gerer share_mem
