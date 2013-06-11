@@ -1,4 +1,4 @@
-#N canvas 24 662 501 352 10;
+#N canvas 22 621 735 399 10;
 #X declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
 -path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
 -path src/lib/share_mem -path src/bin_extended;
