@@ -9,7 +9,7 @@ nm : - finir interface graphique
 	- deplacer un max de chose dans interface (cpu, ...)?
 	- faire preset defaut pr chaque instrument
 - creer un instrument caché affichant du text
-ch - cleaner render
+# ch - cleaner render
 
 crossplateforme
 - gerer share_mem
@@ -18,9 +18,9 @@ crossplateforme
 
 optimisation
 ch : - faire sous patch de config
-	- qualité graphique (taille de fenettre / fsaa / fps / ...)
+# 	- qualité graphique (taille de fenettre / fsaa / fps / ...)
 	- qualité physique (nb de points)
-ch : - adaptation auto du fps (calcule du temps de rendu avec realtime et adaptation si trop lent)
+# ch : - adaptation auto du fps (calcule du temps de rendu avec realtime et adaptation si trop lent)
 ch : - optimiser emergence
 ch : - optimiser mouche / morphing et le reste des patchs
 
