@@ -34,3 +34,7 @@ patch cote serveur:
 architecture client/serveur
 # ch : - finir rec parametres
 # nm : - faire upload param
+
+
+----------------------
+ajout de l'envoie de paramettres de control extern
