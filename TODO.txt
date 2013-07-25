@@ -15,6 +15,7 @@ crossplateforme
 - gerer share_mem
 - verif dispo objets http
 - version de Gem : gemvertexbuffer existe sur la version de pd-extended
+- pd~
 
 optimisation
 ch : - faire sous patch de config
