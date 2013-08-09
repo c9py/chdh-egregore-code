@@ -10,6 +10,7 @@ nm : - finir interface graphique
 	- faire preset defaut pr chaque instrument
 - creer un instrument caché affichant du text
 # ch - cleaner render
+ch : il manque src/abs/test.png
 
 crossplateforme
 - gerer share_mem
