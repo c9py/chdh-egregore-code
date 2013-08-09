@@ -43,3 +43,13 @@ general:
 - ajout de l'envoie de paramettres de control extern
 - tester!
 # ch : - suprimer l'instrument test
+
+faire une application mac:
+-------------------
+- ouvrir le patch egregore.pd, le selectionner puis faire "faire une application ˆ partir du dossier"
+- explications:
+http://developer.apple.com/library/mac/documentation/General/Conceptual/MOSXAppProgrammingGuide/BuildTimeConfiguration/BuildTimeConfiguration.html#//apple_ref/doc/uid/TP40010543-CH8-SW2
+- faire une icone transparente avec pic2icon
+- remplacer l'icone pd.icns
+- faire un dmg avec dmgcreator
+http://margopowell.wordpress.com/2012/04/25/using-dmgcreator-to-package-air-apps-on-mac/
