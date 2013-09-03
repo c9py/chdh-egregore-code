@@ -40,6 +40,7 @@ architecture client/serveur
 general:
 -------------------
 - faire mode d'emploi
+- faire qq presets de base?
 - ajout de l'envoie de paramettres de control extern
 - tester!
 # ch : - suprimer l'instrument test
