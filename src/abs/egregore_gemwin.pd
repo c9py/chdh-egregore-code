@@ -1,4 +1,4 @@
-#N canvas 96 167 811 432 10;
+#N canvas 94 172 811 432 10;
 #N canvas 411 169 1475 666 init_gem__ 0;
 #X msg 221 333 create;
 #X msg 236 454 destroy;
@@ -103,7 +103,7 @@
 #X msg 40 185 1000 \$1;
 #X obj 40 307 i;
 #X obj 40 268 min 50;
-#X floatatom 58 350 5 0 0 0 - - -;
+#X floatatom 58 350 5 0 0 0 - - -, f 5;
 #X obj 40 325 change -1;
 #X obj 40 288 max 1;
 #X obj 40 229 env- 50;
@@ -284,7 +284,7 @@
 ;
 #X obj 35 325 inlet;
 #X obj 251 234 tgl 50 0 start_stop start_stop_ext empty 0 -6 0 8 -258699
--1 -1 1 1;
+-1 -1 0 1;
 #N canvas 205 89 589 314 destroy 0;
 #X obj 103 104 gemkeyname;
 #X obj 103 133 sel Escape;
@@ -435,7 +435,7 @@
 #X connect 8 0 2 0;
 #X connect 8 0 3 0;
 #X restore 613 19 pd GPU_optimisation;
-#X obj 248 180 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
+#X obj 248 180 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X obj 268 180 cnv 15 50 12 empty empty test_audio 0 7 0 14 -262144
 -1 0;
@@ -458,21 +458,23 @@
 #X connect 4 0 6 0;
 #X connect 5 0 4 0;
 #X restore 247 313 pd mire;
-#N canvas 1 95 450 300 test_sound 0;
+#N canvas 50 100 450 300 test_sound 0;
 #X obj 44 225 throw~ dac1;
 #X obj 243 225 throw~ dac2;
-#X obj 88 134 osc~ 220;
 #X obj 87 159 *~ 0;
 #X obj 102 18 inlet;
 #X obj 110 47 * 0.1;
-#X connect 2 0 3 0;
-#X connect 3 0 0 0;
-#X connect 3 0 1 0;
-#X connect 4 0 5 0;
-#X connect 5 0 3 1;
+#X obj 88 134 osc~ 440;
+#X connect 2 0 0 0;
+#X connect 2 0 1 0;
+#X connect 3 0 4 0;
+#X connect 4 0 2 1;
+#X connect 5 0 2 0;
 #X restore 268 339 pd test_sound;
 #X obj 311 268 cnv 15 50 12 empty empty start_egregore 0 7 0 14 -262144
 -1 0;
+#X obj 534 167 r lb0;
+#X msg 536 193 0;
 #X connect 1 0 0 1;
 #X connect 3 0 0 0;
 #X connect 5 0 4 0;
@@ -483,4 +485,7 @@
 #X connect 47 0 44 0;
 #X connect 49 0 54 0;
 #X connect 51 0 53 0;
+#X connect 56 0 57 0;
+#X connect 57 0 49 0;
+#X connect 57 0 51 0;
 #X coords 0 0 1 1 500 300 2 0 0;
