@@ -1,4 +1,4 @@
-#N canvas 268 311 266 216 10;
+#N canvas 266 344 266 216 10;
 #X declare -path ../lib/share_mem -path ../lib/pmpd -path ../bin_extended
 -lib iem_tab -path ../lib/nusmuk-audio -path ../abs;
 #N canvas 239 129 450 300 initialisation 0;
@@ -11,7 +11,7 @@
 #X connect 1 0 2 0;
 #X connect 2 0 0 0;
 #X restore 17 24 pd initialisation ______________;
-#N canvas 1 83 450 300 syncro 0;
+#N canvas 50 88 450 300 syncro 0;
 #X obj 20 20 r syncro;
 #N canvas 514 508 340 453 gestion_table 0;
 #X msg -6 36 0.5;
@@ -269,7 +269,7 @@
 #X connect 8 0 6 0;
 #X connect 9 0 7 0;
 #X restore 17 106 pd K_D_non_linear_table ________;
-#N canvas 286 130 1377 776 sound_particules 0;
+#N canvas 616 174 1377 776 sound_particules 0;
 #X obj 0 0 sound_part2 \$0 \$2 0;
 #X obj 400 400 sound_part2 \$0 \$2 20;
 #X obj 560 560 sound_part2 \$0 \$2 28;
@@ -317,6 +317,18 @@
 #X obj 880 880 sound_part2 \$0 \$2 44;
 #X obj 900 900 sound_part2 \$0 \$2 45;
 #X obj 921 920 sound_part2 \$0 \$2 46;
+#X obj 561 216 switch~;
+#X obj 561 195 change -1;
+#X obj 599 144 delay 100;
+#X msg 599 168 0;
+#X msg 561 171 1;
+#X obj 561 112 r syncro;
+#X connect 48 0 47 0;
+#X connect 49 0 50 0;
+#X connect 50 0 48 0;
+#X connect 51 0 48 0;
+#X connect 52 0 51 0;
+#X connect 52 0 49 0;
 #X restore 17 126 pd sound_particules ____________;
 #N canvas 213 561 385 281 sound 0;
 #X obj 36 27 catch~ \$0-catch-1;
