@@ -1,4 +1,4 @@
-#N canvas 257 58 803 747 10;
+#N canvas 255 82 804 748 10;
 #X declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
 -path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
 -path src/lib/share_mem -path src/bin_extended;
@@ -1123,7 +1123,158 @@
 #X connect 1 0 0 0;
 #X coords 0 -1 1 1 75 376 2 100 100;
 #X restore 572 168 pd vol;
-#N canvas 123 82 1149 718 nom 0;
+#N canvas 331 74 819 389 rot 0;
+#X obj 100 100 cnv 15 732 140 empty empty help 0 12 0 10 -1 -191407
+0;
+#X obj 100 124 cnv 15 100 15 empty \$0-comment-ligne0 rnd1_:_amplitude_of_movement_of_1st_group
+0 8 0 10 -1 -191407 0;
+#X obj 100 138 cnv 15 100 15 empty \$0-comment-ligne1 empty 0 8 0 10
+-1 -191407 0;
+#X obj 100 153 cnv 15 100 15 empty \$0-comment-ligne2 empty 0 8 0 10
+-1 -191407 0;
+#X obj 100 167 cnv 15 100 15 empty \$0-comment-ligne3 empty 0 8 0 10
+-1 -191407 0;
+#N canvas 302 155 622 517 indications 0;
+#X obj 318 70 r \$0-comment;
+#X obj 318 101 route set add;
+#X obj 355 195 f;
+#X obj 384 196 + 1;
+#X msg 318 134 0;
+#X obj 355 134 t b a;
+#X obj 355 242 pack f \$0 s;
+#X msg 355 271 \; \$2-comment-ligne\$1 label \$3;
+#X obj 418 210 symbol;
+#X obj 126 200 _until 16;
+#X obj 126 236 pack f \$0;
+#X msg 126 268 \; \$2-comment-ligne\$1 label;
+#X connect 0 0 1 0;
+#X connect 1 0 4 0;
+#X connect 1 0 9 0;
+#X connect 1 1 5 0;
+#X connect 2 0 3 0;
+#X connect 2 0 6 0;
+#X connect 3 0 2 1;
+#X connect 4 0 2 1;
+#X connect 5 0 2 0;
+#X connect 5 1 8 0;
+#X connect 6 0 7 0;
+#X connect 8 0 6 2;
+#X connect 9 0 10 0;
+#X connect 10 0 11 0;
+#X restore 97 323 pd indications;
+#X obj 100 181 cnv 15 100 15 empty \$0-comment-ligne4 empty 0 8 0 10
+-1 -191407 0;
+#X obj 100 195 cnv 15 100 15 empty \$0-comment-ligne5 empty 0 8 0 10
+-1 -191407 0;
+#X obj 100 210 cnv 15 100 15 empty \$0-comment-ligne6 empty 0 8 0 10
+-1 -191407 0;
+#X obj 100 224 cnv 15 100 15 empty \$0-comment-ligne7 empty 0 8 0 10
+-1 -191407 0;
+#X obj 441 124 cnv 15 100 15 empty \$0-comment-ligne8 empty 0 8 0 10
+-1 -191407 0;
+#X obj 441 139 cnv 15 100 15 empty \$0-comment-ligne9 empty 0 8 0 10
+-1 -191407 0;
+#X obj 441 153 cnv 15 100 15 empty \$0-comment-ligne10 empty 0 8 0
+10 -1 -191407 0;
+#X obj 441 167 cnv 15 100 15 empty \$0-comment-ligne11 empty 0 8 0
+10 -1 -191407 0;
+#X obj 441 181 cnv 15 100 15 empty \$0-comment-ligne12 empty 0 8 0
+10 -1 -191407 0;
+#X obj 441 196 cnv 15 100 15 empty \$0-comment-ligne13 empty 0 8 0
+10 -1 -191407 0;
+#X obj 441 210 cnv 15 100 15 empty \$0-comment-ligne14 empty 0 8 0
+10 -1 -191407 0;
+#X obj 441 225 cnv 15 100 15 empty \$0-comment-ligne15 empty 0 8 0
+10 -1 -191407 0;
+#X coords 0 -1 1 1 732 140 2 100 100;
+#X restore -112 551 pd rot;
+#X obj -114 150 cnv 2 760 2 empty empty empty 0 12 0 25 -228856 -262144
+0;
+#N canvas 122 426 916 243 nom 0;
+#X symbolatom 341 34 15 0 0 0 - #0-nom_patch -, f 15;
+#X obj 218 37 r \$0-nom_patch;
+#X obj 520 64 s \$0-titre_inter;
+#X obj 293 65 list prepend label;
+#X obj 437 64 list trim;
+#X obj 100 100 cnv 15 760 30 empty \$0-titre_inter mouches 0 12 0 25
+-1 -262144 0;
+#X connect 1 0 3 0;
+#X connect 3 0 4 0;
+#X connect 4 0 2 0;
+#X coords 0 -1 1 1 760 30 2 100 100;
+#X restore -114 121 pd nom;
+#N canvas 474 218 752 457 engine 0;
+#N canvas 344 149 847 560 initialisation 0;
+#X obj 21 191 loadbang;
+#X obj 21 213 delay 100;
+#X obj 21 153 s gemwin;
+#X obj 22 106 loadbang;
+#X obj 21 235 t b b b b b b;
+#X obj 97 260 s lb;
+#X obj 85 289 s lb0;
+#X obj 73 310 s lb1;
+#X obj 62 337 s lb2;
+#X obj 52 359 s lb3;
+#X obj 29 388 s lb4;
+#X obj 238 204 loadbang;
+#X msg 255 285 1;
+#X obj 255 307 s metro;
+#X msg 238 340 dsp 1;
+#X obj 238 362 s pd;
+#X obj 238 226 delay 200;
+#X obj 238 248 t b b b;
+#X msg 20 132 perspec -1 1 -1 1 4 150 \, view 0 0 4 \, dimen 800 600
+;
+#X obj 22 17 declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
+-path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
+-path src/lib/share_mem -path src/bin_extended;
+#X obj 385 211 r lb3;
+#X msg 386 245 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
+symbol mouches \; 2-chdh_nom_patch symbol emergence \; 2-chdh_nom_repertoire
+symbol emergence \; 3-chdh_nom_patch symbol fluide \; 3-chdh_nom_repertoire
+symbol fluide \; 4-chdh_nom_patch symbol morphing \; 4-chdh_nom_repertoire
+symbol morphing \; 5-chdh_nom_patch symbol chaos \; 5-chdh_nom_repertoire
+symbol chaos \;;
+#X obj 115 181 r reset_extern;
+#X connect 0 0 1 0;
+#X connect 1 0 4 0;
+#X connect 3 0 18 0;
+#X connect 4 0 10 0;
+#X connect 4 1 9 0;
+#X connect 4 2 8 0;
+#X connect 4 3 7 0;
+#X connect 4 4 6 0;
+#X connect 4 5 5 0;
+#X connect 11 0 16 0;
+#X connect 12 0 13 0;
+#X connect 14 0 15 0;
+#X connect 16 0 17 0;
+#X connect 17 0 14 0;
+#X connect 17 1 12 0;
+#X connect 18 0 2 0;
+#X connect 20 0 21 0;
+#X connect 22 0 1 0;
+#X restore 25 99 pd initialisation ___________;
+#X obj 25 160 egregore_server nusmuk ______;
+#X obj 25 140 egregore_metro ______________;
+#X obj 208 100 egregore_gemwin 50;
+#X obj 25 180 egregore_dac;
+#X obj 25 221 src/render/render ___________;
+#N canvas 747 215 450 300 instruments_______________ 0;
+#X obj 15 35 src/mouches/mouches mouches 1;
+#X obj 15 55 src/emergence/emergence emergence 2;
+#X obj 15 74 src/fluide/fluide fluide 3;
+#X obj 15 95 src/morphing/morphing morphing 4;
+#X obj 15 115 src/chaos/chaos chaos 5;
+#X restore 25 120 pd instruments_______________;
+#X obj 25 261 src/live/param_read _________;
+#X obj 25 241 src/live/param_down _________;
+#X obj 25 281 src/live/text_display _______;
+#X obj 50 50 cnv 15 100 20 empty empty engine 10 10 0 14 -262144 -66577
+0;
+#X coords 0 -1 1 1 100 20 1 50 50;
+#X restore 40 -11 pd engine;
+#N canvas 121 87 1149 718 nom 0;
 #X obj 100 100 cnv 15 760 85 empty empty instrument_selection 0 12
 0 10 -1 -191407 0;
 #X obj 100 155 tgl 30 0 empty empty empty 0 -6 0 8 -262144 -262144
@@ -1607,7 +1758,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X restore 879 303 pd sel_touches;
 #X obj 577 287 r lb4;
 #X msg 577 313 0;
-#X floatatom 652 334 5 0 0 0 - - -;
+#X floatatom 652 334 5 0 0 0 - - -, f 5;
 #X msg 42 296 color 0 0;
 #N canvas 611 411 708 297 colors 0;
 #X obj 69 42 inlet;
@@ -1738,155 +1889,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X connect 53 0 44 0;
 #X connect 59 0 26 0;
 #X coords 0 -1 1 1 760 85 2 100 100;
-#X restore -113 21 pd nom;
-#N canvas 331 74 819 389 rot 0;
-#X obj 100 100 cnv 15 732 140 empty empty help 0 12 0 10 -1 -191407
-0;
-#X obj 100 124 cnv 15 100 15 empty \$0-comment-ligne0 rnd1_:_amplitude_of_movement_of_1st_group
-0 8 0 10 -1 -191407 0;
-#X obj 100 138 cnv 15 100 15 empty \$0-comment-ligne1 empty 0 8 0 10
--1 -191407 0;
-#X obj 100 153 cnv 15 100 15 empty \$0-comment-ligne2 empty 0 8 0 10
--1 -191407 0;
-#X obj 100 167 cnv 15 100 15 empty \$0-comment-ligne3 empty 0 8 0 10
--1 -191407 0;
-#N canvas 302 155 622 517 indications 0;
-#X obj 318 70 r \$0-comment;
-#X obj 318 101 route set add;
-#X obj 355 195 f;
-#X obj 384 196 + 1;
-#X msg 318 134 0;
-#X obj 355 134 t b a;
-#X obj 355 242 pack f \$0 s;
-#X msg 355 271 \; \$2-comment-ligne\$1 label \$3;
-#X obj 418 210 symbol;
-#X obj 126 200 _until 16;
-#X obj 126 236 pack f \$0;
-#X msg 126 268 \; \$2-comment-ligne\$1 label;
-#X connect 0 0 1 0;
-#X connect 1 0 4 0;
-#X connect 1 0 9 0;
-#X connect 1 1 5 0;
-#X connect 2 0 3 0;
-#X connect 2 0 6 0;
-#X connect 3 0 2 1;
-#X connect 4 0 2 1;
-#X connect 5 0 2 0;
-#X connect 5 1 8 0;
-#X connect 6 0 7 0;
-#X connect 8 0 6 2;
-#X connect 9 0 10 0;
-#X connect 10 0 11 0;
-#X restore 97 323 pd indications;
-#X obj 100 181 cnv 15 100 15 empty \$0-comment-ligne4 empty 0 8 0 10
--1 -191407 0;
-#X obj 100 195 cnv 15 100 15 empty \$0-comment-ligne5 empty 0 8 0 10
--1 -191407 0;
-#X obj 100 210 cnv 15 100 15 empty \$0-comment-ligne6 empty 0 8 0 10
--1 -191407 0;
-#X obj 100 224 cnv 15 100 15 empty \$0-comment-ligne7 empty 0 8 0 10
--1 -191407 0;
-#X obj 441 124 cnv 15 100 15 empty \$0-comment-ligne8 empty 0 8 0 10
--1 -191407 0;
-#X obj 441 139 cnv 15 100 15 empty \$0-comment-ligne9 empty 0 8 0 10
--1 -191407 0;
-#X obj 441 153 cnv 15 100 15 empty \$0-comment-ligne10 empty 0 8 0
-10 -1 -191407 0;
-#X obj 441 167 cnv 15 100 15 empty \$0-comment-ligne11 empty 0 8 0
-10 -1 -191407 0;
-#X obj 441 181 cnv 15 100 15 empty \$0-comment-ligne12 empty 0 8 0
-10 -1 -191407 0;
-#X obj 441 196 cnv 15 100 15 empty \$0-comment-ligne13 empty 0 8 0
-10 -1 -191407 0;
-#X obj 441 210 cnv 15 100 15 empty \$0-comment-ligne14 empty 0 8 0
-10 -1 -191407 0;
-#X obj 441 225 cnv 15 100 15 empty \$0-comment-ligne15 empty 0 8 0
-10 -1 -191407 0;
-#X coords 0 -1 1 1 732 140 2 100 100;
-#X restore -112 551 pd rot;
-#X obj -114 150 cnv 2 760 2 empty empty empty 0 12 0 25 -228856 -262144
-0;
-#N canvas 122 426 916 243 nom 0;
-#X symbolatom 341 34 15 0 0 0 - #0-nom_patch -;
-#X obj 218 37 r \$0-nom_patch;
-#X obj 520 64 s \$0-titre_inter;
-#X obj 293 65 list prepend label;
-#X obj 437 64 list trim;
-#X obj 100 100 cnv 15 760 30 empty \$0-titre_inter mouches 0 12 0 25
--1 -262144 0;
-#X connect 1 0 3 0;
-#X connect 3 0 4 0;
-#X connect 4 0 2 0;
-#X coords 0 -1 1 1 760 30 2 100 100;
-#X restore -114 121 pd nom;
-#N canvas 484 193 752 457 engine 0;
-#N canvas 344 149 847 560 initialisation 0;
-#X obj 21 191 loadbang;
-#X obj 21 213 delay 100;
-#X obj 21 153 s gemwin;
-#X obj 22 106 loadbang;
-#X obj 21 235 t b b b b b b;
-#X obj 97 260 s lb;
-#X obj 85 289 s lb0;
-#X obj 73 310 s lb1;
-#X obj 62 337 s lb2;
-#X obj 52 359 s lb3;
-#X obj 29 388 s lb4;
-#X obj 238 204 loadbang;
-#X msg 255 285 1;
-#X obj 255 307 s metro;
-#X msg 238 340 dsp 1;
-#X obj 238 362 s pd;
-#X obj 238 226 delay 200;
-#X obj 238 248 t b b b;
-#X msg 20 132 perspec -1 1 -1 1 4 150 \, view 0 0 4 \, dimen 800 600
-;
-#X obj 22 17 declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
--path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
--path src/lib/share_mem -path src/bin_extended;
-#X obj 385 211 r lb3;
-#X msg 386 245 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
-symbol mouches \; 2-chdh_nom_patch symbol emergence \; 2-chdh_nom_repertoire
-symbol emergence \; 3-chdh_nom_patch symbol fluide \; 3-chdh_nom_repertoire
-symbol fluide \; 4-chdh_nom_patch symbol morphing \; 4-chdh_nom_repertoire
-symbol morphing \; 5-chdh_nom_patch symbol chaos \; 5-chdh_nom_repertoire
-symbol chaos \;;
-#X obj 115 181 r reset_extern;
-#X connect 0 0 1 0;
-#X connect 1 0 4 0;
-#X connect 3 0 18 0;
-#X connect 4 0 10 0;
-#X connect 4 1 9 0;
-#X connect 4 2 8 0;
-#X connect 4 3 7 0;
-#X connect 4 4 6 0;
-#X connect 4 5 5 0;
-#X connect 11 0 16 0;
-#X connect 12 0 13 0;
-#X connect 14 0 15 0;
-#X connect 16 0 17 0;
-#X connect 17 0 14 0;
-#X connect 17 1 12 0;
-#X connect 18 0 2 0;
-#X connect 20 0 21 0;
-#X connect 22 0 1 0;
-#X restore 25 39 pd initialisation ___________;
-#X obj 25 120 egregore_server nusmuk ______;
-#X obj 25 100 egregore_metro ______________;
-#X obj 208 40 egregore_gemwin 50;
-#X obj 25 161 egregore_dac;
-#X obj 25 202 src/render/render ___________;
-#N canvas 747 215 450 300 instruments_______________ 0;
-#X obj 15 35 src/mouches/mouches mouches 1;
-#X obj 15 55 src/emergence/emergence emergence 2;
-#X obj 15 74 src/fluide/fluide fluide 3;
-#X obj 15 95 src/morphing/morphing morphing 4;
-#X obj 15 115 src/chaos/chaos chaos 5;
-#X restore 25 60 pd instruments_______________;
-#X obj 25 242 src/live/param_read _________;
-#X obj 25 222 src/live/param_down _________;
-#X obj 25 262 src/live/text_display _______;
-#X restore 66 1 pd engine;
+#X restore -114 26 pd nom;
 #N canvas 462 66 558 406 cpu 0;
 #X obj 26 114 cputime;
 #X obj 26 69 metro 1000;
@@ -1913,7 +1916,7 @@ symbol chaos \;;
 #X obj 100 100 cnv 15 120 54 empty empty empty 20 12 0 14 -1 -66577
 0;
 #X obj 161 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 34 256;
+-1 -228856 0 256;
 #X obj 161 128 nbx 3 22 0 127 0 0 empty empty FPS -48 10 0 16 -228856
 -1 -228856 0 256;
 #X connect 0 0 5 0;
@@ -1943,4 +1946,4 @@ symbol chaos \;;
 #X connect 20 0 11 1;
 #X connect 21 0 17 1;
 #X coords 0 -1 1 1 120 54 2 100 100;
-#X restore 530 -13 pd cpu;
+#X restore 529 -8 pd cpu;
