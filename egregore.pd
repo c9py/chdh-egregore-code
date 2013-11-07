@@ -1,7 +1,8 @@
-#N canvas 255 82 804 748 10;
-#X declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
--path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
--path src/lib/share_mem -path src/bin_extended;
+#N canvas 473 87 804 748 10;
+#X declare -path src/lib/Gem -lib Gem -lib iem_tab -path src/abs -path
+src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path src/lib/pmpd
+-path src/lib/rendu_egregore -path src/lib/share_mem -lib src/lib/iem_tab/iem_tab
+-path src/lib/gemvertexbuffer;
 #X obj -127 -16 cnv 15 800 740 empty empty egregore 14 12 0 26 -1 -262144
 0;
 #N canvas 255 563 347 492 save 0;
@@ -1191,7 +1192,7 @@
 #X obj -114 150 cnv 2 760 2 empty empty empty 0 12 0 25 -228856 -262144
 0;
 #N canvas 122 426 916 243 nom 0;
-#X symbolatom 341 34 15 0 0 0 - #0-nom_patch -;
+#X symbolatom 341 34 15 0 0 0 - #0-nom_patch -, f 15;
 #X obj 218 37 r \$0-nom_patch;
 #X obj 520 64 s \$0-titre_inter;
 #X obj 293 65 list prepend label;
@@ -1203,8 +1204,8 @@
 #X connect 4 0 2 0;
 #X coords 0 -1 1 1 760 30 2 100 100;
 #X restore -114 121 pd nom;
-#N canvas 32 124 752 457 engine 0;
-#N canvas 344 149 847 560 initialisation 0;
+#N canvas 387 342 752 457 engine 0;
+#N canvas 278 519 847 560 initialisation 0;
 #X obj 21 191 loadbang;
 #X obj 21 213 delay 100;
 #X obj 21 153 s gemwin;
@@ -1225,9 +1226,6 @@
 #X obj 238 248 t b b b;
 #X msg 20 132 perspec -1 1 -1 1 4 150 \, view 0 0 4 \, dimen 800 600
 ;
-#X obj 22 17 declare -lib Gem -lib iem_tab -path src/abs -path src/lib/nusmuk-audio
--path src/lib/nusmuk-utils -path src/lib/pmpd -path src/lib/rendu_egregore
--path src/lib/share_mem -path src/bin_extended;
 #X obj 385 211 r lb3;
 #X msg 386 245 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
 symbol mouches \; 2-chdh_nom_patch symbol emergence \; 2-chdh_nom_repertoire
@@ -1236,6 +1234,10 @@ symbol fluide \; 4-chdh_nom_patch symbol morphing \; 4-chdh_nom_repertoire
 symbol morphing \; 5-chdh_nom_patch symbol chaos \; 5-chdh_nom_repertoire
 symbol chaos \;;
 #X obj 115 181 r reset_extern;
+#X obj 22 17 declare -path src/lib/Gem -lib Gem -lib iem_tab -path
+src/abs -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path
+src/lib/pmpd -path src/lib/rendu_egregore -path src/lib/share_mem -lib
+src/lib/iem_tab/iem_tab -path src/lib/gemvertexbuffer;
 #X connect 0 0 1 0;
 #X connect 1 0 4 0;
 #X connect 3 0 18 0;
@@ -1252,8 +1254,8 @@ symbol chaos \;;
 #X connect 17 0 14 0;
 #X connect 17 1 12 0;
 #X connect 18 0 2 0;
-#X connect 20 0 21 0;
-#X connect 22 0 1 0;
+#X connect 19 0 20 0;
+#X connect 21 0 1 0;
 #X restore 25 99 pd initialisation ___________;
 #X obj 25 160 egregore_server nusmuk ______;
 #X obj 25 140 egregore_metro ______________;
@@ -1285,13 +1287,13 @@ symbol chaos \;;
 118 101 47 100 97 116 97 46 116 120 116 32 72 84 84 80 47 49 46 48
 13 10 72 111 115 116 58 32 119 119 119 46 110 105 109 111 110 46 111
 114 103 13 10 13 10;
-#X floatatom 145 353 5 0 0 0 - - -;
-#X symbolatom 89 512 10 0 0 0 - - -;
+#X floatatom 145 353 5 0 0 0 - - -, f 5;
+#X symbolatom 89 512 10 0 0 0 - - -, f 10;
 #X obj 89 490 prepend set;
-#X symbolatom 155 470 50 0 0 0 - - -;
+#X symbolatom 155 470 50 0 0 0 - - -, f 50;
 #X obj 155 448 prepend set;
 #X obj 89 396 route reason Date Content-Length Content-Type;
-#X floatatom 222 428 5 0 0 0 - - -;
+#X floatatom 222 428 5 0 0 0 - - -, f 5;
 #X text 187 351 The right outlet is the status code.;
 #X text 93 375 The middle outlet is the status header as name/value
 pairs;
@@ -1826,7 +1828,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X restore 879 303 pd sel_touches;
 #X obj 577 287 r lb4;
 #X msg 577 313 0;
-#X floatatom 652 334 5 0 0 0 - - -;
+#X floatatom 652 334 5 0 0 0 - - -, f 5;
 #X msg 42 296 color 0 0;
 #N canvas 611 411 708 297 colors 0;
 #X obj 69 42 inlet;
@@ -1984,7 +1986,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 100 100 cnv 15 120 54 empty empty empty 20 12 0 14 -1 -66577
 0;
 #X obj 161 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 47 256;
+-1 -228856 30 256;
 #X obj 161 128 nbx 3 22 0 127 0 0 empty empty FPS -48 10 0 16 -228856
 -1 -228856 0 256;
 #X connect 0 0 5 0;
