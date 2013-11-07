@@ -1,5 +1,5 @@
-PD_DIR = /home/chnry/pd/pd
-GEM_DIR = /home/chnry/pd/Gem
+PD_DIR = /home/u32/pd
+GEM_DIR = /home/u32/gem
 
 # build flags
 
