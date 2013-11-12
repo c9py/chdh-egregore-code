@@ -1,7 +1,8 @@
 #N canvas 469 97 804 748 10;
-#X declare -path lib/Gem -lib Gem -lib iem_tab -path abs -path lib/nusmuk-audio
+#X declare -path lib/Gem -lib Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
-lib/share_mem -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer;
+lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
+;
 #X obj -127 -16 cnv 15 800 740 empty empty egregore 14 12 0 26 -1 -262144
 0;
 #N canvas 255 563 347 492 save 0;
@@ -1191,7 +1192,7 @@ lib/share_mem -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer;
 #X obj -114 150 cnv 2 760 2 empty empty empty 0 12 0 25 -228856 -262144
 0;
 #N canvas 122 426 916 243 nom 0;
-#X symbolatom 341 34 15 0 0 0 - #0-nom_patch -;
+#X symbolatom 341 34 15 0 0 0 - #0-nom_patch -, f 15;
 #X obj 218 37 r \$0-nom_patch;
 #X obj 520 64 s \$0-titre_inter;
 #X obj 293 65 list prepend label;
@@ -1233,10 +1234,10 @@ symbol fluide \; 4-chdh_nom_patch symbol morphing \; 4-chdh_nom_repertoire
 symbol morphing \; 5-chdh_nom_patch symbol chaos \; 5-chdh_nom_repertoire
 symbol chaos \;;
 #X obj 115 181 r reset_extern;
-#X obj 22 17 declare -path lib/Gem -lib Gem -lib iem_tab -path abs
--path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path
-lib/rendu_egregore -path lib/share_mem -lib lib/iem_tab/iem_tab -path
-lib/gemvertexbuffer;
+#X obj 22 17 declare -path lib/Gem -lib Gem -path abs -path lib/nusmuk-audio
+-path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
+lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
+;
 #X connect 0 0 1 0;
 #X connect 1 0 4 0;
 #X connect 3 0 18 0;
@@ -1282,13 +1283,13 @@ lib/gemvertexbuffer;
 118 101 47 100 97 116 97 46 116 120 116 32 72 84 84 80 47 49 46 48
 13 10 72 111 115 116 58 32 119 119 119 46 110 105 109 111 110 46 111
 114 103 13 10 13 10;
-#X floatatom 145 353 5 0 0 0 - - -;
-#X symbolatom 89 512 10 0 0 0 - - -;
+#X floatatom 145 353 5 0 0 0 - - -, f 5;
+#X symbolatom 89 512 10 0 0 0 - - -, f 10;
 #X obj 89 490 prepend set;
-#X symbolatom 155 470 50 0 0 0 - - -;
+#X symbolatom 155 470 50 0 0 0 - - -, f 50;
 #X obj 155 448 prepend set;
 #X obj 89 396 route reason Date Content-Length Content-Type;
-#X floatatom 222 428 5 0 0 0 - - -;
+#X floatatom 222 428 5 0 0 0 - - -, f 5;
 #X text 187 351 The right outlet is the status code.;
 #X text 93 375 The middle outlet is the status header as name/value
 pairs;
@@ -1827,7 +1828,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X restore 879 303 pd sel_touches;
 #X obj 577 287 r lb4;
 #X msg 577 313 0;
-#X floatatom 652 334 5 0 0 0 - - -;
+#X floatatom 652 334 5 0 0 0 - - -, f 5;
 #X msg 42 296 color 0 0;
 #N canvas 611 411 708 297 colors 0;
 #X obj 69 42 inlet;
@@ -1985,7 +1986,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 100 100 cnv 15 120 54 empty empty empty 20 12 0 14 -1 -66577
 0;
 #X obj 161 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 39 256;
+-1 -228856 44 256;
 #X obj 161 128 nbx 3 22 0 127 0 0 empty empty FPS -48 10 0 16 -228856
 -1 -228856 0 256;
 #X connect 0 0 5 0;
