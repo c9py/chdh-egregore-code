@@ -13,13 +13,12 @@ clean patchs
 - verifier preset defaut pr chaque instrument (nm)
 --> faire une liste de 3 presets par patch
 - creer un instrument cache affichant du text
-- ajouter annotations parametres pr emrgence
 
 crossplateforme
 - probleme de la version de gem sous 12.04
 
 optimisation
-- optimiser emergence (ch)
+- faire adaptation ˆ la puissance
 - optimiser mouche / morphing et le reste des patchs (ch)
 --> attention apparemment sous osx pd 0.45-3 prend 20% de cpu de moins (pr emergence) que Pd-extended 0.43-4
 architecture client/serveur
