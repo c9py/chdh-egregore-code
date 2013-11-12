@@ -1,5 +1,5 @@
-#N canvas 171 141 811 432 10;
-#N canvas 0 44 1241 666 init_gem__ 0;
+#N canvas 408 306 974 570 10;
+#N canvas 50 82 1241 666 init_gem__ 0;
 #X msg 221 333 create;
 #X msg 236 454 destroy;
 #X msg 193 380 1;
@@ -102,7 +102,7 @@
 #X msg 40 185 1000 \$1;
 #X obj 40 307 i;
 #X obj 40 268 min 50;
-#X floatatom 58 350 5 0 0 0 - - -;
+#X floatatom 58 350 5 0 0 0 - - -, f 5;
 #X obj 40 325 change -1;
 #X obj 40 288 max 1;
 #X obj 40 229 env- 50;
@@ -322,7 +322,7 @@
 #X connect 93 11 48 0;
 #X connect 93 12 49 0;
 #X connect 93 13 94 0;
-#X restore 15 116 pd init_gem__;
+#X restore 15 254 pd init_gem__;
 #N canvas 205 89 589 314 destroy 0;
 #X obj 103 104 gemkeyname;
 #X obj 103 133 sel Escape;
@@ -375,28 +375,28 @@
 #X connect 20 0 22 0;
 #X connect 21 0 16 0;
 #X connect 22 0 21 0;
-#X restore 504 18 pd destroy;
-#X obj 15 32 r gemwin;
-#X obj 537 264 cnv 15 50 12 empty empty framerate 0 7 0 14 -262144
+#X restore 504 156 pd destroy;
+#X obj 15 170 r gemwin;
+#X obj 537 402 cnv 15 50 12 empty empty framerate 0 7 0 14 -262144
 -1 0;
-#X obj 540 283 vradio 15 1 1 8 empty empty empty 0 -6 0 8 -262144 -1
+#X obj 540 421 vradio 15 1 1 8 empty empty empty 0 -6 0 8 -262144 -1
 -1 0;
-#X obj 557 313 cnv 15 50 12 empty empty 40 0 7 0 14 -262144 -1 0;
-#X obj 557 328 cnv 15 50 12 empty empty 30 0 7 0 14 -262144 -1 0;
-#X obj 557 343 cnv 15 50 12 empty empty 25 0 7 0 14 -262144 -1 0;
-#X obj 557 358 cnv 15 50 12 empty empty 20 0 7 0 14 -262144 -1 0;
-#X obj 557 373 cnv 15 50 12 empty empty 15 0 7 0 14 -262144 -1 0;
-#X obj 557 388 cnv 15 50 12 empty empty 10 0 7 0 14 -262144 -1 0;
-#X obj 557 283 cnv 15 50 12 empty empty 50_(best) 0 7 0 14 -262144
+#X obj 557 451 cnv 15 50 12 empty empty 40 0 7 0 14 -262144 -1 0;
+#X obj 557 466 cnv 15 50 12 empty empty 30 0 7 0 14 -262144 -1 0;
+#X obj 557 481 cnv 15 50 12 empty empty 25 0 7 0 14 -262144 -1 0;
+#X obj 557 496 cnv 15 50 12 empty empty 20 0 7 0 14 -262144 -1 0;
+#X obj 557 511 cnv 15 50 12 empty empty 15 0 7 0 14 -262144 -1 0;
+#X obj 557 526 cnv 15 50 12 empty empty 10 0 7 0 14 -262144 -1 0;
+#X obj 557 421 cnv 15 50 12 empty empty 50_(best) 0 7 0 14 -262144
 -1 0;
-#X obj 557 298 cnv 15 50 12 empty empty auto_adaptation 0 7 0 14 -262144
+#X obj 557 436 cnv 15 50 12 empty empty auto_adaptation 0 7 0 14 -262144
 -1 0;
-#X obj 248 159 tgl 15 0 image_quality empty empty 17 7 0 10 -262144
+#X obj 248 297 tgl 15 0 image_quality empty empty 17 7 0 10 -262144
 -1 -1 1 1;
-#X obj 268 159 cnv 15 50 12 empty empty image_best_quality 0 7 0 14
+#X obj 268 297 cnv 15 50 12 empty empty image_best_quality 0 7 0 14
 -262144 -1 0;
-#X obj 518 69 loadbang;
-#X msg 518 89 1;
+#X obj 518 207 loadbang;
+#X msg 518 227 1;
 #N canvas 1 83 450 300 GPU_optimisation 0;
 #X obj 31 -51 gemhead 1;
 #X obj 32 104 GEMglLightModeli;
@@ -419,14 +419,14 @@
 #X connect 7 0 1 2;
 #X connect 8 0 2 0;
 #X connect 8 0 3 0;
-#X restore 613 19 pd GPU_optimisation;
-#X obj 248 180 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+#X restore 613 157 pd GPU_optimisation;
+#X obj 248 318 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
-#X obj 268 180 cnv 15 50 12 empty empty test_audio 0 7 0 14 -262144
+#X obj 268 318 cnv 15 50 12 empty empty test_audio 0 7 0 14 -262144
 -1 0;
-#X obj 248 200 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+#X obj 248 338 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
-#X obj 268 200 cnv 15 50 12 empty empty test_image 0 7 0 14 -262144
+#X obj 268 338 cnv 15 50 12 empty empty test_image 0 7 0 14 -262144
 -1 0;
 #N canvas 1 95 450 300 mire 0;
 #X obj 15 23 inlet;
@@ -442,7 +442,7 @@
 #X connect 3 0 1 0;
 #X connect 4 0 6 0;
 #X connect 5 0 4 0;
-#X restore 247 313 pd mire;
+#X restore 247 451 pd mire;
 #N canvas 50 100 450 300 test_sound 0;
 #X obj 44 225 throw~ dac1;
 #X obj 243 225 throw~ dac2;
@@ -455,13 +455,28 @@
 #X connect 3 0 4 0;
 #X connect 4 0 2 1;
 #X connect 5 0 2 0;
-#X restore 268 339 pd test_sound;
-#X obj 311 268 cnv 15 50 12 empty empty start_egregore 0 7 0 14 -262144
+#X restore 268 477 pd test_sound;
+#X obj 311 406 cnv 15 50 12 empty empty start_egregore 0 7 0 14 -262144
 -1 0;
-#X obj 534 167 r lb0;
-#X msg 536 193 0;
-#X obj 40 60 r window_size_ext;
-#X obj 65 91 r window_position_ext;
+#X obj 534 305 r lb0;
+#X msg 536 331 0;
+#X obj 40 198 r window_size_ext;
+#X obj 65 229 r window_position_ext;
+#N canvas 50 87 450 300 vertical_offset 0;
+#X obj 78 203 s offset_vertical;
+#X obj 78 63 r os;
+#X obj 78 85 route linux osx windows;
+#X msg 78 117 0;
+#X msg 168 117 0;
+#X msg 123 117 -50;
+#X connect 1 0 2 0;
+#X connect 2 0 3 0;
+#X connect 2 1 5 0;
+#X connect 2 2 4 0;
+#X connect 3 0 0 0;
+#X connect 4 0 0 0;
+#X connect 5 0 0 0;
+#X restore 612 184 pd vertical_offset;
 #X connect 2 0 0 0;
 #X connect 4 0 0 3;
 #X connect 15 0 16 0;
@@ -473,4 +488,4 @@
 #X connect 26 0 20 0;
 #X connect 27 0 0 1;
 #X connect 28 0 0 2;
-#X coords 0 432 1 431 500 300 0;
+#X coords 0 570 1 569 500 300 0;
