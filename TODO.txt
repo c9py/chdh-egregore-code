@@ -4,22 +4,20 @@ patch cote client:
 ------------------
 
 clean patchs
-nm : - verifier interieur patch
-nm : - finir interface graphique
-	- deplacer un max de chose dans interface (cpu, ...)?
-	- faire preset defaut pr chaque instrument
-- creer un instrument caché affichant du text
-ch : il manque src/abs/test.png
+- faire configuration ecran
+- verifier interieur patch pour ajout petit texte (nm)
+- ajout %CPU2
+- verifier preset defaut pr chaque instrument (nm)
+- resoudre bug nom paramatere pour premier affichage mouche
+- creer un instrument cache affichant du text
+- il manque src/abs/test.png (ch)
 
 crossplateforme
-- version de Gem : gemvertexbuffer existe sur la version de pd-extended
-- verifier et inclure pd~ sous windows
+- probleme de la version de gem sous 12.04
 
 optimisation
-ch : - faire sous patch de config
-	- qualitÃ© physique (nb de points)
-ch : - optimiser emergence
-ch : - optimiser mouche / morphing et le reste des patchs
+- optimiser emergence (ch)
+- optimiser mouche / morphing et le reste des patchs (ch)
 
 architecture client/serveur
 - penser demarrage automatique du download
