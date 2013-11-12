@@ -1,8 +1,7 @@
-#N canvas 473 87 804 748 10;
-#X declare -path src/lib/Gem -lib Gem -lib iem_tab -path src/abs -path
-src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path src/lib/pmpd
--path src/lib/rendu_egregore -path src/lib/share_mem -lib src/lib/iem_tab/iem_tab
--path src/lib/gemvertexbuffer;
+#N canvas 469 97 804 748 10;
+#X declare -path lib/Gem -lib Gem -lib iem_tab -path abs -path lib/nusmuk-audio
+-path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
+lib/share_mem -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer;
 #X obj -127 -16 cnv 15 800 740 empty empty egregore 14 12 0 26 -1 -262144
 0;
 #N canvas 255 563 347 492 save 0;
@@ -1204,8 +1203,8 @@ src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path src/lib/pmpd
 #X connect 4 0 2 0;
 #X coords 0 -1 1 1 760 30 2 100 100;
 #X restore -114 121 pd nom;
-#N canvas 387 342 752 457 engine 0;
-#N canvas 278 519 847 560 initialisation 0;
+#N canvas 383 352 752 457 engine 1;
+#N canvas 815 453 847 560 initialisation 0;
 #X obj 21 191 loadbang;
 #X obj 21 213 delay 100;
 #X obj 21 153 s gemwin;
@@ -1234,10 +1233,10 @@ symbol fluide \; 4-chdh_nom_patch symbol morphing \; 4-chdh_nom_repertoire
 symbol morphing \; 5-chdh_nom_patch symbol chaos \; 5-chdh_nom_repertoire
 symbol chaos \;;
 #X obj 115 181 r reset_extern;
-#X obj 22 17 declare -path src/lib/Gem -lib Gem -lib iem_tab -path
-src/abs -path src/lib/nusmuk-audio -path src/lib/nusmuk-utils -path
-src/lib/pmpd -path src/lib/rendu_egregore -path src/lib/share_mem -lib
-src/lib/iem_tab/iem_tab -path src/lib/gemvertexbuffer;
+#X obj 22 17 declare -path lib/Gem -lib Gem -lib iem_tab -path abs
+-path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path
+lib/rendu_egregore -path lib/share_mem -lib lib/iem_tab/iem_tab -path
+lib/gemvertexbuffer;
 #X connect 0 0 1 0;
 #X connect 1 0 4 0;
 #X connect 3 0 18 0;
@@ -1261,7 +1260,6 @@ src/lib/iem_tab/iem_tab -path src/lib/gemvertexbuffer;
 #X obj 25 140 egregore_metro ______________;
 #X obj 298 100 egregore_gemwin 50;
 #X obj 25 180 egregore_dac;
-#X obj 25 221 src/render/render ___________;
 #N canvas 747 215 450 300 instruments_______________ 0;
 #X obj 15 35 src/mouches/mouches mouches 1;
 #X obj 15 55 src/emergence/emergence emergence 2;
@@ -1269,9 +1267,6 @@ src/lib/iem_tab/iem_tab -path src/lib/gemvertexbuffer;
 #X obj 15 95 src/morphing/morphing morphing 4;
 #X obj 15 115 src/chaos/chaos chaos 5;
 #X restore 25 120 pd instruments_______________;
-#X obj 25 261 src/live/param_read _________;
-#X obj 25 241 src/live/param_down _________;
-#X obj 25 281 src/live/text_display _______;
 #X obj 50 50 cnv 15 100 20 empty empty engine 10 10 0 14 -262144 -66577
 0;
 #N canvas 154 98 1029 606 init_cgf_live_____________ 0;
@@ -1342,6 +1337,10 @@ pairs;
 #X connect 27 0 28 1;
 #X connect 28 0 27 0;
 #X restore 25 302 pd init_cgf_live_____________;
+#X obj 25 221 render/render _______________;
+#X obj 25 241 live/param_down _____________;
+#X obj 25 261 live/param_read _____________;
+#X obj 25 281 live/text_display ___________;
 #X coords 0 -1 1 1 100 20 1 50 50;
 #X restore 40 -11 pd engine;
 #N canvas 121 87 1149 718 nom 0;
@@ -1986,7 +1985,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 100 100 cnv 15 120 54 empty empty empty 20 12 0 14 -1 -66577
 0;
 #X obj 161 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 30 256;
+-1 -228856 6 256;
 #X obj 161 128 nbx 3 22 0 127 0 0 empty empty FPS -48 10 0 16 -228856
 -1 -228856 0 256;
 #X connect 0 0 5 0;
