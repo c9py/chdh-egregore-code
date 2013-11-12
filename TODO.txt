@@ -7,6 +7,7 @@ clean patchs
 - faire configuration ecran
 -- taille
 -- mobile / position
+--> plein ecran info en tcl : pdsend "pd [winfo screenheight .]"
 
 - verifier interieur patch pour ajout petit texte (nm)
 - verifier preset defaut pr chaque instrument (nm)
