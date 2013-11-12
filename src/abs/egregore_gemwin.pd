@@ -1,5 +1,5 @@
-#N canvas 408 306 974 570 10;
-#N canvas 50 82 1241 666 init_gem__ 0;
+#N canvas 511 273 974 570 10;
+#N canvas 50 87 1241 666 init_gem__ 0;
 #X msg 221 333 create;
 #X msg 236 454 destroy;
 #X msg 193 380 1;
@@ -462,13 +462,13 @@
 #X msg 536 331 0;
 #X obj 40 198 r window_size_ext;
 #X obj 65 229 r window_position_ext;
-#N canvas 50 87 450 300 vertical_offset 0;
+#N canvas 3192 346 450 300 vertical_offset 0;
 #X obj 78 203 s offset_vertical;
 #X obj 78 63 r os;
 #X obj 78 85 route linux osx windows;
 #X msg 78 117 0;
 #X msg 168 117 0;
-#X msg 123 117 -50;
+#X msg 123 117 -60;
 #X connect 1 0 2 0;
 #X connect 2 0 3 0;
 #X connect 2 1 5 0;
