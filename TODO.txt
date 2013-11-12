@@ -11,7 +11,7 @@ clean patchs
 
 - verifier interieur patch pour ajout petit texte (nm)
 - verifier preset defaut pr chaque instrument (nm)
-- resoudre bug nom parametre pour premier affichage mouche
+--> faire une liste de 3 presets par patch
 - creer un instrument cache affichant du text
 - ajouter annotations parametres pr emrgence
 
@@ -21,7 +21,7 @@ crossplateforme
 optimisation
 - optimiser emergence (ch)
 - optimiser mouche / morphing et le reste des patchs (ch)
---> attention apparemment sous osx pd 0.45-3 prend 20% de cpu de moins (pr emeregence) que Pd-extended 0.43-4
+--> attention apparemment sous osx pd 0.45-3 prend 20% de cpu de moins (pr emergence) que Pd-extended 0.43-4
 architecture client/serveur
 - penser demarrage automatique du download
 
