@@ -1191,7 +1191,7 @@ lib/share_mem -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer;
 #X obj -114 150 cnv 2 760 2 empty empty empty 0 12 0 25 -228856 -262144
 0;
 #N canvas 122 426 916 243 nom 0;
-#X symbolatom 341 34 15 0 0 0 - #0-nom_patch -, f 15;
+#X symbolatom 341 34 15 0 0 0 - #0-nom_patch -;
 #X obj 218 37 r \$0-nom_patch;
 #X obj 520 64 s \$0-titre_inter;
 #X obj 293 65 list prepend label;
@@ -1203,8 +1203,8 @@ lib/share_mem -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer;
 #X connect 4 0 2 0;
 #X coords 0 -1 1 1 760 30 2 100 100;
 #X restore -114 121 pd nom;
-#N canvas 383 352 752 457 engine 1;
-#N canvas 815 453 847 560 initialisation 0;
+#N canvas 142 194 752 457 engine 0;
+#N canvas 324 214 847 560 initialisation 0;
 #X obj 21 191 loadbang;
 #X obj 21 213 delay 100;
 #X obj 21 153 s gemwin;
@@ -1261,11 +1261,11 @@ lib/gemvertexbuffer;
 #X obj 298 100 egregore_gemwin 50;
 #X obj 25 180 egregore_dac;
 #N canvas 747 215 450 300 instruments_______________ 0;
-#X obj 15 35 src/mouches/mouches mouches 1;
-#X obj 15 55 src/emergence/emergence emergence 2;
-#X obj 15 74 src/fluide/fluide fluide 3;
-#X obj 15 95 src/morphing/morphing morphing 4;
-#X obj 15 115 src/chaos/chaos chaos 5;
+#X obj 15 35 mouches/mouches mouches 1;
+#X obj 15 55 emergence/emergence emergence 2;
+#X obj 15 74 fluide/fluide fluide 3;
+#X obj 15 95 morphing/morphing morphing 4;
+#X obj 15 115 chaos/chaos chaos 5;
 #X restore 25 120 pd instruments_______________;
 #X obj 50 50 cnv 15 100 20 empty empty engine 10 10 0 14 -262144 -66577
 0;
@@ -1282,13 +1282,13 @@ lib/gemvertexbuffer;
 118 101 47 100 97 116 97 46 116 120 116 32 72 84 84 80 47 49 46 48
 13 10 72 111 115 116 58 32 119 119 119 46 110 105 109 111 110 46 111
 114 103 13 10 13 10;
-#X floatatom 145 353 5 0 0 0 - - -, f 5;
-#X symbolatom 89 512 10 0 0 0 - - -, f 10;
+#X floatatom 145 353 5 0 0 0 - - -;
+#X symbolatom 89 512 10 0 0 0 - - -;
 #X obj 89 490 prepend set;
-#X symbolatom 155 470 50 0 0 0 - - -, f 50;
+#X symbolatom 155 470 50 0 0 0 - - -;
 #X obj 155 448 prepend set;
 #X obj 89 396 route reason Date Content-Length Content-Type;
-#X floatatom 222 428 5 0 0 0 - - -, f 5;
+#X floatatom 222 428 5 0 0 0 - - -;
 #X text 187 351 The right outlet is the status code.;
 #X text 93 375 The middle outlet is the status header as name/value
 pairs;
@@ -1827,7 +1827,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X restore 879 303 pd sel_touches;
 #X obj 577 287 r lb4;
 #X msg 577 313 0;
-#X floatatom 652 334 5 0 0 0 - - -, f 5;
+#X floatatom 652 334 5 0 0 0 - - -;
 #X msg 42 296 color 0 0;
 #N canvas 611 411 708 297 colors 0;
 #X obj 69 42 inlet;
@@ -1985,7 +1985,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 100 100 cnv 15 120 54 empty empty empty 20 12 0 14 -1 -66577
 0;
 #X obj 161 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 6 256;
+-1 -228856 39 256;
 #X obj 161 128 nbx 3 22 0 127 0 0 empty empty FPS -48 10 0 16 -228856
 -1 -228856 0 256;
 #X connect 0 0 5 0;
