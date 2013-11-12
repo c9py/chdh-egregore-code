@@ -1,2 +1,2 @@
 position 0
-size 3
+size 1
