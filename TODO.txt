@@ -5,12 +5,14 @@ patch cote client:
 
 clean patchs
 - faire configuration ecran
+-- taille
+-- mobile / position
+
 - verifier interieur patch pour ajout petit texte (nm)
-- ajout %CPU2
 - verifier preset defaut pr chaque instrument (nm)
-- resoudre bug nom paramatere pour premier affichage mouche
+- resoudre bug nom parametre pour premier affichage mouche
 - creer un instrument cache affichant du text
-- il manque src/abs/test.png (ch)
+- ajouter annotations parametres pr emrgence
 
 crossplateforme
 - probleme de la version de gem sous 12.04
