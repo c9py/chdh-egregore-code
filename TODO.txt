@@ -8,11 +8,11 @@ clean patchs
 -- taille
 -- mobile / position
 -- ajouter une possibilit de valeur custom?
+-- rediger petit texte sur la config
 --> plein ecran info en tcl : pdsend "pd [winfo screenheight .]"
 
-- verifier interieur patch pour ajout petit texte (nm)
 - verifier preset defaut pr chaque instrument (nm)
---> faire une liste de 3 presets par patch
+--> faire une liste de 3 presets par patch (repos, etat1-2-3)
 - creer un instrument cache affichant du text
 
 crossplateforme
