@@ -1839,11 +1839,11 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 100 100 cnv 15 240 54 empty empty empty 20 12 0 14 -1 -66577
 0;
 #X obj 161 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 43 256;
+-1 -228856 40 256;
 #X obj 161 128 nbx 3 22 0 127 0 0 empty empty FPS -48 10 0 16 -228856
--1 -228856 0 256;
+-1 -228856 50 256;
 #X obj 271 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 6 256;
+-1 -228856 5 256;
 #X obj 271 63 r cpu2;
 #X connect 0 0 5 0;
 #X connect 1 0 3 0;
@@ -1875,7 +1875,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X coords 0 -1 1 1 240 54 2 100 100;
 #X restore 419 -11 pd cpu;
 #X obj 381 -6 tgl 40 0 start_stop start_stop_ext empty 0 -6 0 8 -258699
--1 -1 0 1;
+-1 -1 1 1;
 #X obj 41 -11 cnv 15 100 20 empty empty empty 20 12 0 14 -233017 -66577
 0;
 #N canvas 0 207 653 423 config 0;
@@ -1888,7 +1888,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 474 319 cnv 15 100 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
 #X obj 33 116 vradio 15 1 0 13 window_size_ext window_size_file empty
-0 -6 0 8 -262144 -1 -1 0;
+0 -6 0 8 -262144 -1 -1 4;
 #X obj 52 117 cnv 15 50 12 empty empty 320x240px 0 7 0 12 -228856 -1
 0;
 #X obj 33 98 cnv 15 50 12 empty empty SIZE 0 7 0 14 -228856 -1 0;
@@ -1962,7 +1962,7 @@ empty 0 -6 0 8 -262144 -1 -1 0;
 #X obj 288 252 cnv 15 50 12 empty empty -1920px 0 7 0 12 -228856 -1
 0;
 #X restore 106 -9 pd config;
-#N canvas 89 123 260 296 engine 0;
+#N canvas 89 123 260 296 engine 1;
 #N canvas 324 214 847 560 initialisation 0;
 #X obj 21 191 loadbang;
 #X obj 21 213 delay 100;
@@ -2101,7 +2101,7 @@ pairs;
 #X restore 44 -9 pd engine;
 #N canvas 534 116 450 300 config_button 0;
 #X obj 100 100 hradio 22 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 2;
 #X obj 101 148 t b;
 #X msg 102 179 \; pd-config vis 1;
 #X obj 100 100 cnv 15 88 22 empty empty CONFIG 18 11 0 14 -233017 -66577
