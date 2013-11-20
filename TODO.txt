@@ -5,8 +5,6 @@ patch cote client:
 
 clean patchs
 - faire configuration ecran
--- taille
--- mobile / position
 -- ajouter une possibilitŽ de valeur custom?
 -- rediger petit texte sur la config
 --> plein ecran info en tcl : pdsend "pd [winfo screenheight .]"
