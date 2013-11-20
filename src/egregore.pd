@@ -1,4 +1,4 @@
-#N canvas 341 54 807 748 10;
+#N canvas 284 22 807 748 10;
 #X declare -path lib/Gem -lib Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
 lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
@@ -1839,11 +1839,11 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 100 100 cnv 15 240 54 empty empty empty 20 12 0 14 -1 -66577
 0;
 #X obj 161 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 31 256;
+-1 -228856 43 256;
 #X obj 161 128 nbx 3 22 0 127 0 0 empty empty FPS -48 10 0 16 -228856
 -1 -228856 0 256;
 #X obj 271 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 5 256;
+-1 -228856 6 256;
 #X obj 271 63 r cpu2;
 #X connect 0 0 5 0;
 #X connect 1 0 3 0;
@@ -1878,17 +1878,17 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 -1 -1 0 1;
 #X obj 41 -11 cnv 15 100 20 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#N canvas 26 33 511 414 config 0;
+#N canvas 0 207 653 423 config 0;
 #X obj 7 10 cnv 15 500 400 empty empty SETTINGS 10 12 0 18 -1 -262144
 0;
 #X obj 14 67 cnv 15 350 300 empty empty WINDOW 10 12 0 17 -233017 -66577
 0;
-#X obj 373 264 cnv 15 100 60 empty empty empty 20 12 0 14 -233017 -66577
+#X obj 464 309 cnv 15 100 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#X obj 383 274 cnv 15 100 60 empty empty empty 20 12 0 14 -233017 -66577
+#X obj 474 319 cnv 15 100 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
 #X obj 33 116 vradio 15 1 0 13 window_size_ext window_size_file empty
-0 -6 0 8 -262144 -1 -1 1;
+0 -6 0 8 -262144 -1 -1 0;
 #X obj 52 117 cnv 15 50 12 empty empty 320x240px 0 7 0 12 -228856 -1
 0;
 #X obj 33 98 cnv 15 50 12 empty empty SIZE 0 7 0 14 -228856 -1 0;
@@ -1919,7 +1919,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 189 97 cnv 15 50 12 empty empty POSITION 0 7 0 14 -228856 -1
 0;
 #X obj 189 116 vradio 15 1 0 10 window_position_ext window_position_file
-empty 0 -6 0 8 -262144 -1 -1 0;
+empty 0 -6 0 8 -262144 -1 -1 1;
 #X obj 208 147 cnv 15 50 12 empty empty 1024px 0 7 0 12 -228856 -1
 0;
 #X obj 208 162 cnv 15 50 12 empty empty 1280px 0 7 0 12 -228856 -1
@@ -1943,6 +1943,24 @@ empty 0 -6 0 8 -262144 -1 -1 0;
 8 0 12 -258113 -1 -1;
 #X obj 33 344 bng 15 250 50 0 save_window_settings empty SAVE 20 8
 0 12 -258113 -1 -1;
+#X obj 269 146 vradio 15 1 0 8 window_position_ext_neg window_position_file_neg
+empty 0 -6 0 8 -262144 -1 -1 0;
+#X obj 288 147 cnv 15 50 12 empty empty -1024px 0 7 0 12 -228856 -1
+0;
+#X obj 288 162 cnv 15 50 12 empty empty -1280px 0 7 0 12 -228856 -1
+0;
+#X obj 288 177 cnv 15 50 12 empty empty -1360px 0 7 0 12 -228856 -1
+0;
+#X obj 288 192 cnv 15 50 12 empty empty -1366px 0 7 0 12 -228856 -1
+0;
+#X obj 288 207 cnv 15 50 12 empty empty -1440px 0 7 0 12 -228856 -1
+0;
+#X obj 288 222 cnv 15 50 12 empty empty -1600px 0 7 0 12 -228856 -1
+0;
+#X obj 288 237 cnv 15 50 12 empty empty -1680px 0 7 0 12 -228856 -1
+0;
+#X obj 288 252 cnv 15 50 12 empty empty -1920px 0 7 0 12 -228856 -1
+0;
 #X restore 106 -9 pd config;
 #N canvas 89 123 260 296 engine 0;
 #N canvas 324 214 847 560 initialisation 0;
@@ -1964,8 +1982,6 @@ empty 0 -6 0 8 -262144 -1 -1 0;
 #X obj 238 362 s pd;
 #X obj 238 226 delay 200;
 #X obj 238 248 t b b b;
-#X msg 20 132 perspec -1 1 -1 1 4 150 \, view 0 0 4 \, dimen 800 600
-;
 #X obj 385 211 r lb3;
 #X msg 386 245 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
 symbol mouches \; 2-chdh_nom_patch symbol emergence \; 2-chdh_nom_repertoire
@@ -1978,9 +1994,10 @@ symbol chaos \;;
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
 lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
 ;
+#X msg 20 132 perspec -1 1 -1 1 4 150 \, view 0 0 4;
 #X connect 0 0 1 0;
 #X connect 1 0 4 0;
-#X connect 3 0 18 0;
+#X connect 3 0 22 0;
 #X connect 4 0 10 0;
 #X connect 4 1 9 0;
 #X connect 4 2 8 0;
@@ -1993,9 +2010,9 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 16 0 17 0;
 #X connect 17 0 14 0;
 #X connect 17 1 12 0;
-#X connect 18 0 2 0;
-#X connect 19 0 20 0;
-#X connect 21 0 1 0;
+#X connect 18 0 19 0;
+#X connect 20 0 1 0;
+#X connect 22 0 2 0;
 #X restore 25 -94 pd initialisation ___________;
 #X obj 25 -33 egregore_server nusmuk ______;
 #X obj 25 -53 egregore_metro ______________;
@@ -2084,7 +2101,7 @@ pairs;
 #X restore 44 -9 pd engine;
 #N canvas 534 116 450 300 config_button 0;
 #X obj 100 100 hradio 22 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 101 148 t b;
 #X msg 102 179 \; pd-config vis 1;
 #X obj 100 100 cnv 15 88 22 empty empty CONFIG 18 11 0 14 -233017 -66577
