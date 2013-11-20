@@ -1841,9 +1841,9 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 161 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
 -1 -228856 40 256;
 #X obj 161 128 nbx 3 22 0 127 0 0 empty empty FPS -48 10 0 16 -228856
--1 -228856 50 256;
+-1 -228856 0 256;
 #X obj 271 104 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 5 256;
+-1 -228856 7 256;
 #X obj 271 63 r cpu2;
 #X connect 0 0 5 0;
 #X connect 1 0 3 0;
@@ -1875,17 +1875,15 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X coords 0 -1 1 1 240 54 2 100 100;
 #X restore 419 -11 pd cpu;
 #X obj 381 -6 tgl 40 0 start_stop start_stop_ext empty 0 -6 0 8 -258699
--1 -1 1 1;
+-1 -1 0 1;
 #X obj 41 -11 cnv 15 100 20 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#N canvas 0 207 653 423 config 0;
-#X obj 7 10 cnv 15 500 400 empty empty SETTINGS 10 12 0 18 -1 -262144
+#N canvas 0 207 420 440 config 0;
+#X obj 7 10 cnv 15 405 420 empty empty SETTINGS 10 12 0 18 -1 -262144
 0;
-#X obj 14 67 cnv 15 350 300 empty empty WINDOW 10 12 0 17 -233017 -66577
+#X obj 14 67 cnv 15 390 360 empty empty WINDOW 10 12 0 17 -233017 -66577
 0;
-#X obj 464 309 cnv 15 100 60 empty empty empty 20 12 0 14 -233017 -66577
-0;
-#X obj 474 319 cnv 15 100 60 empty empty empty 20 12 0 14 -233017 -66577
+#X obj 33 321 cnv 15 350 50 empty empty empty 20 12 0 14 -191407 -66577
 0;
 #X obj 33 116 vradio 15 1 0 13 window_size_ext window_size_file empty
 0 -6 0 8 -262144 -1 -1 4;
@@ -1916,53 +1914,56 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 -1 0;
 #X obj 52 297 cnv 15 50 12 empty empty 1920x1080px 0 7 0 12 -228856
 -1 0;
-#X obj 189 97 cnv 15 50 12 empty empty POSITION 0 7 0 14 -228856 -1
+#X obj 229 97 cnv 15 50 12 empty empty POSITION 0 7 0 14 -228856 -1
 0;
-#X obj 189 116 vradio 15 1 0 10 window_position_ext window_position_file
-empty 0 -6 0 8 -262144 -1 -1 1;
-#X obj 208 147 cnv 15 50 12 empty empty 1024px 0 7 0 12 -228856 -1
+#X obj 229 116 vradio 15 1 0 10 window_position_ext window_position_file
+empty 0 -6 0 8 -262144 -33289 -33289 2;
+#X obj 248 147 cnv 15 50 12 empty empty 1024px 0 7 0 12 -228856 -1
 0;
-#X obj 208 162 cnv 15 50 12 empty empty 1280px 0 7 0 12 -228856 -1
+#X obj 248 162 cnv 15 50 12 empty empty 1280px 0 7 0 12 -228856 -1
 0;
-#X obj 208 177 cnv 15 50 12 empty empty 1360px 0 7 0 12 -228856 -1
+#X obj 248 177 cnv 15 50 12 empty empty 1360px 0 7 0 12 -228856 -1
 0;
-#X obj 208 192 cnv 15 50 12 empty empty 1366px 0 7 0 12 -228856 -1
+#X obj 248 192 cnv 15 50 12 empty empty 1366px 0 7 0 12 -228856 -1
 0;
-#X obj 208 207 cnv 15 50 12 empty empty 1440px 0 7 0 12 -228856 -1
+#X obj 248 207 cnv 15 50 12 empty empty 1440px 0 7 0 12 -228856 -1
 0;
-#X obj 208 222 cnv 15 50 12 empty empty 1600px 0 7 0 12 -228856 -1
+#X obj 248 222 cnv 15 50 12 empty empty 1600px 0 7 0 12 -228856 -1
 0;
-#X obj 208 237 cnv 15 50 12 empty empty 1680px 0 7 0 12 -228856 -1
+#X obj 248 237 cnv 15 50 12 empty empty 1680px 0 7 0 12 -228856 -1
 0;
-#X obj 208 252 cnv 15 50 12 empty empty 1920px 0 7 0 12 -228856 -1
+#X obj 248 252 cnv 15 50 12 empty empty 1920px 0 7 0 12 -228856 -1
 0;
-#X obj 208 117 cnv 15 50 12 empty empty mobile 0 7 0 12 -228856 -1
+#X obj 248 117 cnv 15 50 12 empty empty mobile 0 7 0 12 -228856 -1
 0;
-#X obj 208 132 cnv 15 50 12 empty empty 0px 0 7 0 12 -228856 -1 0;
-#X obj 33 327 bng 15 250 50 0 apply_window_settings empty APPLY 20
+#X obj 248 132 cnv 15 50 12 empty empty 0px 0 7 0 12 -228856 -1 0;
+#X obj 33 387 bng 15 250 50 0 apply_window_settings empty APPLY 20
 8 0 12 -258113 -1 -1;
-#X obj 33 344 bng 15 250 50 0 save_window_settings empty SAVE 20 8
+#X obj 33 404 bng 15 250 50 0 save_window_settings empty SAVE 20 8
 0 12 -258113 -1 -1;
-#X obj 269 146 vradio 15 1 0 8 window_position_ext_neg window_position_file_neg
-empty 0 -6 0 8 -262144 -1 -1 0;
-#X obj 288 147 cnv 15 50 12 empty empty -1024px 0 7 0 12 -228856 -1
+#X obj 309 146 vradio 15 1 0 8 window_position_ext_neg window_position_file_neg
+empty 0 -6 0 8 -262144 -262144 -33289 0;
+#X obj 328 147 cnv 15 50 12 empty empty -1024px 0 7 0 12 -228856 -1
 0;
-#X obj 288 162 cnv 15 50 12 empty empty -1280px 0 7 0 12 -228856 -1
+#X obj 328 162 cnv 15 50 12 empty empty -1280px 0 7 0 12 -228856 -1
 0;
-#X obj 288 177 cnv 15 50 12 empty empty -1360px 0 7 0 12 -228856 -1
+#X obj 328 177 cnv 15 50 12 empty empty -1360px 0 7 0 12 -228856 -1
 0;
-#X obj 288 192 cnv 15 50 12 empty empty -1366px 0 7 0 12 -228856 -1
+#X obj 328 192 cnv 15 50 12 empty empty -1366px 0 7 0 12 -228856 -1
 0;
-#X obj 288 207 cnv 15 50 12 empty empty -1440px 0 7 0 12 -228856 -1
+#X obj 328 207 cnv 15 50 12 empty empty -1440px 0 7 0 12 -228856 -1
 0;
-#X obj 288 222 cnv 15 50 12 empty empty -1600px 0 7 0 12 -228856 -1
+#X obj 328 222 cnv 15 50 12 empty empty -1600px 0 7 0 12 -228856 -1
 0;
-#X obj 288 237 cnv 15 50 12 empty empty -1680px 0 7 0 12 -228856 -1
+#X obj 328 237 cnv 15 50 12 empty empty -1680px 0 7 0 12 -228856 -1
 0;
-#X obj 288 252 cnv 15 50 12 empty empty -1920px 0 7 0 12 -228856 -1
+#X obj 328 252 cnv 15 50 12 empty empty -1920px 0 7 0 12 -228856 -1
 0;
+#X text 39 324 The position value is taken from the left border of
+the main window. Positive value are for right and negative values for
+left;
 #X restore 106 -9 pd config;
-#N canvas 89 123 260 296 engine 1;
+#N canvas 89 123 260 296 engine 0;
 #N canvas 324 214 847 560 initialisation 0;
 #X obj 21 191 loadbang;
 #X obj 21 213 delay 100;
@@ -2101,7 +2102,7 @@ pairs;
 #X restore 44 -9 pd engine;
 #N canvas 534 116 450 300 config_button 0;
 #X obj 100 100 hradio 22 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
+-1 -1 1;
 #X obj 101 148 t b;
 #X msg 102 179 \; pd-config vis 1;
 #X obj 100 100 cnv 15 88 22 empty empty CONFIG 18 11 0 14 -233017 -66577
