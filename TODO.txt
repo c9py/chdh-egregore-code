@@ -10,6 +10,7 @@ clean patchs
 crossplateforme
 - probleme de la version de gem sous 12.04
 - binaire gemvertexbuffer pour windows
+- touche escape sous windows
 
 optimisation
 - faire adaptation ˆ la puissance
