@@ -1,11 +1,11 @@
-#N canvas 316 212 807 748 10;
+#N canvas 485 220 807 748 10;
 #X declare -path lib/Gem -lib Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
 lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
 ;
 #X obj -127 -16 cnv 15 800 740 empty empty egregore 14 12 0 26 -1 -262144
 0;
-#N canvas 2165 82 699 477 save 0;
+#N canvas 2163 87 699 477 save 0;
 #X obj 16 34 vradio 15 1 0 6 empty empty empty 0 -6 0 8 -66577 -262144
 -262144 0;
 #X text 36 32 1;
@@ -95,36 +95,36 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X text 35 111 6;
 #X obj 308 211 r \$0-nom_patch;
 #X obj 239 234 list prepend;
-#X msg 239 149 1 0 0 0 0 0;
 #X obj 239 258 list prepend interface local;
 #X obj 239 278 list trim;
 #X obj 239 302 s chdh_pre;
-#X msg 321 150 0 1 0 0 0 0;
 #X obj 239 186 list prepend interpol interp;
-#X msg 403 150 0 0 1 0 0 0;
-#X msg 483 150 0 0 0 1 0 0;
 #X obj 239 126 r preset0;
 #X obj 321 126 r preset1;
 #X obj 403 126 r preset2;
 #X obj 483 126 r preset3;
+#X msg 483 150 0 0 1 0 0 0;
+#X msg 403 150 0 1 0 0 0 0;
+#X msg 321 150 1 0 0 0 0 0;
+#X msg 239 149 0 0 0 0 0 1;
 #X connect 0 0 6 0;
 #X connect 9 0 8 0;
 #X connect 11 0 12 0;
 #X connect 15 0 16 0;
 #X connect 16 0 12 0;
 #X connect 26 0 27 1;
-#X connect 27 0 29 0;
-#X connect 28 0 33 0;
+#X connect 27 0 28 0;
+#X connect 28 0 29 0;
 #X connect 29 0 30 0;
-#X connect 30 0 31 0;
-#X connect 32 0 33 0;
-#X connect 33 0 27 0;
-#X connect 34 0 33 0;
-#X connect 35 0 33 0;
-#X connect 36 0 28 0;
-#X connect 37 0 32 0;
-#X connect 38 0 34 0;
-#X connect 39 0 35 0;
+#X connect 31 0 27 0;
+#X connect 32 0 39 0;
+#X connect 33 0 38 0;
+#X connect 34 0 37 0;
+#X connect 35 0 36 0;
+#X connect 36 0 31 0;
+#X connect 37 0 31 0;
+#X connect 38 0 31 0;
+#X connect 39 0 31 0;
 #X restore 619 549 pd save;
 #N canvas 603 235 819 389 rot 0;
 #N canvas 53 88 1303 564 symbol2cnv 0;
@@ -549,13 +549,13 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 100 100 cnv 15 600 302 empty empty fader 0 12 0 10 -1 -191407
 0;
 #X obj 100 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -228856
--1 -1 21685 1;
+-1 -1 7028 1;
 #X obj 175 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
--1 -1 21886 1;
+-1 -1 0 1;
 #X obj 250 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -228856
 -1 -1 0 1;
 #X obj 325 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
--1 -1 20882 1;
+-1 -1 0 1;
 #X obj 400 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -228856
 -1 -1 0 1;
 #X obj 550 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -233017
@@ -563,7 +563,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 625 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
 -1 -1 0 1;
 #X obj 475 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
--1 -1 22689 1;
+-1 -1 0 1;
 #N canvas 79 315 1192 764 paramettre_1_8 0;
 #X obj 16 721 outlet;
 #X obj 19 12 inlet;
@@ -1558,7 +1558,7 @@ s;
 #X obj 100 124 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 253 124 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
+-1 -1 0;
 #X obj 405 124 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 557 124 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
@@ -1886,9 +1886,9 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 -1 -228856 30 256;
 #X obj 271 63 r cpu2;
 #X obj 47 240 tgl 40 0 empty start_stop_ext empty 0 -6 0 8 -258699
--258699 -33289 1 1;
+-258699 -33289 0 1;
 #X obj 105 106 vradio 40 1 0 1 empty empty empty 0 -8 0 10 -258699
--33289 -33289 0;
+-258699 -33289 0;
 #X obj 47 214 t b;
 #X msg 171 256 color 13 13 12;
 #X msg 155 289 color 13 12 12;
@@ -1945,14 +1945,14 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X restore 439 -11 pd cpu;
 #X obj 41 -11 cnv 15 100 20 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#N canvas 92 628 420 440 config 0;
-#X obj 7 10 cnv 15 405 420 empty empty SETTINGS 10 12 0 18 -1 -262144
+#N canvas 2926 407 420 454 config 1;
+#X obj 7 10 cnv 15 405 440 empty empty SETTINGS 10 12 0 18 -1 -262144
 0;
-#X obj 14 67 cnv 15 390 360 empty empty WINDOW 10 12 0 17 -233017 -66577
+#X obj 14 67 cnv 15 390 380 empty empty WINDOW 10 12 0 17 -233017 -66577
 0;
-#X obj 33 321 cnv 15 360 50 empty empty empty 20 12 0 14 -191407 -66577
+#X obj 33 341 cnv 15 360 50 empty empty empty 20 12 0 14 -191407 -66577
 0;
-#X obj 33 116 vradio 15 1 0 13 window_size_ext window_size_file empty
+#X obj 33 116 vradio 15 1 0 14 window_size_ext window_size_file empty
 0 -6 0 8 -262144 -1 -1 4;
 #X obj 52 117 cnv 15 50 12 empty empty 320x240px 0 7 0 12 -228856 -1
 0;
@@ -1983,7 +1983,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 -1 0;
 #X obj 229 97 cnv 15 50 12 empty empty HORIZONTAL 0 7 0 14 -228856
 -1 0;
-#X obj 229 116 vradio 15 1 0 10 window_position_ext window_position_file
+#X obj 229 116 vradio 15 1 0 11 window_position_ext window_position_file
 empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 248 147 cnv 15 50 12 empty empty 1024px 0 7 0 12 -228856 -1
 0;
@@ -2004,9 +2004,9 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 248 117 cnv 15 50 12 empty empty mobile 0 7 0 12 -228856 -1
 0;
 #X obj 248 132 cnv 15 50 12 empty empty 0px 0 7 0 12 -228856 -1 0;
-#X obj 33 387 bng 15 250 50 0 apply_window_settings empty APPLY 20
+#X obj 33 407 bng 15 250 50 0 apply_window_settings empty APPLY 20
 8 0 12 -258113 -1 -1;
-#X obj 33 404 bng 15 250 50 0 save_window_settings empty SAVE 20 8
+#X obj 33 424 bng 15 250 50 0 save_window_settings empty SAVE 20 8
 0 12 -258113 -1 -1;
 #X obj 309 146 vradio 15 1 0 8 window_position_ext_neg window_position_file_neg
 empty 0 -6 0 8 -262144 -262144 -33289 0;
@@ -2028,11 +2028,23 @@ empty 0 -6 0 8 -262144 -262144 -33289 0;
 0;
 #X obj 311 97 cnv 15 50 12 empty empty POSITION 0 7 0 14 -228856 -1
 0;
-#X text 36 324 The horizontal position value is taken from the left
+#X text 36 344 The horizontal position value is taken from the left
 border of the main window. Positive values are for right and negative
 values for left;
+#X obj 265 286 nbx 5 14 -1e+37 1e+37 0 0 empty empty empty 0 -8 0 10
+-262144 -1 -1 0 256;
+#X obj 248 266 cnv 15 50 12 empty empty Custom 0 7 0 12 -228856 -1
+0;
+#X obj 265 303 nbx 5 14 -1e+37 1e+37 0 0 empty empty empty 0 -8 0 10
+-262144 -1 -1 0 256;
+#X obj 248 286 cnv 15 15 12 empty empty X 0 7 0 12 -228856 -1 0;
+#X obj 248 302 cnv 15 15 12 empty empty Y 0 7 0 12 -228856 -1 0;
+#X obj 53 313 nbx 5 14 -1e+37 1e+37 0 0 empty empty empty 0 -8 0 10
+-262144 -1 -1 800 256;
+#X obj 113 313 nbx 5 14 -1e+37 1e+37 0 0 empty empty empty 0 -8 0 10
+-262144 -1 -1 600 256;
 #X restore 106 -9 pd config;
-#N canvas 136 276 260 296 engine 1;
+#N canvas 84 611 260 296 engine 1;
 #N canvas 324 214 847 560 initialisation 0;
 #X obj 21 191 loadbang;
 #X obj 21 213 delay 100;
@@ -2171,11 +2183,11 @@ pairs;
 #X restore 44 -9 pd engine;
 #N canvas 532 121 450 300 config_button 0;
 #X obj 100 100 hradio 22 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
+-1 -1 1;
 #X obj 100 148 t b;
 #X obj 100 100 cnv 15 88 22 empty empty CONFIG 18 11 0 14 -233017 -66577
 0;
-#X obj 100 182 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+#X obj 100 182 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
 1;
 #X msg 100 220 \; pd-config vis \$1;
 #X connect 0 0 1 0;
