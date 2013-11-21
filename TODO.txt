@@ -4,17 +4,17 @@ patch cote client:
 ------------------
 
 clean patchs
-- faire configuration ecran
+- configuration ecran
 -- ajouter une possibilitŽ de valeur custom?
--- rediger petit texte sur la config
 --> plein ecran info en tcl : pdsend "pd [winfo screenheight .]"
+--> background noir : set ::canvas_fill "black"
 
-- verifier preset defaut pr chaque instrument (nm)
---> faire une liste de 3 presets par patch (repos, etat1-2-3)
-- creer un instrument cache affichant du text
+- faire une liste de 3 presets par patch (repos, etat1-2-3)
+- finir instrument cache affichant du text
 
 crossplateforme
 - probleme de la version de gem sous 12.04
+- binaire gemvertexbuffer pour windows
 
 optimisation
 - faire adaptation ˆ la puissance
