@@ -1,11 +1,11 @@
-#N canvas 292 162 807 747 10;
+#N canvas 370 184 787 740 10;
 #X declare -path lib/Gem -lib Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
 lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
 ;
-#X obj -127 -16 cnv 15 800 740 empty empty egregore 14 12 0 26 -1 -262144
+#X obj -122 -16 cnv 15 776 730 empty empty egregore 14 12 0 26 -1 -262144
 0;
-#N canvas 134 182 1149 718 nom 0;
+#N canvas 120 217 1149 718 nom 0;
 #X obj 100 100 cnv 15 768 85 empty empty instrument_selection 0 12
 0 10 -1 -191407 0;
 #N canvas 834 173 1085 641 sel_patch 0;
@@ -319,16 +319,16 @@ s;
 #X restore 47 53 pd on_off ----------;
 #X obj 431 356 vradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
-#X obj 101 133 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
+#X obj 100 133 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
+-1 -1 2;
+#X obj 255 133 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
+-1 -1 1;
+#X obj 410 133 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
-#X obj 256 133 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
-#X obj 409 133 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
-#X obj 562 133 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
-#X obj 715 133 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+#X obj 565 133 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
+-1 -1 1;
+#X obj 720 133 hradio 30 1 0 5 empty empty empty 0 -8 0 10 -262144
+-1 -1 1;
 #X msg 100 299 0;
 #X msg 231 301 1;
 #N canvas 348 271 637 432 color 0;
@@ -520,15 +520,15 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X restore 146 328 pd colors _____________________________________
 ;
 #X obj 479 575 mod 5;
-#X obj 102 133 cnv 15 150 52 empty 1-chdh_nom_patch_l mouches 5 14
+#X obj 100 133 cnv 15 150 52 empty 1-chdh_nom_patch_l mouches 5 14
 0 18 -258699 -262144 0;
-#X obj 256 133 cnv 15 150 52 empty 2-chdh_nom_patch_l emergence 5 14
+#X obj 255 133 cnv 15 150 52 empty 2-chdh_nom_patch_l emergence 5 14
 0 18 -233017 -1 0;
-#X obj 409 133 cnv 15 150 52 empty 3-chdh_nom_patch_l fluide 5 14 0
+#X obj 410 133 cnv 15 150 52 empty 3-chdh_nom_patch_l fluide 5 14 0
 18 -233017 -1 0;
-#X obj 562 133 cnv 15 150 52 empty 4-chdh_nom_patch_l morphing 5 14
+#X obj 565 133 cnv 15 150 52 empty 4-chdh_nom_patch_l morphing 5 14
 0 18 -233017 -1 0;
-#X obj 715 133 cnv 15 150 52 empty 5-chdh_nom_patch_l chaos 5 14 0
+#X obj 720 133 cnv 15 150 52 empty 5-chdh_nom_patch_l chaos 5 14 0
 18 -233017 -1 0;
 #X obj 803 522 route local;
 #X obj 705 523 route local;
@@ -541,40 +541,40 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 0;
 #X obj 79 442 cnv 15 768 1 empty empty empty 20 12 0 14 -258113 -66577
 0;
-#X obj 106 162 tgl 22 0 dummy_send dummy_receive empty 0 -6 0 8 -262144
+#X obj 104 162 tgl 22 0 dummy_send dummy_receive empty 0 -6 0 8 -262144
 -262144 -262144 0 1;
-#X obj 414 162 tgl 22 0 dummy_send dummy_receive empty 0 -6 0 8 -262144
+#X obj 415 162 tgl 22 0 dummy_send dummy_receive empty 0 -6 0 8 -262144
 -262144 -262144 0 1;
-#X obj 567 162 tgl 22 0 dummy_send dummy_receive empty 0 -6 0 8 -262144
+#X obj 570 162 tgl 22 0 dummy_send dummy_receive empty 0 -6 0 8 -262144
 -262144 -262144 0 1;
-#X obj 720 162 tgl 22 0 dummy_send dummy_receive empty 0 -6 0 8 -262144
+#X obj 725 162 tgl 22 0 dummy_send dummy_receive empty 0 -6 0 8 -262144
 -262144 -262144 0 1;
-#X obj 139 162 number_display;
-#X obj 193 162 number_display;
-#X obj 292 162 number_display;
-#X obj 346 162 number_display;
-#X obj 446 162 number_display;
-#X obj 500 162 number_display;
-#X obj 599 162 number_display;
-#X obj 653 162 number_display;
-#X obj 752 162 number_display;
-#X obj 806 162 number_display;
-#X obj 261 162 tgl 22 0 dummy_send dummy_receive empty 0 -6 0 8 -262144
+#X obj 137 162 number_display;
+#X obj 191 162 number_display;
+#X obj 291 162 number_display;
+#X obj 345 162 number_display;
+#X obj 447 162 number_display;
+#X obj 501 162 number_display;
+#X obj 602 162 number_display;
+#X obj 656 162 number_display;
+#X obj 757 162 number_display;
+#X obj 811 162 number_display;
+#X obj 260 162 tgl 22 0 dummy_send dummy_receive empty 0 -6 0 8 -262144
 -262144 -262144 0 1;
-#X obj 108 195 t b;
-#X obj 106 162 vradio 22 1 0 1 dummy_send dummy_receive empty 0 -8
+#X obj 107 195 t b;
+#X obj 104 162 vradio 22 1 0 1 dummy_send dummy_receive empty 0 -8
 0 10 -262144 -262144 -262144 0;
-#X obj 261 194 t b;
-#X obj 261 162 vradio 22 1 0 1 dummy_send dummy_receive empty 0 -8
+#X obj 260 194 t b;
+#X obj 260 162 vradio 22 1 0 1 dummy_send dummy_receive empty 0 -8
 0 10 -262144 -262144 -262144 0;
-#X obj 414 194 t b;
-#X obj 414 162 vradio 22 1 0 1 dummy_send dummy_receive empty 0 -8
+#X obj 415 194 t b;
+#X obj 415 162 vradio 22 1 0 1 dummy_send dummy_receive empty 0 -8
 0 10 -262144 -262144 -262144 0;
-#X obj 567 194 t b;
-#X obj 567 162 vradio 22 1 0 1 dummy_send dummy_receive empty 0 -8
+#X obj 570 194 t b;
+#X obj 570 162 vradio 22 1 0 1 dummy_send dummy_receive empty 0 -8
 0 10 -262144 -262144 -262144 0;
-#X obj 720 194 t b;
-#X obj 720 162 vradio 22 1 0 1 dummy_send dummy_receive empty 0 -8
+#X obj 725 194 t b;
+#X obj 725 162 vradio 22 1 0 1 dummy_send dummy_receive empty 0 -8
 0 10 -262144 -262144 -262144 0;
 #X connect 1 0 2 0;
 #X connect 2 0 8 0;
@@ -656,8 +656,8 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X connect 75 0 74 0;
 #X connect 76 0 56 0;
 #X connect 77 0 76 0;
-#X coords 0 -1 1 1 768 85 2 100 100;
-#X restore -118 44 pd nom;
+#X coords 0 -1 1 1 770 85 2 100 100;
+#X restore -118 45 pd nom;
 #N canvas 601 304 657 466 cpu 0;
 #X obj 26 114 cputime;
 #X obj 26 69 metro 1000;
@@ -684,7 +684,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 100 100 cnv 15 220 54 empty empty empty 20 12 0 14 -1 -66577
 0;
 #X obj 219 187 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 11 256;
+-1 -228856 14 256;
 #X obj 271 63 r cpu2;
 #X obj 47 240 tgl 40 0 empty start_stop_ext empty 0 -6 0 8 -258699
 -258699 -33289 0 1;
@@ -743,7 +743,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X connect 37 0 26 0;
 #X connect 38 0 26 0;
 #X coords 0 -1 1 1 220 54 2 100 100;
-#X restore 439 -11 pd cpu;
+#X restore 434 -11 pd cpu;
 #N canvas 471 105 450 300 config_button 0;
 #X obj 100 100 hradio 22 1 0 3 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
@@ -1136,9 +1136,9 @@ empty 0 -8 0 10 -262144 -1 -1 600 256;
 #X connect 2 0 3 0;
 #X coords 0 -1 1 1 66 22 2 100 100;
 #X restore 250 -4 pd config_button;
-#X obj -118 130 cnv 15 768 581 empty empty empty 20 12 0 14 -258113
+#X obj -118 130 cnv 15 770 581 empty empty empty 20 12 0 14 -258113
 -66577 0;
-#X obj -117 134 cnv 15 766 576 empty empty empty 20 12 0 14 -1 -66577
+#X obj -117 134 cnv 15 768 576 empty empty empty 20 12 0 14 -1 -66577
 0;
 #N canvas 603 235 819 389 rot 0;
 #N canvas 53 88 1303 564 symbol2cnv 0;
