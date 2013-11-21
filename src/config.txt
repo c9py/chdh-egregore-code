@@ -2,3 +2,5 @@ custom_size 1920 1200
 custom_offset 100 30
 size 2
 position 0
+fps 0
+fsaa 1
