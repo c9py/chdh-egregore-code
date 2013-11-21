@@ -1,11 +1,11 @@
-#N canvas 436 331 808 748 10;
+#N canvas 434 331 808 748 10;
 #X declare -path lib/Gem -lib Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
 lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
 ;
 #X obj -127 -16 cnv 15 800 740 empty empty egregore 14 12 0 26 -1 -262144
 0;
-#N canvas 2163 87 699 477 save 0;
+#N canvas 335 357 699 477 save 0;
 #X obj 16 34 vradio 15 1 0 6 empty empty empty 0 -6 0 8 -66577 -262144
 -262144 0;
 #X text 36 32 1;
@@ -549,15 +549,15 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 100 100 cnv 15 600 302 empty empty fader 0 12 0 10 -1 -191407
 0;
 #X obj 100 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -228856
--1 -1 12047 1;
+-1 -1 0 1;
 #X obj 175 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
--1 -1 25500 1;
+-1 -1 0 1;
 #X obj 250 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -228856
 -1 -1 0 1;
 #X obj 325 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
 -1 -1 0 1;
 #X obj 400 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -228856
--1 -1 25500 1;
+-1 -1 0 1;
 #X obj 550 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -233017
 -1 -1 25500 1;
 #X obj 625 122 vsl 75 256 0 127 0 0 empty empty empty 0 -8 0 8 -262144
@@ -1121,7 +1121,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X restore -113 242 pd slider;
 #N canvas 683 102 256 582 vol 0;
 #X obj 100 102 vsl 75 350 0 127 0 0 empty empty empty 0 -8 0 8 -228856
--1 -1 17038 1;
+-1 -1 16488 1;
 #N canvas 50 110 366 430 vol 0;
 #X obj 118 400 outlet;
 #X obj 19 12 inlet;
@@ -1883,7 +1883,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 100 100 cnv 15 220 54 empty empty empty 20 12 0 14 -1 -66577
 0;
 #X obj 219 187 nbx 3 22 0 127 0 0 empty empty %CPU -48 10 0 16 -228856
--1 -228856 28 256;
+-1 -228856 30 256;
 #X obj 271 63 r cpu2;
 #X obj 47 240 tgl 40 0 empty start_stop_ext empty 0 -6 0 8 -258699
 -258699 -33289 0 1;
@@ -1953,7 +1953,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 33 341 cnv 15 360 50 empty empty empty 20 12 0 14 -191407 -66577
 0;
 #X obj 33 116 vradio 15 1 0 14 window_size_ext window_size_file empty
-0 -6 0 8 -262144 -1 -1 13;
+0 -6 0 8 -262144 -1 -1 2;
 #X obj 52 117 cnv 15 50 12 empty empty 320x240px 0 7 0 12 -228856 -1
 0;
 #X obj 33 98 cnv 15 50 12 empty empty SIZE 0 7 0 14 -228856 -1 0;
@@ -1984,7 +1984,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 229 97 cnv 15 50 12 empty empty HORIZONTAL 0 7 0 14 -228856
 -1 0;
 #X obj 229 116 vradio 15 1 0 11 window_position_ext window_position_file
-empty 0 -6 0 8 -262144 -33289 -33289 10;
+empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 248 147 cnv 15 50 12 empty empty 1024px 0 7 0 12 -228856 -1
 0;
 #X obj 248 162 cnv 15 50 12 empty empty 1280px 0 7 0 12 -228856 -1
@@ -2036,7 +2036,7 @@ empty 0 -8 0 10 -262144 -1 -1 800 256;
 #X obj 248 266 cnv 15 50 12 empty empty Custom 0 7 0 12 -228856 -1
 0;
 #X obj 265 303 nbx 5 14 -1e+37 1e+37 0 0 custom_offset_y_ext custom_offset_y_file
-empty 0 -8 0 10 -262144 -1 -1 -214 256;
+empty 0 -8 0 10 -262144 -1 -1 30 256;
 #X obj 248 286 cnv 15 15 12 empty empty X 0 7 0 12 -228856 -1 0;
 #X obj 248 302 cnv 15 15 12 empty empty Y 0 7 0 12 -228856 -1 0;
 #X obj 53 313 nbx 5 14 -1e+37 1e+37 0 0 custom_size_x_ext custom_size_x_file
@@ -2044,7 +2044,7 @@ empty 0 -8 0 10 -262144 -1 -1 800 256;
 #X obj 113 313 nbx 5 14 -1e+37 1e+37 0 0 custom_size_y_ext custom_size_y_file
 empty 0 -8 0 10 -262144 -1 -1 600 256;
 #X restore 106 -9 pd config;
-#N canvas 96 757 260 296 engine 1;
+#N canvas 94 783 260 296 engine 1;
 #N canvas 324 214 847 560 initialisation 0;
 #X obj 21 191 loadbang;
 #X obj 21 213 delay 100;
@@ -2183,7 +2183,7 @@ pairs;
 #X restore 44 -9 pd engine;
 #N canvas 532 121 450 300 config_button 0;
 #X obj 100 100 hradio 22 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
+-1 -1 0;
 #X obj 100 148 t b;
 #X obj 100 100 cnv 15 88 22 empty empty CONFIG 18 11 0 14 -233017 -66577
 0;
