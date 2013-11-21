@@ -1,4 +1,4 @@
-custom_size 800 600
-custom_offset 800 30
+custom_size 1920 1200
+custom_offset 100 30
 size 2
-position 1
+position 0
