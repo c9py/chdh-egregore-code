@@ -1,4 +1,4 @@
 custom_size 800 600
 custom_offset 800 30
-size 0
+size 2
 position 0
