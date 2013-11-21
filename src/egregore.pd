@@ -1,8 +1,10 @@
-#N canvas 311 87 785 736 10;
-#X declare -path lib/Gem -lib Gem -path abs -path lib/nusmuk-audio
--path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
-lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
--path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile;
+#N canvas 271 104 785 736 10;
+#X declare declare -lib /data/chdh-egregore-code/src/lib/Gem/Gem -lib
+/data/chdh-egregore-code/src/lib/Gem/l_386/Gem -lib /data/chdh-egregore-code/src/lib/Gem/l_ia64/Gem
+-lib Gem -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path
+lib/pmpd -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab
+-lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer -path lib/mrpeach
+-path lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj -122 -16 cnv 15 776 730 empty empty egregore 14 12 0 26 -1 -262144
 0;
 #N canvas 120 217 1149 718 nom 0;
@@ -722,7 +724,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X restore 434 -11 pd cpu;
 #N canvas 469 110 450 300 config_button 0;
 #X obj 100 100 hradio 22 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 148 t b;
 #X obj 100 100 cnv 15 66 22 empty empty empty 20 12 0 14 -262144 -66577
 0;
@@ -735,59 +737,61 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X restore 407 -4 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 22 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
+-1 -1 1;
 #X obj 100 148 t b;
-#N canvas 97 783 260 296 engine 0;
-#N canvas 322 219 847 560 initialisation 0;
-#X obj 21 191 loadbang;
-#X obj 21 213 delay 100;
-#X obj 21 153 s gemwin;
-#X obj 22 106 loadbang;
-#X obj 21 235 t b b b b b b;
-#X obj 97 260 s lb;
-#X obj 85 289 s lb0;
-#X obj 73 310 s lb1;
-#X obj 62 337 s lb2;
-#X obj 52 359 s lb3;
-#X obj 29 388 s lb4;
-#X obj 238 204 loadbang;
-#X msg 255 285 1;
-#X obj 255 307 s metro;
-#X msg 238 340 dsp 1;
-#X obj 238 362 s pd;
-#X obj 238 226 delay 200;
-#X obj 238 248 t b b b;
-#X obj 385 211 r lb3;
-#X msg 386 245 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
+#N canvas 95 783 260 296 engine 0;
+#N canvas 320 224 847 560 initialisation 0;
+#X obj 21 209 loadbang;
+#X obj 21 231 delay 100;
+#X obj 22 173 s gemwin;
+#X obj 21 253 t b b b b b b;
+#X obj 97 278 s lb;
+#X obj 85 307 s lb0;
+#X obj 73 328 s lb1;
+#X obj 62 355 s lb2;
+#X obj 52 377 s lb3;
+#X obj 29 406 s lb4;
+#X obj 238 222 loadbang;
+#X msg 257 303 1;
+#X obj 257 325 s metro;
+#X msg 238 358 dsp 1;
+#X obj 238 380 s pd;
+#X obj 238 244 delay 200;
+#X obj 238 266 t b b b;
+#X obj 385 229 r lb3;
+#X msg 385 263 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
 symbol mouches \; 2-chdh_nom_patch symbol emergence \; 2-chdh_nom_repertoire
 symbol emergence \; 3-chdh_nom_patch symbol fluide \; 3-chdh_nom_repertoire
 symbol fluide \; 4-chdh_nom_patch symbol morphing \; 4-chdh_nom_repertoire
 symbol morphing \; 5-chdh_nom_patch symbol chaos \; 5-chdh_nom_repertoire
 symbol chaos \;;
-#X obj 115 181 r reset_extern;
-#X msg 20 132 perspec -1 1 -1 1 4 150 \, view 0 0 4;
-#X obj 21 17 declare -path lib/Gem -lib Gem -path abs -path lib/nusmuk-audio
--path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
-lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
--path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile;
+#X obj 115 199 r reset_extern;
+#X msg 22 150 perspec -1 1 -1 1 4 150 \, view 0 0 4;
+#X obj 21 17 declare declare -lib /data/chdh-egregore-code/src/lib/Gem/Gem
+-lib /data/chdh-egregore-code/src/lib/Gem/l_386/Gem -lib /data/chdh-egregore-code/src/lib/Gem/l_ia64/Gem
+-lib Gem -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path
+lib/pmpd -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab
+-lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer -path lib/mrpeach
+-path lib/mrpeach/net -path lib/mrpeach/binfile, f 68;
+#X obj 22 124 r lb0;
 #X connect 0 0 1 0;
-#X connect 1 0 4 0;
-#X connect 3 0 21 0;
-#X connect 4 0 10 0;
-#X connect 4 1 9 0;
-#X connect 4 2 8 0;
-#X connect 4 3 7 0;
-#X connect 4 4 6 0;
-#X connect 4 5 5 0;
-#X connect 11 0 16 0;
-#X connect 12 0 13 0;
-#X connect 14 0 15 0;
-#X connect 16 0 17 0;
-#X connect 17 0 14 0;
-#X connect 17 1 12 0;
-#X connect 18 0 19 0;
-#X connect 20 0 1 0;
-#X connect 21 0 2 0;
+#X connect 1 0 3 0;
+#X connect 3 0 9 0;
+#X connect 3 1 8 0;
+#X connect 3 2 7 0;
+#X connect 3 3 6 0;
+#X connect 3 4 5 0;
+#X connect 3 5 4 0;
+#X connect 10 0 15 0;
+#X connect 11 0 12 0;
+#X connect 13 0 14 0;
+#X connect 15 0 16 0;
+#X connect 16 0 13 0;
+#X connect 16 1 11 0;
+#X connect 17 0 18 0;
+#X connect 19 0 1 0;
+#X connect 20 0 2 0;
+#X connect 22 0 20 0;
 #X restore 25 -94 pd initialisation ___________;
 #X obj 25 -33 egregore_server nusmuk ______;
 #X obj 25 -53 egregore_metro ______________;
