@@ -1,3 +1,6 @@
+# egregore launching script
+# chdh - 2013
+
 cd src
 cd bin
 cd Pd-0.45-3.win

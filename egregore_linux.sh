@@ -1,4 +1,8 @@
 #!/bin/bash
+# egregore launching script
+# chdh - 2013
+
+
 # put cpu to full speed since it reduce audio dropout
 # for i in `seq 0 15`; do cpufreq-selector -c $i --governor performance; done
 
