@@ -1,4 +1,4 @@
-#N canvas 267 114 785 736 10;
+#N canvas 265 119 785 736 10;
 #X declare declare -lib ../../../../src/lib/Gem/Gem -lib src/lib/Gem/l_386/Gem
 -lib src/lib/Gem/l_ia64/Gem -lib Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
@@ -738,7 +738,7 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 100 100 hradio 22 1 0 3 empty empty empty 0 -8 0 10 -262144
 -1 -1 1;
 #X obj 100 148 t b;
-#N canvas 91 783 260 296 engine 0;
+#N canvas 87 290 260 296 engine 0;
 #N canvas 316 234 847 560 initialisation 0;
 #X obj 21 209 loadbang;
 #X obj 21 231 delay 100;
