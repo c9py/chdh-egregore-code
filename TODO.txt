@@ -3,17 +3,8 @@ TODO
 patch cote client:
 ------------------
 
-clean patchs
-
-- faire une liste de 3 presets par patch (repos, etat1-2-3)
-
 crossplateforme
-- probleme de la version de gem sous 12.04
 - binaire gemvertexbuffer pour windows
-- touche escape sous windows
-
-optimisation
-- faire adaptation ˆ la puissance
 
 architecture client/serveur
 - penser demarrage automatique du download
