@@ -1,6 +1,6 @@
-#N canvas 0 243 697 337 10;
+#N canvas 50 253 697 337 10;
 #X obj 271 -111 tgl 15 0 image_quality empty empty 17 7 0 10 -262144
--1 -1 0 1;
+-1 -1 1 1;
 #X obj 291 -111 cnv 15 50 12 empty empty image_best_quality 0 7 0 14
 -262144 -1 0;
 #X obj 271 -90 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
@@ -11,20 +11,22 @@
 1;
 #X obj 291 -70 cnv 15 50 12 empty empty test_image 0 7 0 14 -262144
 -1 0;
-#N canvas 1 95 450 300 mire 0;
+#N canvas 50 105 450 300 mire 0;
 #X obj 15 23 inlet;
 #X obj 15 74 f;
 #X obj 63 24 loadbang;
 #X msg 61 53 0;
-#X obj 15 135 pix_image test.png;
 #X obj 15 106 gemhead;
-#X obj 15 171 rectangle 1.3333 1;
+#X obj 15 175 rectangle 1.3333 1;
+#X obj 15 155 pix_texture;
+#X obj 15 135 pix_image test.jpg;
 #X connect 0 0 1 0;
-#X connect 1 0 5 0;
+#X connect 1 0 4 0;
 #X connect 2 0 3 0;
 #X connect 3 0 1 0;
-#X connect 4 0 6 0;
-#X connect 5 0 4 0;
+#X connect 4 0 7 0;
+#X connect 6 0 5 0;
+#X connect 7 0 6 0;
 #X restore 270 43 pd mire;
 #N canvas 50 100 450 300 test_sound 0;
 #X obj 44 225 throw~ dac1;
@@ -237,7 +239,7 @@
 #X connect 78 2 54 0;
 #X connect 78 3 77 0;
 #X restore 13 -190 pd window_size_position;
-#N canvas -4 50 1112 582 savefile____________ 0;
+#N canvas 0 50 1112 582 savefile____________ 0;
 #X obj 33 526 textfile;
 #X obj 33 69 r save_window_settings;
 #X obj 581 125 textfile;
@@ -395,7 +397,7 @@
 #X msg 40 185 1000 \$1;
 #X obj 40 307 i;
 #X obj 40 268 min 50;
-#X floatatom 58 350 5 0 0 0 - - -;
+#X floatatom 58 350 5 0 0 0 - - -, f 5;
 #X obj 40 325 change -1;
 #X obj 40 288 max 1;
 #X obj 40 229 env- 50;
