@@ -1,4 +1,4 @@
-#N canvas 50 253 697 337 10;
+#N canvas 50 258 697 337 10;
 #X obj 271 -111 tgl 15 0 image_quality empty empty 17 7 0 10 -262144
 -1 -1 1 1;
 #X obj 291 -111 cnv 15 50 12 empty empty image_best_quality 0 7 0 14
@@ -349,17 +349,18 @@
 #X connect 8 0 2 0;
 #X connect 8 0 3 0;
 #X restore 13 -169 pd GPU_optimisation____;
-#N canvas 664 161 589 314 destroy_____________ 0;
+#N canvas 662 166 589 314 destroy_____________ 0;
 #X obj 46 94 gemkeyname;
 #X obj 103 116 sel Escape;
-#X obj 209 100 key;
-#X obj 209 124 sel 27;
+#X obj 347 92 key;
+#X obj 347 116 sel 27;
 #X msg 103 250 0;
 #X obj 103 273 s start_stop_ext;
-#X obj 379 98 gemkeyboard;
-#X obj 379 121 sel 53;
-#X obj 261 96 keyname;
-#X obj 300 123 sel Escape;
+#X obj 185 94 gemkeyboard;
+#X obj 185 117 sel 53 27;
+#X text 47 73 Gem / linux;
+#X text 183 72 Gem / osX \, Win;
+#X text 345 68 pd / Linux \, osX \, Win;
 #X connect 0 1 1 0;
 #X connect 1 0 4 0;
 #X connect 2 0 3 0;
@@ -367,8 +368,7 @@
 #X connect 4 0 5 0;
 #X connect 6 0 7 0;
 #X connect 7 0 4 0;
-#X connect 8 1 9 0;
-#X connect 9 0 4 0;
+#X connect 7 1 4 0;
 #X restore 13 -149 pd destroy_____________;
 #N canvas 1603 235 683 576 framerate___________ 0;
 #X obj 87 26 cnv 15 50 12 empty empty framerate 0 7 0 14 -262144 -1
