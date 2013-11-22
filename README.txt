@@ -1,21 +1,22 @@
 egregore - source
 chdh - 2013
-v 0.1
+v 0.1 / alpha
 --
 
 ------------------ Intro --
 This is an adptation of the patch used by chdh for its performance egregore in 2011-2013. 
 
 ------------------ Content --
-bla bla bla
+bla bla
 
 ------------------ Usage --
 
 -- OSX --
 install:
-double-click egregore.dmg--> install egregore.app dans /Applications
+Copy the directory where you want on your computer.
+
 run:
-double-click egregore.app
+Right-click on the "egregore_osx.sh" file. CHoose "Open file with..." and then choose "Utilities/Terminal" 
 
 -- linux --
 install:
@@ -24,16 +25,18 @@ you need at least (pd 0.43+ and gem 0.93.3),  (attention probleme avec la 12.04 
 --> si probleme http://puredata.info/downloads/pd-extended
 
 run:
-bash egregore/egregore.sh
+double-click on "egregore_linux.sh" and choose "Open in Terminal"
 
 -- windows --
+---> The patch is not working yet for windows
 install:
-- install pd
+- Copy the directory where you want in your computer
+
 run:
-- double-click egregore/egregore.bat
+- double-click "egregore.bat"
 
 ----------------------- sources ------
 -- dans src/
 
 ----------------------- License --
-This is a free open source software. See License.txt for more details.
+See License.txt for more details.
