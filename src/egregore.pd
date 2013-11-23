@@ -1,10 +1,10 @@
-#N canvas 263 124 785 736 10;
+#N canvas 259 294 785 736 10;
 #X declare declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
--lib src/lib/Gem/l_386/Gem -lib src/lib/Gem/l_ia64/Gem -lib Gem -path
-abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path
-lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab
--path lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path
-lib/mrpeach/binfile;
+-lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -lib Gem -path abs -path
+lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore
+-path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path
+lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile
+;
 #X obj -122 -16 cnv 15 776 730 empty empty egregore 14 12 0 26 -1 -262144
 0;
 #N canvas 120 217 1149 718 nom 0;
@@ -737,10 +737,10 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X restore 407 -4 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 22 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 100 148 t b;
-#N canvas 85 323 260 296 engine 0;
-#N canvas 314 239 847 560 initialisation 0;
+#N canvas 83 356 260 296 engine 0;
+#N canvas 312 244 847 560 initialisation 0;
 #X obj 21 209 loadbang;
 #X obj 21 231 delay 100;
 #X obj 22 173 s gemwin;
@@ -769,7 +769,7 @@ symbol chaos \;;
 #X msg 22 150 perspec -1 1 -1 1 4 150 \, view 0 0 4;
 #X obj 22 124 r lb0;
 #X obj 23 16 declare declare -lib ../../../../src/lib/Gem/Gem -lib
-../../../../../lib/Gem/Gem -lib src/lib/Gem/l_386/Gem -lib src/lib/Gem/l_ia64/Gem
+../../../../../lib/Gem/Gem -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem
 -lib Gem -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path
 lib/pmpd -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab
 -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer -path lib/mrpeach
