@@ -34,3 +34,8 @@ http://margopowell.wordpress.com/2012/04/25/using-dmgcreator-to-package-air-apps
 --> plein ecran info en tcl : pdsend "pd [winfo screenheight .]"
 --> background noir : set ::canvas_fill "black"
 
+erreur ubuntu:
+intel_do_flush_locked failed : no such file
+
+kiosk plugin?
+
