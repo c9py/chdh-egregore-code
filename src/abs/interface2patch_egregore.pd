@@ -1,4 +1,4 @@
-#N canvas 0 83 1920 972 10;
+#N canvas 50 88 1869 972 10;
 #X obj 124 862 pack f f s;
 #X msg 124 887 \; \$3 \$1 \$2;
 #X obj 30 73 route interface;
@@ -164,8 +164,8 @@ r_save recall recallf r_loadf;
 #X msg 335 472 read \$1 \, recall 6;
 #X obj 296 318 route 6;
 #X msg 344 338 put 24 foo \, put 15 foo;
-#X msg 894 323 symbol ../\$1/rythme.chdh;
-#X msg 326 453 symbol ../\$1/paramettre.chdh;
+#X msg 894 323 symbol ../instruments/\$1/rythme.chdh;
+#X msg 326 453 symbol ../instruments/\$1/paramettre.chdh;
 #X connect 0 0 1 0;
 #X connect 0 0 93 0;
 #X connect 2 0 103 0;
