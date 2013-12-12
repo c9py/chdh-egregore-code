@@ -1,5 +1,5 @@
-#N canvas 259 294 785 736 10;
-#X declare declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
+#N canvas 255 304 785 736 10;
+#X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -lib Gem -path abs -path
 lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore
 -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path
@@ -739,8 +739,8 @@ color 10 22 \; 5-chdh_nom_patch_l color 10 22;
 #X obj 100 100 hradio 22 1 0 3 empty empty empty 0 -8 0 10 -262144
 -1 -1 1;
 #X obj 100 148 t b;
-#N canvas 83 356 260 296 engine 0;
-#N canvas 312 244 847 560 initialisation 0;
+#N canvas 79 422 260 296 engine 0;
+#N canvas 310 249 847 560 initialisation 0;
 #X obj 21 209 loadbang;
 #X obj 21 231 delay 100;
 #X obj 22 173 s gemwin;
@@ -768,12 +768,12 @@ symbol chaos \;;
 #X obj 115 199 r reset_extern;
 #X msg 22 150 perspec -1 1 -1 1 4 150 \, view 0 0 4;
 #X obj 22 124 r lb0;
-#X obj 23 16 declare declare -lib ../../../../src/lib/Gem/Gem -lib
-../../../../../lib/Gem/Gem -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem
--lib Gem -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path
-lib/pmpd -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab
--lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer -path lib/mrpeach
--path lib/mrpeach/net -path lib/mrpeach/binfile, f 68;
+#X obj 23 16 declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
+-lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -lib Gem -path abs -path
+lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore
+-path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path
+lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile
+, f 68;
 #X connect 0 0 1 0;
 #X connect 1 0 3 0;
 #X connect 3 0 9 0;
@@ -796,16 +796,15 @@ lib/pmpd -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab
 #X obj 25 -33 egregore_server nusmuk ______;
 #X obj 25 -53 egregore_metro ______________;
 #X obj 25 -13 egregore_dac;
-#N canvas 743 225 450 300 instruments_______________ 0;
-#X obj 15 35 mouches/mouches mouches 1;
-#X obj 15 55 emergence/emergence emergence 2;
-#X obj 15 74 fluide/fluide fluide 3;
-#X obj 15 95 morphing/morphing morphing 4;
-#X obj 15 115 chaos/chaos chaos 5;
+#N canvas 741 230 450 300 instruments_______________ 0;
+#X obj 15 35 instruments/mouches/mouches mouches 1;
+#X obj 15 55 instruments/emergence/emergence emergence 2;
+#X obj 15 74 instruments/fluide/fluide fluide 3;
+#X obj 15 95 instruments/morphing/morphing morphing 4;
+#X obj 15 115 instruments/chaos/chaos chaos 5;
 #X restore 25 -73 pd instruments_______________;
 #N canvas 465 164 1029 606 init_cgf_live_____________ 0;
 #X restore 25 109 pd init_cgf_live_____________;
-#X obj 25 28 render/render _______________;
 #X obj 25 48 live/param_down _____________;
 #X obj 25 68 live/param_read _____________;
 #X obj 25 88 live/text_display ___________;
@@ -1079,6 +1078,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 -1 0;
 #X obj 474 297 cnv 15 50 12 empty empty ON 0 7 0 12 -228856 -1 0;
 #X restore 25 129 pd config ___________________;
+#X obj 25 28 render ______________________;
 #X coords 0 296 1 295 100 20 0;
 #X restore 100 61 pd engine;
 #X obj 100 100 cnv 15 66 22 empty empty empty 20 12 0 14 -262144 -66577
