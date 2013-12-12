@@ -1,10 +1,10 @@
 egregore - source
 chdh - 2013
-v 0.1 / alpha
+v 0.2 / alpha
 --
 
 ------------------ Intro --
-This is an adptation of the patch used by chdh for its performance egregore in 2011-2013. 
+This is an adptation of the patch used by chdh for the performance egregore in 2011-2013. 
 
 ------------------ Content --
 bla bla
