@@ -4,7 +4,7 @@ patch cote client:
 ------------------
 
 crossplateforme
-- binaire gemvertexbuffer pour windows
+- sous linux, ne pas creer de fenettre au demarage, afin de regler la taille avant la creation, car plantage parfois
 
 architecture client/serveur
 - penser demarrage automatique du download
