@@ -1,0 +1,106 @@
+#N canvas 667 299 809 606 10;
+#X obj -85 -52 cnv 15 800 600 empty empty empty 20 12 0 14 -1 -66577
+0;
+#X obj 256 253 cnv 15 310 255 empty empty empty 20 12 0 14 -262144
+-66577 0;
+#X obj 260 258 instrument_interface;
+#X obj 260 291 fader_interface;
+#X obj 260 306 fader_interface;
+#X obj 260 321 fader_interface;
+#X obj 260 336 fader_interface;
+#X obj 260 351 fader_interface;
+#X obj 260 366 fader_interface;
+#X obj 260 381 fader_interface;
+#X obj 260 396 fader_interface;
+#X obj 260 411 fader_interface;
+#X obj 260 426 fader_interface;
+#X obj 260 441 fader_interface;
+#X obj 260 456 fader_interface;
+#X obj 260 471 fader_interface;
+#X obj 260 486 fader_interface;
+#X obj 255 -48 cnv 15 310 270 empty empty empty 20 12 0 14 -262144
+-66577 0;
+#X obj 260 -42 instrument_interface;
+#X obj 260 -10 fader_interface;
+#X obj 260 5 fader_interface;
+#X obj 260 20 fader_interface;
+#X obj 260 35 fader_interface;
+#X obj 260 50 fader_interface;
+#X obj 260 65 fader_interface;
+#X obj 260 80 fader_interface;
+#X obj 260 95 fader_interface;
+#X obj 260 110 fader_interface;
+#X obj 260 125 fader_interface;
+#X obj 260 140 fader_interface;
+#X obj 260 155 fader_interface;
+#X obj 260 170 fader_interface;
+#X obj 260 185 fader_interface;
+#X obj 260 200 fader_interface;
+#X obj -65 346 cnv 15 310 190 empty empty empty 20 12 0 14 -262144
+-66577 0;
+#X obj -60 349 instrument_interface;
+#X obj -60 381 fader_interface;
+#X obj -60 396 fader_interface;
+#X obj -60 411 fader_interface;
+#X obj -60 426 fader_interface;
+#X obj -60 441 fader_interface;
+#X obj -60 456 fader_interface;
+#X obj -60 471 fader_interface;
+#X obj -60 486 fader_interface;
+#X obj -60 501 fader_interface;
+#X obj -60 516 fader_interface;
+#X obj -65 105 cnv 15 310 235 empty empty empty 20 12 0 14 -262144
+-66577 0;
+#X obj -60 109 instrument_interface;
+#X obj -60 186 fader_interface;
+#X obj -60 141 fader_interface;
+#X obj -60 156 fader_interface;
+#X obj -60 171 fader_interface;
+#X obj -60 201 fader_interface;
+#X obj -60 216 fader_interface;
+#X obj -60 231 fader_interface;
+#X obj -60 246 fader_interface;
+#X obj -60 261 fader_interface;
+#X obj -60 276 fader_interface;
+#X obj -60 291 fader_interface;
+#X obj -60 306 fader_interface;
+#X obj -60 321 fader_interface;
+#X obj -64 -46 cnv 15 310 145 empty empty empty 20 12 0 14 -262144
+-66577 0;
+#X obj -60 -41 instrument_interface;
+#X obj -60 21 fader_interface;
+#X obj -60 -9 fader_interface;
+#X obj -60 6 fader_interface;
+#X obj -60 36 fader_interface;
+#X obj -60 51 fader_interface;
+#X obj -60 66 fader_interface;
+#X obj -60 81 fader_interface;
+#X obj 574 -46 cnv 15 100 20 empty empty empty 20 12 0 14 -262144 -66577
+0;
+#X obj 576 96 vsl 15 128 0 127 0 0 empty empty empty 0 -9 0 10 -262144
+-1 -1 0 1;
+#X text 579 228 main volume;
+#N canvas 50 92 450 300 engine______ 0;
+#X restore 578 -44 pd engine______;
+#X obj 574 -21 cnv 15 100 20 empty empty empty 20 12 0 14 -262144 -66577
+0;
+#N canvas 50 92 450 300 config______ 0;
+#X restore 578 -19 pd config______;
+#X obj 574 10 cnv 15 100 20 empty empty empty 20 12 0 14 -262144 -66577
+0;
+#N canvas 50 102 450 300 cpu1 0;
+#X floatatom 153 100 5 0 0 0 - - -, f 5;
+#X coords 0 -1 1 1 85 15 1 100 100;
+#X restore 575 12 pd cpu1;
+#X obj 574 40 cnv 15 100 20 empty empty empty 20 12 0 14 -262144 -66577
+0;
+#N canvas 50 102 450 300 cpu2 0;
+#X floatatom 153 100 5 0 0 0 - - -, f 5;
+#X coords 0 -1 1 1 85 15 1 100 100;
+#X restore 575 42 pd cpu2;
+#X obj 574 70 cnv 15 100 20 empty empty empty 20 12 0 14 -262144 -66577
+0;
+#N canvas 50 102 450 300 fps 0;
+#X floatatom 153 100 5 0 0 0 - - -, f 5;
+#X coords 0 -1 1 1 85 15 1 100 100;
+#X restore 575 72 pd fps;

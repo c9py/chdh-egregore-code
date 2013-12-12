@@ -1,0 +1,6 @@
+#N canvas 50 97 450 300 10;
+#X obj 103 100 hsl 128 15 0 127 0 0 empty empty empty -2 -8 0 10 -1
+-262144 -1 0 1;
+#X obj 234 100 cnv 15 165 15 empty \$0-canvas commentaire_fader 3 8
+0 10 -1 -228856 0;
+#X coords 0 -1 1 1 300 15 2 100 100;
