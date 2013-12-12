@@ -1,12 +1,12 @@
-#N canvas 50 87 811 443 10;
-#X obj 100 100 cnv 15 300 30 empty \$0-instrument mouches 2 7 0 14
+#N canvas 254 220 811 443 10;
+#X obj 100 100 cnv 15 300 30 empty \$0-instrument morphing 2 7 0 14
 -1 -228856 0;
 #X obj 250 115 bng 15 250 50 0 empty empty empty 17 7 0 10 -191407
 -262144 -262144;
 #X obj 250 100 tgl 15 0 dummy_send dummy_receive on_off 17 7 0 10 -258113
 -262144 -262144 1 1;
-#X obj 101 116 nbx 4 14 -1e+37 1e+37 0 0 empty empty vol 50 7 0 10
--1 -262144 -262144 80 256;
+#X obj 101 116 nbx 2 14 -1e+37 1e+37 0 0 empty empty dB 30 8 0 10 -1
+-262144 -262144 82 256;
 #X obj 265 115 bng 15 250 50 0 empty empty empty 17 7 0 10 -191407
 -262144 -262144;
 #X obj 280 115 bng 15 250 50 0 empty empty empty 17 7 0 10 -191407
@@ -36,8 +36,6 @@
 #X obj 250 298 list prepend interface local \$1 interpol interp;
 #X obj 250 359 s chdh_pre;
 #X msg 265 231 1 0 0 0 0 0;
-#X msg 280 251 0 0 0 0 0 1;
-#X msg 295 271 1 0 0 0 0 0;
 #X obj 347 331 print;
 #X obj 250 327 list trim;
 #X obj 29 175 route on_off volume_out;
@@ -46,11 +44,13 @@
 #X obj 95 247 / 2;
 #X obj 95 270 int;
 #X obj 95 291 change;
+#X msg 280 251 0 0 1 0 0 0;
+#X msg 295 271 0 0 0 1 0 0;
 #X connect 1 0 26 0;
 #X connect 2 0 21 0;
 #X connect 4 0 29 0;
-#X connect 5 0 30 0;
-#X connect 6 0 31 0;
+#X connect 5 0 38 0;
+#X connect 6 0 39 0;
 #X connect 7 0 11 0;
 #X connect 9 0 10 0;
 #X connect 10 0 14 0;
@@ -59,7 +59,7 @@
 #X connect 14 1 16 0;
 #X connect 15 0 7 0;
 #X connect 16 0 15 0;
-#X connect 17 0 34 0;
+#X connect 17 0 32 0;
 #X connect 18 0 19 0;
 #X connect 19 0 2 0;
 #X connect 20 0 24 0;
@@ -67,16 +67,16 @@
 #X connect 22 0 23 0;
 #X connect 23 0 21 1;
 #X connect 26 0 27 0;
-#X connect 27 0 33 0;
+#X connect 27 0 31 0;
 #X connect 29 0 27 0;
-#X connect 30 0 27 0;
-#X connect 31 0 27 0;
-#X connect 33 0 28 0;
-#X connect 34 0 18 0;
-#X connect 34 1 35 0;
+#X connect 31 0 28 0;
+#X connect 32 0 18 0;
+#X connect 32 1 33 0;
+#X connect 33 0 34 0;
+#X connect 34 0 35 0;
 #X connect 35 0 36 0;
 #X connect 36 0 37 0;
-#X connect 37 0 38 0;
-#X connect 38 0 39 0;
-#X connect 39 0 3 0;
+#X connect 37 0 3 0;
+#X connect 38 0 27 0;
+#X connect 39 0 27 0;
 #X coords 0 -1 1 1 300 30 1 100 100;
