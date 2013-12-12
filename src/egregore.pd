@@ -1,10 +1,9 @@
 #N canvas 391 32 635 607 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
--lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -lib Gem -path abs -path
-lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore
--path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path
-lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile
-;
+-lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
+-path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
+lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
+-path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj -85 -52 cnv 15 630 600 empty empty egregore 5 8 0 14 -1 -228856
 0;
 #X obj 227 238 cnv 15 302 244 empty empty empty 20 12 0 14 -191407
@@ -46,9 +45,9 @@ lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/bi
 #X obj 129 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 193 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 62 256;
+-1 -262144 -262144 20 256;
 #X obj 230 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 4 256;
+10 -1 -262144 -262144 5 256;
 #X connect 1 0 6 0;
 #X connect 2 0 4 0;
 #X connect 3 0 2 0;
@@ -93,7 +92,7 @@ lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/bi
 #X restore 227 510 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 2;
 #X obj 100 148 t b;
 #N canvas 79 422 260 296 engine 0;
 #N canvas 310 249 847 560 initialisation 0;
@@ -125,11 +124,10 @@ symbol chaos \;;
 #X msg 22 150 perspec -1 1 -1 1 4 150 \, view 0 0 4;
 #X obj 22 124 r lb0;
 #X obj 23 16 declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
--lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -lib Gem -path abs -path
-lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore
--path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path
-lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile
-;
+-lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
+-path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
+lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
+-path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile;
 #X connect 0 0 1 0;
 #X connect 1 0 3 0;
 #X connect 3 0 9 0;
