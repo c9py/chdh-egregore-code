@@ -1,4 +1,4 @@
-#N canvas 327 113 583 572 10;
+#N canvas 325 118 583 572 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
@@ -45,9 +45,9 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 27 256;
+-1 -262144 -262144 23 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 5 256;
+10 -1 -262144 -262144 6 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -62,7 +62,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 100 204 delay 1000;
 #X obj 100 258 f 1;
 #X obj 140 102 tgl 15 0 empty start_stop_ext render -37 7 0 10 -258113
--262144 -262144 1 1;
+-262144 -262144 0 1;
 #X connect 0 0 5 0;
 #X connect 1 0 3 0;
 #X connect 2 0 1 0;
@@ -123,9 +123,9 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X restore 261 490 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
+-1 -1 0;
 #X obj 100 148 t b;
-#N canvas 75 488 260 306 engine 0;
+#N canvas 73 521 260 306 engine 0;
 #N canvas 310 249 847 560 initialisation 0;
 #X obj 21 209 loadbang;
 #X obj 21 231 delay 100;
@@ -190,9 +190,9 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 15 95 instruments/morphing/morphing morphing 4;
 #X obj 15 115 instruments/chaos/chaos chaos 5;
 #X restore 25 -63 pd instruments_______________;
-#X obj 25 58 live/param_down _____________;
-#X obj 25 78 live/param_read _____________;
-#X obj 25 98 live/text_display ___________;
+#X obj 25 79 live/param_down _____________;
+#X obj 25 99 live/param_read _____________;
+#X obj 25 119 live/text_display ___________;
 #X obj 25 -104 egregore_gemwin 50 __________;
 #N canvas 324 232 699 477 save_preset_______________ 0;
 #X obj 16 34 vradio 15 1 0 6 empty empty empty 0 -6 0 8 -66577 -262144
@@ -434,7 +434,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 474 297 cnv 15 50 12 empty empty ON 0 7 0 10 -228856 -1 0;
 #X restore 25 139 pd config ___________________;
 #X obj 25 38 render ______________________;
-#X obj 25 119 init_cfg_live _______________;
+#X obj 25 58 live/init_config ____________;
 #X coords 0 306 1 305 100 20 0;
 #X restore 100 61 pd engine;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
@@ -534,7 +534,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 0;
 #X obj 101 101 cnv 15 52 16 empty empty LIVE 14 9 0 10 -1 -228856 0
 ;
-#N canvas 0 22 361 96 live2 0;
+#N canvas 0 50 361 96 live2 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
@@ -544,7 +544,7 @@ to play it!;
 #X obj 125 146 r init_cfg_live;
 #X obj 100 175 f -1;
 #X msg 100 221 \; pd-live\$1 vis 1;
-#N canvas 0 22 372 107 live3 0;
+#N canvas 0 50 372 107 live3 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
@@ -552,19 +552,19 @@ to play it!;
 -1;
 #X text 33 32 replay live !;
 #X restore 233 226 pd live3;
-#N canvas 0 22 361 96 live1 0;
+#N canvas 0 50 361 96 live1 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
 #X text 7 29 A live is happening at the moment!!;
 #X restore 233 186 pd live1;
-#N canvas 0 22 361 96 live0 0;
+#N canvas 0 50 361 96 live0 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
 #X text 7 29 A live will happen soon. Stay connected to attend it;
 #X restore 233 166 pd live0;
-#N canvas 0 22 361 96 live-1 0;
+#N canvas 0 50 361 96 live-1 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
