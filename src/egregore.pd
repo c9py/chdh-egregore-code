@@ -1,4 +1,4 @@
-#N canvas 443 22 635 607 10;
+#N canvas 443 22 641 603 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
@@ -17,8 +17,6 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj -80 -27 cnv 15 302 139 empty empty empty 20 12 0 14 -191407
 -66577 0;
 #N canvas 358 194 657 466 cpu 0;
-#X obj 100 100 cnv 15 170 18 empty empty empty 20 12 0 14 -1 -66577
-0;
 #X obj 26 114 cputime;
 #X obj 26 69 metro 1000;
 #X msg 26 47 1;
@@ -42,46 +40,50 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 333 244 * 10;
 #X obj 386 247 * 10;
 #X obj 271 63 r cpu2;
-#X obj 129 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
+#X obj 100 100 cnv 15 157 18 empty empty empty 20 12 0 14 -262144 -66577
+0;
+#X obj 101 101 cnv 15 155 16 empty empty empty 20 12 0 14 -1 -66577
+0;
+#X obj 123 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
-#X obj 193 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 29 256;
-#X obj 230 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 6 256;
-#X connect 1 0 6 0;
-#X connect 2 0 4 0;
-#X connect 3 0 2 0;
-#X connect 4 0 1 0;
-#X connect 4 1 1 1;
-#X connect 5 0 25 0;
-#X connect 6 0 5 0;
+#X obj 187 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
+-1 -262144 -262144 59 256;
+#X obj 220 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
+10 -1 -262144 -262144 4 256;
+#X connect 0 0 5 0;
+#X connect 1 0 3 0;
+#X connect 2 0 1 0;
+#X connect 3 0 0 0;
+#X connect 3 1 0 1;
+#X connect 4 0 26 0;
+#X connect 5 0 4 0;
+#X connect 6 0 7 0;
 #X connect 7 0 8 0;
-#X connect 8 0 9 0;
-#X connect 8 1 9 1;
-#X connect 9 0 12 0;
-#X connect 10 0 15 0;
-#X connect 11 0 10 0;
-#X connect 12 0 19 0;
-#X connect 13 0 14 0;
-#X connect 14 0 24 0;
-#X connect 15 0 13 0;
-#X connect 16 0 3 0;
-#X connect 17 0 24 0;
+#X connect 7 1 8 1;
+#X connect 8 0 11 0;
+#X connect 9 0 14 0;
+#X connect 10 0 9 0;
+#X connect 11 0 18 0;
+#X connect 12 0 13 0;
+#X connect 13 0 25 0;
+#X connect 14 0 12 0;
+#X connect 15 0 2 0;
+#X connect 16 0 25 0;
+#X connect 17 0 19 0;
+#X connect 18 0 17 0;
 #X connect 18 0 20 0;
-#X connect 19 0 18 0;
+#X connect 19 0 10 0;
 #X connect 19 0 21 0;
-#X connect 20 0 11 0;
-#X connect 20 0 22 0;
-#X connect 21 0 12 1;
-#X connect 22 0 18 1;
-#X connect 23 0 26 0;
-#X coords 0 -1 1 1 170 18 2 100 100;
-#X restore 371 516 pd cpu;
+#X connect 20 0 11 1;
+#X connect 21 0 17 1;
+#X connect 22 0 27 0;
+#X coords 0 -1 1 1 157 18 2 100 100;
+#X restore 373 510 pd cpu;
 #N canvas 469 110 450 300 config_button 0;
 #X obj 100 148 t b;
 #X msg 100 220 \; pd-config vis 1;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty CONFIG 8 9 0 10 -1 -228856
@@ -92,7 +94,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X restore 227 510 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 100 148 t b;
 #N canvas 79 422 260 306 engine 0;
 #N canvas 310 249 847 560 initialisation 0;
@@ -284,10 +286,10 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 38 0 31 0;
 #X connect 39 0 31 0;
 #X restore 25 159 pd save_preset_______________;
-#N canvas 95 280 565 464 config 0;
+#N canvas 95 280 565 464 config 1;
 #X obj 7 10 cnv 15 555 440 empty empty SETTINGS 10 12 0 18 -1 -262144
 0;
-#X obj 24 67 cnv 15 520 380 empty empty WINDOW 10 12 0 17 -233017 -66577
+#X obj 24 67 cnv 15 520 350 empty empty WINDOW 10 12 0 17 -233017 -66577
 0;
 #X obj 43 341 cnv 15 360 50 empty empty empty 20 12 0 14 -191407 -66577
 0;
@@ -509,20 +511,22 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj -79 352 instrument_interface chaos 5;
 #X obj 228 239 instrument_interface fluide 3;
 #N canvas 328 284 450 300 volume 0;
-#X obj 100 100 cnv 15 105 15 empty empty empty 20 12 0 14 -1 -66577
+#X obj 100 100 cnv 15 157 18 empty empty empty 2 8 0 10 -262144 -262144
 0;
-#X obj 103 100 hsl 100 15 0 100 0 0 all_vol empty -10dB 0 8 0 10 -66577
--262144 -262144 8910 1;
 #X msg 135 48 90;
 #X obj 134 23 r lb3;
 #X msg 179 178 label \$1dB;
 #X obj 100 140 int;
 #X obj 100 168 - 100;
-#X connect 1 0 5 0;
+#X obj 101 101 cnv 15 155 16 empty empty main_vol 2 8 0 10 -1 -262144
+0;
+#X obj 154 102 hsl 100 14 0 100 0 0 all_vol empty -10dB 0 8 0 10 -66577
+-262144 -262144 0 1;
+#X connect 1 0 7 0;
 #X connect 2 0 1 0;
-#X connect 3 0 2 0;
-#X connect 4 0 1 0;
-#X connect 5 0 6 0;
-#X connect 6 0 4 0;
-#X coords 0 -1 1 1 105 15 2 100 100;
-#X restore 425 490 pd volume;
+#X connect 3 0 7 0;
+#X connect 4 0 5 0;
+#X connect 5 0 3 0;
+#X connect 7 0 4 0;
+#X coords 0 -1 1 1 157 18 2 100 100;
+#X restore 373 487 pd volume;
