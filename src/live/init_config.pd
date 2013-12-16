@@ -1,5 +1,5 @@
-#N canvas 349 625 667 341 10;
-#N canvas 1172 122 731 872 ask_cfg_file 1;
+#N canvas 347 630 667 341 10;
+#N canvas 1172 122 731 872 ask_cfg_file 0;
 #X msg 34 225 connect www.nimon.org 80;
 #X obj 162 189 list trim;
 #X msg 237 201 disconnect;
@@ -95,7 +95,7 @@ pairs;
 #X restore 317 65 pd ask_cfg_file;
 #X obj 317 42 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
 -1;
-#N canvas 408 280 984 741 parse_file 1;
+#N canvas 408 280 984 741 parse_file 0;
 #X obj 26 38 list-drip;
 #X obj 26 73 route 10;
 #X obj 71 97 sel 59;
@@ -297,3 +297,4 @@ pairs;
 #X connect 4 1 6 0;
 #X connect 6 0 5 0;
 #X connect 7 0 3 0;
+#X connect 8 0 7 0;
