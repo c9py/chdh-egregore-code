@@ -45,7 +45,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 29 256;
+-1 -262144 -262144 26 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
 10 -1 -262144 -262144 5 256;
 #X obj 123 57 f;
@@ -112,7 +112,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 100 148 t b;
 #X msg 100 220 \; pd-config vis 1;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty CONFIG 8 9 0 10 -1 -228856
@@ -524,10 +524,10 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj -79 -23 instrument_interface mouches 1;
 #X obj -79 121 instrument_interface emergence 2;
 #X obj -79 340 instrument_interface chaos 5;
-#N canvas 144 63 574 299 config_button 1;
+#N canvas 144 63 574 299 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 2;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty LIVE 14 9 0 10 -1 -228856 0
