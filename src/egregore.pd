@@ -1,4 +1,4 @@
-#N canvas 198 75 575 573 10;
+#N canvas 195 75 572 567 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
