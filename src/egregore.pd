@@ -1,4 +1,4 @@
-#N canvas 195 75 572 567 10;
+#N canvas 327 113 583 572 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
@@ -45,7 +45,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 27 256;
+-1 -262144 -262144 29 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
 10 -1 -262144 -262144 5 256;
 #X obj 123 57 f;
@@ -112,7 +112,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 100 148 t b;
 #X msg 100 220 \; pd-config vis 1;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty CONFIG 8 9 0 10 -1 -228856
@@ -123,7 +123,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X restore 261 490 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 148 t b;
 #N canvas 75 488 260 306 engine 0;
 #N canvas 310 249 847 560 initialisation 0;
@@ -313,7 +313,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 38 0 31 0;
 #X connect 39 0 31 0;
 #X restore 25 159 pd save_preset_______________;
-#N canvas 89 295 565 464 config 0;
+#N canvas 89 295 568 457 config 0;
 #X obj 7 10 cnv 15 555 440 empty empty SETTINGS 10 12 0 18 -1 -262144
 0;
 #X obj 24 67 cnv 15 520 350 empty empty WINDOW 10 12 0 17 -233017 -66577
@@ -452,9 +452,9 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X msg 179 178 label \$1dB;
 #X obj 100 140 int;
 #X obj 100 168 - 100;
-#X obj 101 101 cnv 15 155 16 empty empty main_vol 2 8 0 10 -1 -262144
+#X obj 100 100 cnv 15 110 15 empty empty empty 2 8 0 10 -1 -262144
 0;
-#X obj 154 102 hsl 100 14 0 100 0 0 all_vol empty -10dB 0 8 0 10 -66577
+#X obj 103 101 hsl 100 14 0 100 0 0 all_vol empty -10dB 0 8 0 10 -66577
 -262144 -262144 8910 1;
 #X connect 0 0 6 0;
 #X connect 1 0 0 0;
@@ -462,8 +462,8 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X connect 3 0 4 0;
 #X connect 4 0 2 0;
 #X connect 6 0 3 0;
-#X coords 0 -1 1 1 157 18 2 100 100;
-#X restore 322 490 pd volume;
+#X coords 0 -1 1 1 110 15 2 100 100;
+#X restore 174 -46 pd volume;
 #X obj -79 9 fader_interface mouches 0;
 #X obj -79 24 fader_interface mouches 1;
 #X obj -79 39 fader_interface mouches 2;
@@ -524,3 +524,54 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj -79 -23 instrument_interface mouches 1;
 #X obj -79 121 instrument_interface emergence 2;
 #X obj -79 340 instrument_interface chaos 5;
+#N canvas 144 63 574 299 config_button 1;
+#X obj 100 148 t b;
+#X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
+-1 -1 1;
+#X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
+0;
+#X obj 101 101 cnv 15 52 16 empty empty LIVE 14 9 0 10 -1 -228856 0
+;
+#N canvas 0 22 361 96 live2 0;
+#X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
+#X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
+0;
+#X text 7 29 A live is downloaded at the moment. Wait a few seconds
+to play it!;
+#X restore 233 206 pd live2;
+#X obj 125 146 r init_cfg_live;
+#X obj 100 175 f -1;
+#X msg 100 221 \; pd-live\$1 vis 1;
+#N canvas 0 22 372 107 live3 0;
+#X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
+#X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
+0;
+#X obj 12 32 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
+-1;
+#X text 33 32 replay live !;
+#X restore 233 226 pd live3;
+#N canvas 0 22 361 96 live1 0;
+#X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
+#X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
+0;
+#X text 7 29 A live is happening at the moment!!;
+#X restore 233 186 pd live1;
+#N canvas 0 22 361 96 live0 0;
+#X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
+#X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
+0;
+#X text 7 29 A live will happen soon. Stay connected to attend it;
+#X restore 233 166 pd live0;
+#N canvas 0 22 361 96 live-1 0;
+#X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
+#X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
+0;
+#X text 7 30 A live performance will happen on the XX XX XX. If you
+run the software at this moment you can attend it.;
+#X restore 233 146 pd live-1;
+#X connect 0 0 6 0;
+#X connect 1 0 0 0;
+#X connect 5 0 6 1;
+#X connect 6 0 7 0;
+#X coords 0 -1 1 1 54 18 2 100 100;
+#X restore 320 490 pd config_button;
