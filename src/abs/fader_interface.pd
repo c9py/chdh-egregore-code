@@ -1,8 +1,8 @@
-#N canvas 34 128 692 342 10;
+#N canvas 93 157 692 342 10;
 #X obj 103 100 hsl 128 15 0 127 0 0 empty empty empty -2 -8 0 10 -66577
 -262144 -1 0 1;
-#X obj 234 100 cnv 15 166 15 empty \$0-canvas rnd1 3 8 0 10 -1 -228856
-0;
+#X obj 234 100 cnv 15 141 15 empty \$0-canvas oscillations_amplitude
+3 8 0 10 -1 -228856 0;
 #X text 104 21 \$1 : nom patch;
 #X text 103 40 \$2 : numero control;
 #X obj 548 24 r \$1_nom_parametre;
@@ -41,4 +41,4 @@
 #X connect 19 0 20 0;
 #X connect 20 0 0 0;
 #X connect 22 0 17 0;
-#X coords 0 -1 1 1 300 15 2 100 100;
+#X coords 0 -1 1 1 275 15 2 100 100;
