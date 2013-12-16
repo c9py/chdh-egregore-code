@@ -1,1 +1,1 @@
-list  damping sinusoid sinus_rotation sinus_high circle circle_rotation square centre   sinus_vertical rotation_line exter rotation_square random_square line grid _   _ _ _ _ _ _ _ _ 
+list  damping sinus sinus_rotation sinus_high circle circle_rotation square center_attraction   sinus_vertical line_rotation external_attraction square_rotation random line grid _   _ _ _ _ _ _ _ _ 

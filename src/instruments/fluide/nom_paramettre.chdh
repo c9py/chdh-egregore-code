@@ -1,1 +1,1 @@
-list attraction_image_1 attraction_image_2 damping velocity speed_oscillation amplitude_oscilations initialisation attraction_center     _ random_image position_Y_img random_forces random_position split_10 sound_synthesis _   _ _ _ _ _ _ _ _ 
+list image_1_attraction image_2_attraction damping native_velocity oscillation_speed oscillations_amplitude input_attraction center_attraction     _ image_random image_y_position forces_random position_random position_split sound_synthesis _   _ _ _ _ _ _ _ _ 
