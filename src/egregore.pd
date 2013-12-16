@@ -1,4 +1,4 @@
-#N canvas 56 82 635 607 10;
+#N canvas 443 22 635 607 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
@@ -45,9 +45,9 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 129 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 193 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 29 256;
+-1 -262144 -262144 27 256;
 #X obj 230 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 10 256;
+10 -1 -262144 -262144 5 256;
 #X connect 1 0 6 0;
 #X connect 2 0 4 0;
 #X connect 3 0 2 0;
@@ -81,7 +81,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 100 148 t b;
 #X msg 100 220 \; pd-config vis 1;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty CONFIG 8 9 0 10 -1 -228856
@@ -284,7 +284,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 38 0 31 0;
 #X connect 39 0 31 0;
 #X restore 25 149 pd save_preset_______________;
-#N canvas 95 280 565 464 config 0;
+#N canvas 95 280 565 464 config 1;
 #X obj 7 10 cnv 15 555 440 empty empty SETTINGS 10 12 0 18 -1 -262144
 0;
 #X obj 24 67 cnv 15 520 380 empty empty WINDOW 10 12 0 17 -233017 -66577
@@ -293,77 +293,77 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 0;
 #X obj 43 116 vradio 15 1 0 14 window_size_ext window_size_file empty
 0 -6 0 8 -262144 -1 -1 1;
-#X obj 62 117 cnv 15 50 12 empty empty 320x240px 0 7 0 12 -228856 -1
+#X obj 62 117 cnv 15 50 12 empty empty 320x240px 0 7 0 10 -228856 -1
 0;
 #X obj 43 98 cnv 15 50 12 empty empty SIZE 0 7 0 14 -228856 -1 0;
-#X obj 62 132 cnv 15 50 12 empty empty 640x480px 0 7 0 12 -228856 -1
+#X obj 62 132 cnv 15 50 12 empty empty 640x480px 0 7 0 10 -228856 -1
 0;
-#X obj 62 147 cnv 15 50 12 empty empty 800x600px 0 7 0 12 -228856 -1
+#X obj 62 147 cnv 15 50 12 empty empty 800x600px 0 7 0 10 -228856 -1
 0;
-#X obj 62 162 cnv 15 50 12 empty empty 1024x768px 0 7 0 12 -228856
+#X obj 62 162 cnv 15 50 12 empty empty 1024x768px 0 7 0 10 -228856
 -1 0;
-#X obj 62 177 cnv 15 50 12 empty empty 1280x720px 0 7 0 12 -228856
+#X obj 62 177 cnv 15 50 12 empty empty 1280x720px 0 7 0 10 -228856
 -1 0;
-#X obj 62 192 cnv 15 50 12 empty empty 1280x800px 0 7 0 12 -228856
+#X obj 62 192 cnv 15 50 12 empty empty 1280x800px 0 7 0 10 -228856
 -1 0;
-#X obj 62 207 cnv 15 50 12 empty empty 1280x1024px 0 7 0 12 -228856
+#X obj 62 207 cnv 15 50 12 empty empty 1280x1024px 0 7 0 10 -228856
 -1 0;
-#X obj 62 222 cnv 15 50 12 empty empty 1360x768px 0 7 0 12 -228856
+#X obj 62 222 cnv 15 50 12 empty empty 1360x768px 0 7 0 10 -228856
 -1 0;
-#X obj 62 237 cnv 15 50 12 empty empty 1366x768px 0 7 0 12 -228856
+#X obj 62 237 cnv 15 50 12 empty empty 1366x768px 0 7 0 10 -228856
 -1 0;
-#X obj 62 252 cnv 15 50 12 empty empty 1440x900px 0 7 0 12 -228856
+#X obj 62 252 cnv 15 50 12 empty empty 1440x900px 0 7 0 10 -228856
 -1 0;
-#X obj 62 267 cnv 15 50 12 empty empty 1600x900px 0 7 0 12 -228856
+#X obj 62 267 cnv 15 50 12 empty empty 1600x900px 0 7 0 10 -228856
 -1 0;
-#X obj 62 282 cnv 15 50 12 empty empty 1680x1050px 0 7 0 12 -228856
+#X obj 62 282 cnv 15 50 12 empty empty 1680x1050px 0 7 0 10 -228856
 -1 0;
-#X obj 62 297 cnv 15 50 12 empty empty 1920x1080px 0 7 0 12 -228856
+#X obj 62 297 cnv 15 50 12 empty empty 1920x1080px 0 7 0 10 -228856
 -1 0;
 #X obj 239 97 cnv 15 50 12 empty empty HORIZONTAL 0 7 0 14 -228856
 -1 0;
 #X obj 239 116 vradio 15 1 0 11 window_position_ext window_position_file
 empty 0 -6 0 8 -262144 -33289 -33289 0;
-#X obj 258 147 cnv 15 50 12 empty empty 1024px 0 7 0 12 -228856 -1
+#X obj 258 147 cnv 15 50 12 empty empty 1024px 0 7 0 10 -228856 -1
 0;
-#X obj 258 162 cnv 15 50 12 empty empty 1280px 0 7 0 12 -228856 -1
+#X obj 258 162 cnv 15 50 12 empty empty 1280px 0 7 0 10 -228856 -1
 0;
-#X obj 258 177 cnv 15 50 12 empty empty 1360px 0 7 0 12 -228856 -1
+#X obj 258 177 cnv 15 50 12 empty empty 1360px 0 7 0 10 -228856 -1
 0;
-#X obj 258 192 cnv 15 50 12 empty empty 1366px 0 7 0 12 -228856 -1
+#X obj 258 192 cnv 15 50 12 empty empty 1366px 0 7 0 10 -228856 -1
 0;
-#X obj 258 207 cnv 15 50 12 empty empty 1440px 0 7 0 12 -228856 -1
+#X obj 258 207 cnv 15 50 12 empty empty 1440px 0 7 0 10 -228856 -1
 0;
-#X obj 258 222 cnv 15 50 12 empty empty 1600px 0 7 0 12 -228856 -1
+#X obj 258 222 cnv 15 50 12 empty empty 1600px 0 7 0 10 -228856 -1
 0;
-#X obj 258 237 cnv 15 50 12 empty empty 1680px 0 7 0 12 -228856 -1
+#X obj 258 237 cnv 15 50 12 empty empty 1680px 0 7 0 10 -228856 -1
 0;
-#X obj 258 252 cnv 15 50 12 empty empty 1920px 0 7 0 12 -228856 -1
+#X obj 258 252 cnv 15 50 12 empty empty 1920px 0 7 0 10 -228856 -1
 0;
-#X obj 258 117 cnv 15 50 12 empty empty mobile 0 7 0 12 -228856 -1
+#X obj 258 117 cnv 15 50 12 empty empty mobile 0 7 0 10 -228856 -1
 0;
-#X obj 258 132 cnv 15 50 12 empty empty 0px 0 7 0 12 -228856 -1 0;
-#X obj 43 407 bng 15 250 50 0 apply_window_settings empty APPLY 20
-8 0 12 -258113 -1 -1;
-#X obj 43 424 bng 15 250 50 0 save_window_settings empty SAVE 20 8
-0 12 -258113 -1 -1;
+#X obj 258 132 cnv 15 50 12 empty empty 0px 0 7 0 10 -228856 -1 0;
+#X obj 429 346 bng 15 250 50 0 apply_window_settings empty APPLY 20
+8 0 10 -258113 -1 -1;
+#X obj 429 363 bng 15 250 50 0 save_window_settings empty SAVE 20 8
+0 10 -258113 -1 -1;
 #X obj 319 146 vradio 15 1 0 8 window_position_ext_neg window_position_file_neg
 empty 0 -6 0 8 -262144 -262144 -33289 0;
-#X obj 338 147 cnv 15 50 12 empty empty -1024px 0 7 0 12 -228856 -1
+#X obj 338 147 cnv 15 50 12 empty empty -1024px 0 7 0 10 -228856 -1
 0;
-#X obj 338 162 cnv 15 50 12 empty empty -1280px 0 7 0 12 -228856 -1
+#X obj 338 162 cnv 15 50 12 empty empty -1280px 0 7 0 10 -228856 -1
 0;
-#X obj 338 177 cnv 15 50 12 empty empty -1360px 0 7 0 12 -228856 -1
+#X obj 338 177 cnv 15 50 12 empty empty -1360px 0 7 0 10 -228856 -1
 0;
-#X obj 338 192 cnv 15 50 12 empty empty -1366px 0 7 0 12 -228856 -1
+#X obj 338 192 cnv 15 50 12 empty empty -1366px 0 7 0 10 -228856 -1
 0;
-#X obj 338 207 cnv 15 50 12 empty empty -1440px 0 7 0 12 -228856 -1
+#X obj 338 207 cnv 15 50 12 empty empty -1440px 0 7 0 10 -228856 -1
 0;
-#X obj 338 222 cnv 15 50 12 empty empty -1600px 0 7 0 12 -228856 -1
+#X obj 338 222 cnv 15 50 12 empty empty -1600px 0 7 0 10 -228856 -1
 0;
-#X obj 338 237 cnv 15 50 12 empty empty -1680px 0 7 0 12 -228856 -1
+#X obj 338 237 cnv 15 50 12 empty empty -1680px 0 7 0 10 -228856 -1
 0;
-#X obj 338 252 cnv 15 50 12 empty empty -1920px 0 7 0 12 -228856 -1
+#X obj 338 252 cnv 15 50 12 empty empty -1920px 0 7 0 10 -228856 -1
 0;
 #X obj 321 97 cnv 15 50 12 empty empty POSITION 0 7 0 14 -228856 -1
 0;
@@ -372,13 +372,13 @@ border of the main window. Positive values are for right and negative
 values for left;
 #X obj 254 284 nbx 5 14 -1e+37 1e+37 0 0 custom_offset_x_ext custom_offset_x_file
 empty 0 -8 0 10 -262144 -1 -1 100 256;
-#X obj 258 266 cnv 15 50 12 empty empty custom: 0 7 0 12 -228856 -1
+#X obj 258 266 cnv 15 50 12 empty empty custom: 0 7 0 10 -228856 -1
 0;
 #X obj 254 301 nbx 5 14 -1e+37 1e+37 0 0 custom_offset_y_ext custom_offset_y_file
 empty 0 -8 0 10 -262144 -1 -1 30 256;
-#X obj 311 284 cnv 15 15 12 empty empty horizontal 0 7 0 12 -228856
+#X obj 311 284 cnv 15 15 12 empty empty horizontal 0 7 0 10 -228856
 -1 0;
-#X obj 311 300 cnv 15 15 12 empty empty vertical 0 7 0 12 -228856 -1
+#X obj 311 300 cnv 15 15 12 empty empty vertical 0 7 0 10 -228856 -1
 0;
 #X obj 63 313 nbx 5 14 -1e+37 1e+37 0 0 custom_size_x_ext custom_size_x_file
 empty 0 -8 0 10 -262144 -1 -1 1920 256;
@@ -417,20 +417,20 @@ empty 0 -8 0 10 -262144 -1 -1 1200 256;
 #X restore 429 285 pd start_stop_gem;
 #X obj 429 116 vradio 15 1 0 5 window_framerate_ext window_framerate_file
 empty 0 -6 0 8 -262144 -33289 -33289 0;
-#X obj 448 117 cnv 15 50 12 empty empty 50 0 7 0 12 -228856 -1 0;
-#X obj 448 132 cnv 15 50 12 empty empty 40 0 7 0 12 -228856 -1 0;
-#X obj 448 162 cnv 15 50 12 empty empty 25 0 7 0 12 -228856 -1 0;
-#X obj 448 177 cnv 15 50 12 empty empty 20 0 7 0 12 -228856 -1 0;
-#X obj 448 147 cnv 15 50 12 empty empty 30 0 7 0 12 -228856 -1 0;
+#X obj 448 117 cnv 15 50 12 empty empty 50 0 7 0 10 -228856 -1 0;
+#X obj 448 132 cnv 15 50 12 empty empty 40 0 7 0 10 -228856 -1 0;
+#X obj 448 162 cnv 15 50 12 empty empty 25 0 7 0 10 -228856 -1 0;
+#X obj 448 177 cnv 15 50 12 empty empty 20 0 7 0 10 -228856 -1 0;
+#X obj 448 147 cnv 15 50 12 empty empty 30 0 7 0 10 -228856 -1 0;
 #X obj 429 96 cnv 15 50 12 empty empty FPS 0 7 0 14 -228856 -1 0;
 #X obj 430 231 tgl 15 0 window_fsaa_ext window_fsaa_file empty 17 7
 0 10 -262144 -1 -1 1 1;
 #X obj 429 209 cnv 15 50 12 empty empty ANTIALIASING 0 7 0 14 -228856
 -1 0;
-#X obj 448 231 cnv 15 50 12 empty empty ON 0 7 0 12 -228856 -1 0;
+#X obj 448 231 cnv 15 50 12 empty empty ON 0 7 0 10 -228856 -1 0;
 #X obj 429 259 cnv 15 50 12 empty empty RENDERING 0 7 0 14 -228856
 -1 0;
-#X obj 474 297 cnv 15 50 12 empty empty ON 0 7 0 12 -228856 -1 0;
+#X obj 474 297 cnv 15 50 12 empty empty ON 0 7 0 10 -228856 -1 0;
 #X restore 25 129 pd config ___________________;
 #X obj 25 28 render ______________________;
 #X coords 0 296 1 295 100 20 0;
