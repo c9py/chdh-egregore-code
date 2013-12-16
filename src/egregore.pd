@@ -47,9 +47,9 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 123 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 187 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 59 256;
+-1 -262144 -262144 26 256;
 #X obj 220 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 4 256;
+10 -1 -262144 -262144 5 256;
 #X connect 0 0 5 0;
 #X connect 1 0 3 0;
 #X connect 2 0 1 0;
@@ -78,12 +78,12 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 21 0 17 1;
 #X connect 22 0 27 0;
 #X coords 0 -1 1 1 157 18 2 100 100;
-#X restore 373 510 pd cpu;
+#X restore 372 510 pd cpu;
 #N canvas 469 110 450 300 config_button 0;
 #X obj 100 148 t b;
 #X msg 100 220 \; pd-config vis 1;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty CONFIG 8 9 0 10 -1 -228856
@@ -94,7 +94,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X restore 227 510 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 148 t b;
 #N canvas 79 422 260 306 engine 0;
 #N canvas 310 249 847 560 initialisation 0;
@@ -286,7 +286,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 38 0 31 0;
 #X connect 39 0 31 0;
 #X restore 25 159 pd save_preset_______________;
-#N canvas 95 280 565 464 config 1;
+#N canvas 95 280 565 464 config 0;
 #X obj 7 10 cnv 15 555 440 empty empty SETTINGS 10 12 0 18 -1 -262144
 0;
 #X obj 24 67 cnv 15 520 350 empty empty WINDOW 10 12 0 17 -233017 -66577
@@ -387,36 +387,6 @@ empty 0 -8 0 10 -262144 -1 -1 1920 256;
 #X obj 121 313 cnv 15 15 12 empty empty x 0 7 0 12 -228856 -1 0;
 #X obj 133 313 nbx 5 14 -1e+37 1e+37 0 0 custom_size_y_ext custom_size_y_file
 empty 0 -8 0 10 -262144 -1 -1 1200 256;
-#N canvas 50 97 450 300 start_stop_gem 0;
-#X obj -3 4 tgl 40 0 empty start_stop_ext empty 0 -6 0 8 -258699 -258699
--33289 1 1;
-#X obj 100 100 vradio 40 1 0 1 dummy_send dummy_receive empty 0 -8
-0 10 -262144 -33289 -33289 0;
-#X obj -3 -22 t b;
-#X obj 122 -10 loadbang;
-#X obj -3 124 s start_stop;
-#X obj -3 55 t f f;
-#X obj 24 83 sel 0 1;
-#X msg 121 20 color 0 0 0;
-#X msg 105 53 color 0 12 12;
-#X obj 269 17 loadbang;
-#X obj 269 39 delay 1000;
-#X obj 269 93 f 1;
-#X connect 0 0 5 0;
-#X connect 1 0 2 0;
-#X connect 2 0 0 0;
-#X connect 3 0 7 0;
-#X connect 5 0 4 0;
-#X connect 5 1 6 0;
-#X connect 6 0 7 0;
-#X connect 6 1 8 0;
-#X connect 7 0 1 0;
-#X connect 8 0 1 0;
-#X connect 9 0 10 0;
-#X connect 10 0 11 0;
-#X connect 11 0 0 0;
-#X coords 0 -1 1 1 40 40 2 100 100;
-#X restore 429 285 pd start_stop_gem;
 #X obj 429 116 vradio 15 1 0 5 window_framerate_ext window_framerate_file
 empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 448 117 cnv 15 50 12 empty empty 50 0 7 0 10 -228856 -1 0;
@@ -521,7 +491,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 101 101 cnv 15 155 16 empty empty main_vol 2 8 0 10 -1 -262144
 0;
 #X obj 154 102 hsl 100 14 0 100 0 0 all_vol empty -10dB 0 8 0 10 -66577
--262144 -262144 0 1;
+-262144 -262144 8910 1;
 #X connect 1 0 7 0;
 #X connect 2 0 1 0;
 #X connect 3 0 7 0;
@@ -529,4 +499,41 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X connect 5 0 3 0;
 #X connect 7 0 4 0;
 #X coords 0 -1 1 1 157 18 2 100 100;
-#X restore 373 487 pd volume;
+#X restore 372 487 pd volume;
+#N canvas 50 97 450 300 start_stop_gem 0;
+#X obj -3 104 tgl 40 0 empty start_stop_ext empty 0 -6 0 8 -258699
+-258699 -33289 0 1;
+#X obj 13 11 vradio 40 1 0 1 dummy_send dummy_receive empty 0 -8 0
+10 -262144 -33289 -33289 0;
+#X obj -3 -22 t b;
+#X obj 122 -10 loadbang;
+#X obj -3 224 s start_stop;
+#X obj -3 155 t f f;
+#X obj 24 183 sel 0 1;
+#X msg 121 20 color 0 0 0;
+#X msg 105 53 color 0 12 12;
+#X obj 269 17 loadbang;
+#X obj 269 39 delay 1000;
+#X obj 269 93 f 1;
+#X obj 100 100 cnv 15 80 18 empty empty empty 20 12 0 14 -262144 -66577
+0;
+#X obj 101 101 cnv 15 78 16 empty empty empty 20 12 0 14 -1 -66577
+0;
+#X obj 107 102 tgl 15 0 empty start_stop_ext render 17 7 0 10 -258113
+-262144 -262144 1 1;
+#X connect 0 0 5 0;
+#X connect 1 0 2 0;
+#X connect 2 0 14 0;
+#X connect 3 0 7 0;
+#X connect 5 0 4 0;
+#X connect 5 1 6 0;
+#X connect 6 0 7 0;
+#X connect 6 1 8 0;
+#X connect 7 0 1 0;
+#X connect 8 0 1 0;
+#X connect 9 0 10 0;
+#X connect 10 0 11 0;
+#X connect 11 0 14 0;
+#X connect 14 0 5 0;
+#X coords 0 -1 1 1 80 18 2 100 100;
+#X restore 286 487 pd start_stop_gem;
