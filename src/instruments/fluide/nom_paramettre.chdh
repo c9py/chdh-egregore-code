@@ -1,1 +1,1 @@
-list K_img K_img2 D off_D2 spd_osc amp_osc K_init K_centre     _ rnd_img posY_img rnd_f rnd_pos split10 sound _   _ _ _ _ _ _ _ _ 
+list attraction_image_1 attraction_image_2 damping velocity speed_oscillation amplitude_oscilations initialisation attraction_center     _ random_image position_Y_img random_forces random_position split_10 sound_synthesis _   _ _ _ _ _ _ _ _ 

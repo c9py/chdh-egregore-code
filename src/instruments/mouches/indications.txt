@@ -1,7 +1,0 @@
-rnd1_:_amplitude_of_movement_of_1st_group,
-lop1_:_amplitude_of_low_frequency_movement_of_1st_group,
-hip1_:_stopping_the_movement_of_1st_group,
-rnd2_:_amplitude_of_movement_of_2nd_group,
-lop2_:_amplitude_of_low_frequency_movement_of_2nd_group,
-hip2_:_stopping_the_movement_of_2nd_group,
-rnd_ct_:_initial_random_position,

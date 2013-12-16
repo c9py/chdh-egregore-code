@@ -1,1 +1,1 @@
-list  rnd1 lop1 hip1 rnd2 lop2 hip2 rnd_ct _ _ _ _ _ _ _ _ _  _ _ _ _ _ _ _ _
+list  random_1 low_pass_1 high_pass_1 random_2 low_pass_2 high_pass_2 random_constant _ _ _ _ _ _ _ _ _  _ _ _ _ _ _ _ _

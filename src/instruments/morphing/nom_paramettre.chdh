@@ -1,1 +1,1 @@
-list  D2 sin sin_rot sin_high circ circ_rot sqr centre   sinv rot_line exter rot_sqr rnd_sqr line grid _   _ _ _ _ _ _ _ _ 
+list  Damping sinusoid sinus_rotation sinus_high circle circle_rotation square centre   sinus_vertical rotation_line exter rotation_square random_square line grid _   _ _ _ _ _ _ _ _ 
