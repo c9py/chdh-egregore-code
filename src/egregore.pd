@@ -1,4 +1,4 @@
-#N canvas 439 87 714 690 10;
+#N canvas 441 82 714 690 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
@@ -10,7 +10,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 -66577 0;
 #X obj 227 -27 cnv 15 302 259 empty empty empty 20 12 0 14 -191407
 -66577 0;
-#X obj -80 336 cnv 15 302 184 empty empty empty 20 12 0 14 -191407
+#X obj -80 336 cnv 15 302 169 empty empty empty 20 12 0 14 -191407
 -66577 0;
 #X obj -80 117 cnv 15 302 214 empty empty empty 20 12 0 14 -191407
 -66577 0;
@@ -47,9 +47,9 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 123 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 187 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 24 256;
+-1 -262144 -262144 26 256;
 #X obj 220 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 7 256;
+10 -1 -262144 -262144 5 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -444,18 +444,18 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj -79 66 fader_interface mouches 4;
 #X obj -79 81 fader_interface mouches 5;
 #X obj -79 96 fader_interface mouches 6;
-#X obj -79 150 fader_interface emergence 0;
-#X obj -79 225 fader_interface emergence 1;
-#X obj -79 240 fader_interface emergence 2;
-#X obj -79 255 fader_interface emergence 3;
-#X obj -79 270 fader_interface emergence 4;
-#X obj -79 285 fader_interface emergence 5;
-#X obj -79 300 fader_interface emergence 6;
-#X obj -79 315 fader_interface emergence 7;
-#X obj -79 180 fader_interface emergence 8;
-#X obj -79 195 fader_interface emergence 9;
-#X obj -79 210 fader_interface emergence 10;
-#X obj -79 165 fader_interface emergence 14;
+#X obj -79 255 fader_interface emergence 0;
+#X obj -79 150 fader_interface emergence 1;
+#X obj -79 165 fader_interface emergence 2;
+#X obj -79 180 fader_interface emergence 3;
+#X obj -79 195 fader_interface emergence 4;
+#X obj -79 210 fader_interface emergence 5;
+#X obj -79 225 fader_interface emergence 6;
+#X obj -79 240 fader_interface emergence 7;
+#X obj -79 270 fader_interface emergence 8;
+#X obj -79 285 fader_interface emergence 9;
+#X obj -79 300 fader_interface emergence 10;
+#X obj -79 315 fader_interface emergence 14;
 #X obj -79 369 fader_interface chaos 0;
 #X obj -79 384 fader_interface chaos 1;
 #X obj -79 444 fader_interface chaos 2;
@@ -463,8 +463,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj -79 399 fader_interface chaos 4;
 #X obj -79 414 fader_interface chaos 5;
 #X obj -79 429 fader_interface chaos 6;
-#X obj -79 504 fader_interface chaos 7;
-#X obj -79 489 fader_interface chaos 8;
+#X obj -79 489 fader_interface chaos 7;
 #X obj -79 474 fader_interface chaos 9;
 #X obj 228 216 fader_interface morphing 0;
 #X obj 228 6 fader_interface morphing 1;
