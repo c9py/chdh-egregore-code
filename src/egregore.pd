@@ -1,4 +1,4 @@
-#N canvas 325 118 583 572 10;
+#N canvas 321 128 583 572 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
@@ -62,7 +62,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 100 204 delay 1000;
 #X obj 100 258 f 1;
 #X obj 140 102 tgl 15 0 empty start_stop_ext render -37 7 0 10 -258113
--262144 -262144 0 1;
+-262144 -262144 1 1;
 #X connect 0 0 5 0;
 #X connect 1 0 3 0;
 #X connect 2 0 1 0;
@@ -125,43 +125,46 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 100 148 t b;
-#N canvas 73 521 260 306 engine 0;
-#N canvas 310 249 847 560 initialisation 0;
-#X obj 21 209 loadbang;
-#X obj 21 231 delay 100;
-#X obj 22 173 s gemwin;
-#X obj 21 253 t b b b b b b;
-#X obj 97 278 s lb;
-#X obj 85 307 s lb0;
-#X obj 73 328 s lb1;
-#X obj 62 355 s lb2;
-#X obj 52 377 s lb3;
-#X obj 29 406 s lb4;
-#X obj 238 222 loadbang;
-#X msg 257 303 1;
-#X obj 257 325 s metro;
-#X msg 238 358 dsp 1;
-#X obj 238 380 s pd;
-#X obj 238 244 delay 200;
-#X obj 238 266 t b b b;
-#X obj 385 229 r lb3;
-#X msg 385 263 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
+#N canvas 66 715 260 306 engine 0;
+#N canvas 308 254 847 560 initialisation 0;
+#X obj -99 202 loadbang;
+#X obj -99 251 delay 100;
+#X obj -178 173 s gemwin;
+#X obj -99 273 t b b b b b b;
+#X obj -23 298 s lb;
+#X obj -35 327 s lb0;
+#X obj -47 348 s lb1;
+#X obj -58 375 s lb2;
+#X obj -68 397 s lb3;
+#X obj -91 426 s lb4;
+#X obj 78 222 loadbang;
+#X msg 97 303 1;
+#X obj 97 325 s metro;
+#X msg 78 358 dsp 1;
+#X obj 78 380 s pd;
+#X obj 78 244 delay 200;
+#X obj 78 266 t b b b;
+#X obj 185 229 r lb3;
+#X msg 185 263 \; 1-chdh_nom_patch symbol mouches \; 1-chdh_nom_repertoire
 symbol mouches \; 2-chdh_nom_patch symbol emergence \; 2-chdh_nom_repertoire
 symbol emergence \; 3-chdh_nom_patch symbol fluide \; 3-chdh_nom_repertoire
 symbol fluide \; 4-chdh_nom_patch symbol morphing \; 4-chdh_nom_repertoire
 symbol morphing \; 5-chdh_nom_patch symbol chaos \; 5-chdh_nom_repertoire
 symbol chaos \;;
-#X obj 115 199 r reset_extern;
-#X msg 22 150 perspec -1 1 -1 1 4 150 \, view 0 0 4;
-#X obj 22 124 r lb0;
-#X obj 23 16 declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
+#X obj -79 228 r reset_extern;
+#X msg -178 150 perspec -1 1 -1 1 4 150 \, view 0 0 4;
+#X obj -178 124 r lb0;
+#X obj -177 16 declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
 lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
 -path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile;
-#X obj 59 433 s lb5;
-#X text 101 434 pr tester completed.txt;
+#X obj -175 423 s lb5;
+#X obj -160 403 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
+-1 -1;
+#X obj -175 251 delay 1000;
 #X connect 0 0 1 0;
+#X connect 0 0 25 0;
 #X connect 1 0 3 0;
 #X connect 3 0 9 0;
 #X connect 3 1 8 0;
@@ -179,6 +182,8 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 19 0 1 0;
 #X connect 20 0 2 0;
 #X connect 21 0 20 0;
+#X connect 24 0 23 0;
+#X connect 25 0 23 0;
 #X restore 25 -84 pd initialisation ___________;
 #X obj 25 -23 egregore_server nusmuk ______;
 #X obj 25 -43 egregore_metro ______________;
@@ -315,7 +320,7 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 38 0 31 0;
 #X connect 39 0 31 0;
 #X restore 25 159 pd save_preset_______________;
-#N canvas 89 295 568 457 config 0;
+#N canvas 87 300 568 457 config 0;
 #X obj 7 10 cnv 15 555 440 empty empty SETTINGS 10 12 0 18 -1 -262144
 0;
 #X obj 24 67 cnv 15 520 350 empty empty WINDOW 10 12 0 17 -233017 -66577
@@ -526,7 +531,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj -79 -23 instrument_interface mouches 1;
 #X obj -79 121 instrument_interface emergence 2;
 #X obj -79 340 instrument_interface chaos 5;
-#N canvas 144 63 574 299 config_button 0;
+#N canvas 142 82 574 299 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
@@ -544,13 +549,13 @@ to play it!;
 #X obj 125 146 r init_cfg_live;
 #X obj 100 175 f -1;
 #X msg 100 221 \; pd-live\$1 vis 1;
-#N canvas 0 50 372 107 live3 0;
+#N canvas 50 143 372 107 live3 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#X obj 12 32 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
--1;
-#X text 33 32 replay live !;
+#X obj 10 30 tgl 15 0 start_live dummy_receive empty 17 7 0 10 -262144
+-1 -1 0 1;
+#X text 30 31 replay the live !;
 #X restore 233 226 pd live3;
 #N canvas 0 50 361 96 live1 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
@@ -564,12 +569,18 @@ to play it!;
 0;
 #X text 7 29 A live will happen soon. Stay connected to attend it;
 #X restore 233 166 pd live0;
-#N canvas 0 50 361 96 live-1 0;
+#N canvas 50 82 441 236 live-1 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
 #X text 7 30 A live performance will happen on the XX XX XX. If you
 run the software at this moment you can attend it.;
+#X obj 106 99 r performance_date;
+#X msg 22 124 set a live performance will happend the \$1 \$2 \$3.
+;
+#X msg 13 62 a live performance will happend the 27 11 2014.;
+#X connect 3 0 4 0;
+#X connect 4 0 5 0;
 #X restore 233 146 pd live-1;
 #X connect 0 0 6 0;
 #X connect 1 0 0 0;
