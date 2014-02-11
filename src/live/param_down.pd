@@ -1,4 +1,4 @@
-#N canvas 2144 126 1054 890 10;
+#N canvas 251 42 1054 704 10;
 #N canvas 307 278 477 392 int2ascii 0;
 #X obj 105 63 t f f f f f;
 #X obj 313 107 % 10;
@@ -92,15 +92,15 @@
 #X msg 750 694 0;
 #X obj 107 203 t b b b;
 #X msg 210 294 stop;
-#X obj 712 737 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+#X obj 712 737 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
 1;
-#X obj 431 655 t a a;
+#X obj 431 657 t a a;
 #X obj 431 712 t b a;
 #X obj 431 684 spigot;
 #X text 733 738 header OK;
 #X obj 712 756 sel 0;
 #X obj 313 368 f;
-#N canvas 348 149 625 297 http 0;
+#N canvas 35 141 636 297 http 0;
 #X obj 81 22 inlet;
 #X obj 391 162 table \$0-header_ok 15;
 #X obj 259 49 loadbang;
@@ -131,9 +131,9 @@
 #X connect 13 1 15 0;
 #X connect 15 0 14 0;
 #X restore 712 715 pd http OK;
-#X obj 497 657 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+#X obj 490 651 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
-#X text 520 658 connected;
+#X text 513 652 connected;
 #X obj 431 631 tcpclient;
 #X obj 450 862 binfile;
 #X obj 39 649 textfile;
@@ -189,6 +189,8 @@
 #X obj 251 414 delay 300;
 #X obj 126 259 s read_data_live;
 #X obj -17 257 s read_data_live;
+#X obj 748 572 httpreceive;
+#X obj 811 595 == 200;
 #X connect 0 0 14 0;
 #X connect 1 0 51 0;
 #X connect 2 0 7 0;
@@ -212,7 +214,7 @@
 #X connect 23 0 24 0;
 #X connect 24 0 80 0;
 #X connect 25 0 26 0;
-#X connect 26 0 59 1;
+#X connect 26 0 59 0;
 #X connect 27 0 34 0;
 #X connect 27 1 25 1;
 #X connect 27 1 47 1;
@@ -244,7 +246,7 @@
 #X connect 46 0 77 0;
 #X connect 47 0 59 0;
 #X connect 48 0 41 0;
-#X connect 51 0 42 0;
+#X connect 51 0 81 0;
 #X connect 51 2 6 0;
 #X connect 51 2 7 1;
 #X connect 51 2 49 0;
@@ -276,3 +278,6 @@
 #X connect 76 1 31 0;
 #X connect 77 0 47 0;
 #X connect 78 0 25 0;
+#X connect 81 0 44 0;
+#X connect 81 2 82 0;
+#X connect 82 0 41 0;
