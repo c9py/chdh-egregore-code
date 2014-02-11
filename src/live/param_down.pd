@@ -92,7 +92,7 @@
 #X msg 750 694 0;
 #X obj 107 203 t b b b;
 #X msg 210 294 stop;
-#X obj 712 737 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
+#X obj 712 737 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X obj 431 657 t a a;
 #X obj 431 712 t b a;
