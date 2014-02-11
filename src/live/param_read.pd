@@ -1,9 +1,9 @@
-#N canvas 3017 190 642 774 10;
+#N canvas 880 184 642 774 10;
 #X obj 38 344 textfile;
 #X obj 77 283 + 10000;
 #X obj 38 133 metro 100;
 #X obj 38 154 f;
-#X obj 38 176 + 1;
+#X obj 59 176 + 1;
 #X obj 65 85 sel 1;
 #X obj 38 64 t f f;
 #X msg 77 108 0;
@@ -120,12 +120,13 @@
 #X obj 300 99 t b, f 4;
 #X text 312 123 on fait quoi si il n'y a plus de données;
 #X obj 39 17 r read_data_live;
+#X obj 159 61 r init_cfg_current;
 #X connect 0 0 43 0;
 #X connect 1 0 42 0;
 #X connect 2 0 3 0;
 #X connect 3 0 4 0;
+#X connect 3 0 39 0;
 #X connect 4 0 3 1;
-#X connect 4 0 39 0;
 #X connect 5 0 7 0;
 #X connect 5 0 35 0;
 #X connect 6 0 2 0;
@@ -182,3 +183,4 @@
 #X connect 43 2 44 0;
 #X connect 43 3 40 0;
 #X connect 46 0 8 0;
+#X connect 47 0 3 1;
