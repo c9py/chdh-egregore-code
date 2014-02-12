@@ -8,9 +8,15 @@
 
 # cat /proc/cpuinfo
 
+function do_loop_download { 
+
+  while [ true ]; do
+    $pdbin live/param_down_sub.pd 
+  done
+}
+
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 cd $DIR
-
 
 pdbin=null
 
@@ -43,6 +49,14 @@ fi
 echo using pd binary : $pdbin
 
 cd src
+
+do_loop_download &
+pid_loop=$!
+
 # pd -noprefs -nosleep -rt -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os linux" egregore.pd
-$pdbin -noprefs                -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os linux" egregore.pd 
+$pdbin -noprefs  -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os linux" egregore.pd
+
+kill $pid_loop
+pkill -f live/param_down_sub.pd
+
 
