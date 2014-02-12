@@ -110,7 +110,7 @@ pairs;
 #X restore 21 192 pd ask_cfg_file;
 #X obj 21 169 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
 -1;
-#N canvas 218 22 984 741 parse_file 1;
+#N canvas 218 22 984 741 parse_file 0;
 #X obj 26 38 list-drip;
 #X obj 26 73 route 10;
 #X obj 71 97 sel 59;
@@ -197,7 +197,7 @@ pairs;
 #X obj 500 378 route 116;
 #X obj 500 312 route 114 100;
 #X obj 572 334 route 105;
-#X obj 507 519 s download_url-root;
+#X obj 539 527 s download_url-root;
 #X obj 572 356 route 114;
 #X obj 572 378 s download_url-dir;
 #N canvas 293 157 813 411 ascii_2_symbol 0;
