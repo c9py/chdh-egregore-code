@@ -1,9 +1,9 @@
-#N canvas 441 243 583 572 10;
+#N canvas 462 56 583 572 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
 lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
--path lib/mrpeach -path lib/iemnet -path lib/mrpeach/binfile;
+-path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj -85 -52 cnv 15 570 565 empty empty egregore 5 8 0 14 -1 -228856
 0;
 #X obj 202 241 cnv 15 277 244 empty empty empty 20 12 0 14 -191407
@@ -45,9 +45,9 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 54 256;
+-1 -262144 -262144 57 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 7 256;
+10 -1 -262144 -262144 4 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -125,8 +125,8 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
 -1 -1 1;
 #X obj 100 148 t b;
-#N canvas 225 434 260 306 engine 0;
-#N canvas 391 442 847 560 initialisation 0;
+#N canvas 62 22 260 306 engine 1;
+#N canvas 306 259 847 560 initialisation 0;
 #X obj -99 202 loadbang;
 #X obj -99 251 delay 100;
 #X obj -178 173 s gemwin;
@@ -153,19 +153,19 @@ symbol chaos \;;
 #X obj -79 228 r reset_extern;
 #X msg -178 150 perspec -1 1 -1 1 4 150 \, view 0 0 4;
 #X obj -178 124 r lb0;
+#X obj -177 16 declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
+-lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
+-path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
+lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
+-path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj -171 323 s lb5;
 #X obj -160 403 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
 -1 -1;
 #X obj -175 251 delay 1000;
 #X obj -99 273 t b b b b b b b;
-#X obj -177 16 declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
--lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
--path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
-lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
--path lib/mrpeach -path lib/iemnet -path lib/mrpeach/binfile;
 #X connect 0 0 1 0;
-#X connect 0 0 23 0;
-#X connect 1 0 24 0;
+#X connect 0 0 24 0;
+#X connect 1 0 25 0;
 #X connect 9 0 14 0;
 #X connect 10 0 11 0;
 #X connect 12 0 13 0;
@@ -176,14 +176,14 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 18 0 1 0;
 #X connect 19 0 2 0;
 #X connect 20 0 19 0;
-#X connect 22 0 21 0;
-#X connect 23 0 21 0;
-#X connect 24 1 8 0;
-#X connect 24 2 7 0;
-#X connect 24 3 6 0;
-#X connect 24 4 5 0;
-#X connect 24 5 4 0;
-#X connect 24 6 3 0;
+#X connect 23 0 22 0;
+#X connect 24 0 22 0;
+#X connect 25 1 8 0;
+#X connect 25 2 7 0;
+#X connect 25 3 6 0;
+#X connect 25 4 5 0;
+#X connect 25 5 4 0;
+#X connect 25 6 3 0;
 #X restore 25 -84 pd initialisation ___________;
 #X obj 25 -23 egregore_server nusmuk ______;
 #X obj 25 -43 egregore_metro ______________;
@@ -534,7 +534,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #N canvas 142 82 574 299 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty LIVE 14 9 0 10 -1 -228856 0
