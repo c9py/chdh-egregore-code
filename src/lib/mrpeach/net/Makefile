@@ -32,7 +32,7 @@ EXTRA_DIST =
 #
 #------------------------------------------------------------------------------#
 
-ALL_CFLAGS = -I"$(PD_INCLUDE)"
+ALL_CFLAGS = -I"$(PD_INCLUDE)" -g
 ALL_LDFLAGS =  
 SHARED_LDFLAGS =
 ALL_LIBS = 
