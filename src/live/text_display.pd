@@ -54,17 +54,18 @@
 #X obj 417 109 sel -1 0 1 2 3;
 #X obj 438 144 r performance_date;
 #X obj 417 172 list;
-#X msg 417 199 ligne1 A live performance will happen the: \, ligne0
-\$1 \$2 \$3;
 #X obj 54 22 r \$0-text;
-#X obj 417 223 s \$0-text;
-#X obj 433 271 s \$0-text;
-#X msg 433 247 ligne1 Live will happen soon;
-#X obj 449 370 s \$0-text;
-#X obj 449 313 f;
-#X obj 464 291 r init_cfg_current;
-#X msg 449 346 ligne1 LIVE mode on \, ligne0 getting current file no
+#X obj 417 233 s \$0-text;
+#X obj 433 281 s \$0-text;
+#X obj 449 380 s \$0-text;
+#X obj 449 323 f;
+#X obj 464 301 r init_cfg_current;
+#X msg 449 356 ligne1 LIVE mode on \, ligne0 getting current file no
 \$1;
+#X msg 417 199 ligne1 A live performance will happen the: \, ligne0
+\$1 \$2 \$3 / \$4:\$5:\$6 CET;
+#X msg 433 257 ligne1 Live will happen soon : \, ligne0 \$1 \$2 \$3
+/ \$4:\$5:\$6 CET;
 #X connect 0 0 12 0;
 #X connect 1 0 4 0;
 #X connect 2 0 4 0;
@@ -129,13 +130,13 @@
 #X connect 49 0 37 0;
 #X connect 50 0 51 0;
 #X connect 51 0 53 0;
-#X connect 51 1 58 0;
-#X connect 51 2 60 0;
+#X connect 51 1 62 0;
+#X connect 51 2 58 0;
 #X connect 52 0 53 1;
-#X connect 53 0 54 0;
-#X connect 54 0 56 0;
-#X connect 55 0 44 0;
-#X connect 58 0 57 0;
-#X connect 60 0 62 0;
-#X connect 61 0 60 1;
-#X connect 62 0 59 0;
+#X connect 53 0 61 0;
+#X connect 54 0 44 0;
+#X connect 58 0 60 0;
+#X connect 59 0 58 1;
+#X connect 60 0 57 0;
+#X connect 61 0 55 0;
+#X connect 62 0 56 0;
