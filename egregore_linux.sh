@@ -11,7 +11,11 @@
 function do_loop_download { 
 
   while [ true ]; do
-    $pdbin live/param_down_sub.pd 
+    $pdbin live/param_down_sub.pd
+    echo ------------------------------------------
+    echo ----------- CRASH ------------------------
+    date
+    echo ------------------------------------------
   done
 }
 
