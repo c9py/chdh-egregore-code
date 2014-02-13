@@ -1,9 +1,11 @@
-#N canvas 596 48 583 572 10;
+#N canvas 594 82 583 572 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
 -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
 lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
 -path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile;
+#X declare -path ../lib/mrpeach/net -path ../lib/mrpeach/binfile;
+#X declare -path ../lib/mrpeach/net -path ../lib/mrpeach/binfile;
 #X obj -85 -52 cnv 15 570 565 empty empty egregore 5 8 0 14 -1 -228856
 0;
 #X obj 202 241 cnv 15 277 244 empty empty empty 20 12 0 14 -191407
@@ -45,9 +47,9 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 58 256;
+-1 -262144 -262144 35 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 3 256;
+10 -1 -262144 -262144 12 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -123,10 +125,10 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X restore 261 490 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 100 148 t b;
-#N canvas 62 22 260 306 engine 0;
-#N canvas 306 259 847 560 initialisation 0;
+#N canvas 96 275 320 398 engine 0;
+#N canvas 201 460 849 560 initialisation 0;
 #X obj -99 202 loadbang;
 #X obj -99 251 delay 100;
 #X obj -178 173 s gemwin;
@@ -163,6 +165,10 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 -1 -1;
 #X obj -175 251 delay 1000;
 #X obj -99 273 t b b b b b b b;
+#X obj 257 40 r os;
+#X obj 257 62 route windows;
+#X obj 257 110 s pd-param_down.pd;
+#X msg 257 88 obj 500 10 ../live/param_down_sub ___;
 #X connect 0 0 1 0;
 #X connect 0 0 24 0;
 #X connect 1 0 25 0;
@@ -184,22 +190,24 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 25 4 5 0;
 #X connect 25 5 4 0;
 #X connect 25 6 3 0;
-#X restore 25 -84 pd initialisation ___________;
-#X obj 25 -23 egregore_server nusmuk ______;
-#X obj 25 -43 egregore_metro ______________;
-#X obj 25 -3 egregore_dac;
+#X connect 26 0 27 0;
+#X connect 27 0 29 0;
+#X connect 29 0 28 0;
+#X restore 50 -231 pd initialisation ___________;
+#X obj 50 -170 egregore_server nusmuk ______;
+#X obj 50 -190 egregore_metro ______________;
+#X obj 50 -150 egregore_dac;
 #N canvas 741 230 450 300 instruments_______________ 0;
 #X obj 15 35 instruments/mouches/mouches mouches 1;
 #X obj 15 55 instruments/emergence/emergence emergence 2;
 #X obj 15 74 instruments/fluide/fluide fluide 3;
 #X obj 15 95 instruments/morphing/morphing morphing 4;
 #X obj 15 115 instruments/chaos/chaos chaos 5;
-#X restore 25 -63 pd instruments_______________;
-#X obj 25 79 live/param_down _____________;
-#X obj 25 99 live/param_read _____________;
-#X obj 25 119 live/text_display ___________;
-#X obj 25 -104 egregore_gemwin 50 __________;
-#N canvas 324 232 699 477 save_preset_______________ 0;
+#X restore 50 -210 pd instruments_______________;
+#X obj 50 -48 live/param_read _____________;
+#X obj 50 -28 live/text_display ___________;
+#X obj 50 -251 egregore_gemwin 50 __________;
+#N canvas 322 237 699 477 save_preset_______________ 0;
 #X obj 16 34 vradio 15 1 0 6 empty empty empty 0 -6 0 8 -66577 -262144
 -262144 0;
 #X text 36 32 1;
@@ -319,8 +327,8 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 37 0 31 0;
 #X connect 38 0 31 0;
 #X connect 39 0 31 0;
-#X restore 25 159 pd save_preset_______________;
-#N canvas 87 300 568 457 config 0;
+#X restore 50 -8 pd save_preset_______________;
+#N canvas 85 305 568 457 config 0;
 #X obj 7 10 cnv 15 555 440 empty empty SETTINGS 10 12 0 18 -1 -262144
 0;
 #X obj 24 67 cnv 15 520 350 empty empty WINDOW 10 12 0 17 -233017 -66577
@@ -437,10 +445,11 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 429 259 cnv 15 50 12 empty empty RENDERING 0 7 0 14 -228856
 -1 0;
 #X obj 474 297 cnv 15 50 12 empty empty ON 0 7 0 10 -228856 -1 0;
-#X restore 25 139 pd config ___________________;
-#X obj 25 38 render ______________________;
-#X obj 25 58 live/init_config ____________;
-#X coords 0 306 1 305 100 20 0;
+#X restore 50 12 pd config ___________________;
+#X obj 50 -109 render ______________________;
+#X obj 50 -89 live/init_config ____________;
+#X obj 50 -68 live/param_down _____________;
+#X coords 0 398 1 397 100 20 0;
 #X restore 100 61 pd engine;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
@@ -578,7 +587,7 @@ run the software at this moment you can attend it.;
 #X obj 106 99 r performance_date;
 #X msg 22 124 set a live performance will happend the \$1 \$2 \$3.
 ;
-#X msg 13 62 a live performance will happend the 27 11 2014.;
+#X msg 13 62 a live performance will happend the 27 11 2014;
 #X connect 3 0 4 0;
 #X connect 4 0 5 0;
 #X restore 233 146 pd live-1;
