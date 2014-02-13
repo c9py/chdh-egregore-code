@@ -1,5 +1,5 @@
 # egregore launching script
-# chdh - 2013
+# chdh - 2013
 
 cd src
 cd bin
