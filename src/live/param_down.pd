@@ -1,4 +1,4 @@
-#N canvas 333 22 1076 704 10;
+#N canvas 331 82 1076 704 10;
 #X msg 201 148 1;
 #X obj 85 153 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
 -1;
@@ -61,10 +61,10 @@
 #X msg 9 608 1;
 #X obj 112 630 t b b;
 #X msg 116 566 disconnect;
-#X obj 24 574 netsend -u;
-#X obj 307 112 netreceive -u 65334;
 #X obj 307 131 route ask;
 #X obj 307 155 t b;
+#X obj 24 574 netsend 1;
+#X obj 307 112 netreceive 65334 1;
 #X connect 0 0 18 0;
 #X connect 1 0 11 0;
 #X connect 3 0 37 0;
@@ -91,9 +91,9 @@
 #X connect 26 2 25 0;
 #X connect 27 0 28 0;
 #X connect 28 0 32 0;
-#X connect 29 0 59 0;
+#X connect 29 0 61 0;
 #X connect 30 0 29 1;
-#X connect 31 0 59 0;
+#X connect 31 0 61 0;
 #X connect 32 0 29 0;
 #X connect 33 0 31 0;
 #X connect 35 0 11 1;
@@ -128,11 +128,11 @@
 #X connect 57 0 47 0;
 #X connect 57 0 42 0;
 #X connect 57 1 52 0;
-#X connect 58 0 59 0;
-#X connect 59 0 31 1;
-#X connect 59 0 38 0;
-#X connect 59 0 45 0;
-#X connect 60 0 61 0;
-#X connect 61 0 62 0;
-#X connect 61 1 36 0;
-#X connect 62 0 57 0;
+#X connect 58 0 61 0;
+#X connect 59 0 60 0;
+#X connect 59 1 36 0;
+#X connect 60 0 57 0;
+#X connect 61 0 31 1;
+#X connect 61 0 38 0;
+#X connect 61 0 45 0;
+#X connect 62 0 59 0;
