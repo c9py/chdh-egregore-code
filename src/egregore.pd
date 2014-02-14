@@ -1,9 +1,10 @@
-#N canvas 270 239 583 583 10;
+#N canvas 268 244 583 583 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
--lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
--path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
-lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
--path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile;
+-lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -lib Gem -path abs -path
+lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore
+-path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path
+lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile
+;
 #X obj -85 -52 cnv 15 570 565 empty empty egregore 5 8 0 14 -1 -228856
 0;
 #X obj 202 241 cnv 15 277 244 empty empty empty 20 12 0 14 -191407
@@ -45,9 +46,9 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 37 256;
+-1 -262144 -262144 31 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 7 256;
+10 -1 -262144 -262144 11 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -125,8 +126,8 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
 -1 -1 1;
 #X obj 100 148 t b;
-#N canvas 94 308 322 455 engine 0;
-#N canvas 199 465 849 560 initialisation 0;
+#N canvas 92 341 322 455 engine 0;
+#N canvas 197 470 849 560 initialisation 0;
 #X obj -99 202 loadbang;
 #X obj -99 251 delay 100;
 #X obj -178 173 s gemwin;
@@ -153,11 +154,6 @@ symbol chaos \;;
 #X obj -79 228 r reset_extern;
 #X msg -178 150 perspec -1 1 -1 1 4 150 \, view 0 0 4;
 #X obj -178 124 r lb0;
-#X obj -177 16 declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
--lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -path abs -path lib/nusmuk-audio
--path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore -path
-lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer
--path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj -175 323 s lb5;
 #X obj -156 298 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
 -1 -1;
@@ -167,9 +163,15 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X obj 257 62 route windows;
 #X obj 257 110 s pd-param_down.pd;
 #X msg 257 88 obj 500 10 ../live/param_down_sub \, loadbang bang;
+#X obj -177 16 declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
+-lib lib/Gem/l_386/Gem -lib lib/Gem/l_ia64/Gem -lib Gem -path abs -path
+lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path lib/rendu_egregore
+-path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path
+lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path lib/mrpeach/binfile
+;
 #X connect 0 0 1 0;
-#X connect 0 0 24 0;
-#X connect 1 0 25 0;
+#X connect 0 0 23 0;
+#X connect 1 0 24 0;
 #X connect 9 0 14 0;
 #X connect 10 0 11 0;
 #X connect 12 0 13 0;
@@ -180,17 +182,17 @@ lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab -path lib/gemvertexbuff
 #X connect 18 0 1 0;
 #X connect 19 0 2 0;
 #X connect 20 0 19 0;
-#X connect 23 0 22 0;
-#X connect 24 0 22 0;
-#X connect 25 1 8 0;
-#X connect 25 2 7 0;
-#X connect 25 3 6 0;
-#X connect 25 4 5 0;
-#X connect 25 5 4 0;
-#X connect 25 6 3 0;
-#X connect 26 0 27 0;
-#X connect 27 0 29 0;
-#X connect 29 0 28 0;
+#X connect 22 0 21 0;
+#X connect 23 0 21 0;
+#X connect 24 1 8 0;
+#X connect 24 2 7 0;
+#X connect 24 3 6 0;
+#X connect 24 4 5 0;
+#X connect 24 5 4 0;
+#X connect 24 6 3 0;
+#X connect 25 0 26 0;
+#X connect 26 0 28 0;
+#X connect 28 0 27 0;
 #X restore 50 -174 pd initialisation ___________;
 #X obj 50 -113 egregore_server nusmuk ______;
 #X obj 50 -133 egregore_metro ______________;
