@@ -1,21 +1,44 @@
 TODO
+18/02/2014
+
+general:
+-------------------
+- decider date de live BETA
+- faire mode d'emploi
+
+- finir fichier README
+-- txt pour ceux qui connaissent pd
+-- minimum requirments hardware / software
+
+- rediger mail
+-- pd-list
+-- aka
+
+
 
 patch cote client:
 ------------------
 
-crossplateforme
-- sous linux, ne pas creer de fenettre au demarage, afin de regler la taille avant la creation, car plantage parfois
+- finir package a downloader
+-- faire les package separés linux / osx / win
 
-architecture client/serveur
-- penser demarrage automatique du download
-- finir instrument cache affichant du text
+- crosseplateforme
+-- finir script windows: boucle client download / quit
+-- mettre gem 64 bit 12.04 linux
+
+- faire un ficher log automatique
+
+- faire mode apres live
 
 patch cote serveur:
 -------------------
 
-general:
--------------------
-- faire mode d'emploi
+
+
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+OLD
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 faire une application mac:
 -------------------
