@@ -246,7 +246,7 @@
 #X obj 581 46 loadbang;
 #X obj 581 71 t b b;
 #X obj 581 99 until;
-#X obj 921 251 print ERROR_config.txt;
+#X obj 944 252 print ERROR_config.txt;
 #X msg 623 97 read ../config.txt cr \, rewind;
 #X obj 692 257 s window_position_file;
 #X obj 581 214 s window_size_file;
@@ -279,17 +279,20 @@
 #X obj 152 400 r window_fsaa_ext;
 #X obj 802 303 s window_framerate_file;
 #X obj 821 323 s window_fsaa_file;
-#X obj 581 178 route size position custom_size custom_offset fps fsaa
-completed;
 #X obj 856 223 s data_completed;
-#X obj 33 440 pack f f f f f f f f f;
 #X obj 162 419 r data_completed;
+#X obj 33 440 pack f f f f f f f f f f;
+#X obj 268 421 r nb_file;
 #X msg 33 474 clear \, add custom_size \$3 \$4 \, add custom_offset
 \$5 \$6 \, add size \$1 \, add position \$2 \, add fps \$7 \, add fsaa
-\$8 \, add completed \$9 \, write ../config.txt cr;
+\$8 \, add completed \$9 \, add nb_file \$10 \, write ../config.txt
+cr;
+#X obj 581 178 route size position custom_size custom_offset fps fsaa
+completed nb_file;
+#X obj 845 269 s nb_file;
 #X connect 1 0 12 0;
 #X connect 2 0 14 0;
-#X connect 2 0 38 0;
+#X connect 2 0 43 0;
 #X connect 2 1 5 1;
 #X connect 3 0 4 0;
 #X connect 4 0 5 0;
@@ -317,18 +320,20 @@ completed;
 #X connect 33 0 4 0;
 #X connect 34 0 40 6;
 #X connect 35 0 40 7;
-#X connect 38 0 9 0;
-#X connect 38 1 19 0;
-#X connect 38 2 27 0;
-#X connect 38 3 32 0;
-#X connect 38 4 36 0;
-#X connect 38 5 37 0;
-#X connect 38 6 39 0;
-#X connect 38 7 6 0;
+#X connect 39 0 40 8;
 #X connect 40 0 42 0;
-#X connect 41 0 40 8;
+#X connect 41 0 40 9;
 #X connect 42 0 0 0;
 #X connect 42 0 15 0;
+#X connect 43 0 9 0;
+#X connect 43 1 19 0;
+#X connect 43 2 27 0;
+#X connect 43 3 32 0;
+#X connect 43 4 36 0;
+#X connect 43 5 37 0;
+#X connect 43 6 38 0;
+#X connect 43 7 44 0;
+#X connect 43 8 6 0;
 #X restore 13 -211 pd savefile____________;
 #N canvas 1 83 450 300 GPU_optimisation____ 0;
 #X obj 31 -51 gemhead 1;
