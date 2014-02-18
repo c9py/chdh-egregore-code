@@ -48,6 +48,14 @@ install:
 run:
 - double-click "egregore_windows.bat"
 
+------------------ Using the patch ----------------------------------------
+somes setting can be edited in the "config" section.
+This section allow the control of the rendering windows size and position
+
+In case of probleme, you can remove the src/config.txt file to use default parametters
+
+You can play with the instrument using the fader in the main interface. 
+
 ------------------ confict with existing pure data instalation ------------
 there should be no conflict with existing pd instalation :
 Startup script should start pd with it's own preference, and did not overwrite preferences. 
@@ -67,9 +75,14 @@ src/
  src/egregore.pd : main patch 
 
 ------------------ technical explanation ----------------------------------
-The main part of the patch is composed of various instrument, a data server that can control them, an interface that send data to the server, and various logic to receive data from the internet.
+The main part of the patch is composed of various parts :
+ the instruments : algorythmes that create movement of 377 particules
+ a summing bus that sums position generatd by all instruments (or allow manipulation of this data)
+ a server that deals with the control parametters of the instrument
+ an interface that send data to the server
+ various logic to receive data from the internet
+ a patch that display the particules displacements
 
-instruments ...
 
 Due to some small instabilities, a small part of the patch have been isolated. The startup script start this part in -nogui mode and and restarted it if it close.
 
