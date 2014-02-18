@@ -239,17 +239,17 @@
 #X connect 77 0 31 0;
 #X connect 78 0 31 0;
 #X restore 13 -190 pd window_size_position;
-#N canvas 376 97 1112 582 savefile____________ 1;
+#N canvas 137 90 1112 582 savefile____________ 0;
 #X obj 33 526 textfile;
 #X obj 33 69 r save_window_settings;
 #X obj 581 125 textfile;
 #X obj 581 46 loadbang;
 #X obj 581 71 t b b;
 #X obj 581 99 until;
-#X obj 848 201 print ERROR_config.txt;
+#X obj 921 251 print ERROR_config.txt;
 #X msg 623 97 read ../config.txt cr \, rewind;
 #X obj 692 257 s window_position_file;
-#X obj 581 204 s window_size_file;
+#X obj 581 214 s window_size_file;
 #X obj 48 123 r window_size_ext;
 #X obj 51 180 r window_position_ext;
 #X obj 33 152 f;
@@ -275,16 +275,18 @@
 #X obj 781 429 unpack f f;
 #X obj 651 48 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
 -1;
-#X obj 33 440 pack f f f f f f f f;
 #X obj 133 380 r window_framerate_ext;
 #X obj 152 400 r window_fsaa_ext;
-#X msg 33 474 clear \, add custom_size \$3 \$4 \, add custom_offset
-\$5 \$6 \, add size \$1 \, add position \$2 \, add fps \$7 \, add fsaa
-\$8 \, write ../config.txt cr;
-#X obj 581 178 route size position custom_size custom_offset fps fsaa
-;
 #X obj 802 303 s window_framerate_file;
 #X obj 821 323 s window_fsaa_file;
+#X obj 581 178 route size position custom_size custom_offset fps fsaa
+completed;
+#X obj 856 223 s data_completed;
+#X obj 33 440 pack f f f f f f f f f;
+#X obj 162 419 r data_completed;
+#X msg 33 474 clear \, add custom_size \$3 \$4 \, add custom_offset
+\$5 \$6 \, add size \$1 \, add position \$2 \, add fps \$7 \, add fsaa
+\$8 \, add completed \$9 \, write ../config.txt cr;
 #X connect 1 0 12 0;
 #X connect 2 0 14 0;
 #X connect 2 0 38 0;
@@ -295,36 +297,38 @@
 #X connect 5 0 2 0;
 #X connect 7 0 2 0;
 #X connect 10 0 12 1;
-#X connect 11 0 34 1;
-#X connect 12 0 34 0;
+#X connect 11 0 40 1;
+#X connect 12 0 40 0;
 #X connect 16 0 17 0;
 #X connect 17 0 18 0;
-#X connect 18 0 34 1;
+#X connect 18 0 40 1;
 #X connect 19 0 20 0;
 #X connect 19 1 8 0;
 #X connect 20 0 21 0;
 #X connect 21 0 22 0;
-#X connect 23 0 34 2;
-#X connect 24 0 34 3;
-#X connect 25 0 34 4;
-#X connect 26 0 34 5;
+#X connect 23 0 40 2;
+#X connect 24 0 40 3;
+#X connect 25 0 40 4;
+#X connect 26 0 40 5;
 #X connect 27 0 28 0;
 #X connect 27 1 29 0;
 #X connect 32 0 30 0;
 #X connect 32 1 31 0;
 #X connect 33 0 4 0;
-#X connect 34 0 37 0;
-#X connect 35 0 34 6;
-#X connect 36 0 34 7;
-#X connect 37 0 0 0;
-#X connect 37 0 15 0;
+#X connect 34 0 40 6;
+#X connect 35 0 40 7;
 #X connect 38 0 9 0;
 #X connect 38 1 19 0;
 #X connect 38 2 27 0;
 #X connect 38 3 32 0;
-#X connect 38 4 39 0;
-#X connect 38 5 40 0;
-#X connect 38 6 6 0;
+#X connect 38 4 36 0;
+#X connect 38 5 37 0;
+#X connect 38 6 39 0;
+#X connect 38 7 6 0;
+#X connect 40 0 42 0;
+#X connect 41 0 40 8;
+#X connect 42 0 0 0;
+#X connect 42 0 15 0;
 #X restore 13 -211 pd savefile____________;
 #N canvas 1 83 450 300 GPU_optimisation____ 0;
 #X obj 31 -51 gemhead 1;

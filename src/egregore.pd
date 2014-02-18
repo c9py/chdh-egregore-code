@@ -1,4 +1,4 @@
-#N canvas 395 84 583 583 10;
+#N canvas 647 93 583 583 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
 -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
@@ -45,7 +45,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 27 256;
+-1 -262144 -262144 26 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
 10 -1 -262144 -262144 5 256;
 #X obj 123 57 f;
@@ -123,10 +123,10 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X restore 261 490 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 148 t b;
-#N canvas 414 257 322 455 engine 0;
-#N canvas 197 470 849 560 initialisation 0;
+#N canvas 145 85 477 413 engine 1;
+#N canvas 257 186 849 560 initialisation 0;
 #X obj -99 202 loadbang;
 #X obj -99 251 delay 100;
 #X obj -178 173 s gemwin;
@@ -191,20 +191,20 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X connect 25 0 26 0;
 #X connect 26 0 28 0;
 #X connect 28 0 27 0;
-#X restore 50 -174 pd initialisation ___________;
-#X obj 50 -113 egregore_server nusmuk ______;
-#X obj 50 -133 egregore_metro ______________;
-#X obj 50 -93 egregore_dac;
+#X restore 50 -216 pd initialisation ___________;
+#X obj 50 -155 egregore_server nusmuk ______;
+#X obj 50 -175 egregore_metro ______________;
+#X obj 50 -135 egregore_dac;
 #N canvas 741 230 450 300 instruments_______________ 0;
 #X obj 15 35 instruments/mouches/mouches mouches 1;
 #X obj 15 55 instruments/emergence/emergence emergence 2;
 #X obj 15 74 instruments/fluide/fluide fluide 3;
 #X obj 15 95 instruments/morphing/morphing morphing 4;
 #X obj 15 115 instruments/chaos/chaos chaos 5;
-#X restore 50 -153 pd instruments_______________;
-#X obj 50 9 live/param_read _____________;
-#X obj 50 29 live/text_display ___________;
-#X obj 50 -194 egregore_gemwin 50 __________;
+#X restore 50 -195 pd instruments_______________;
+#X obj 50 -33 live/param_read _____________;
+#X obj 50 -13 live/text_display ___________;
+#X obj 50 -236 egregore_gemwin 50 __________;
 #N canvas 322 237 699 477 save_preset_______________ 0;
 #X obj 16 34 vradio 15 1 0 6 empty empty empty 0 -6 0 8 -66577 -262144
 -262144 0;
@@ -325,7 +325,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X connect 37 0 31 0;
 #X connect 38 0 31 0;
 #X connect 39 0 31 0;
-#X restore 50 49 pd save_preset_______________;
+#X restore 50 7 pd save_preset_______________;
 #N canvas 85 305 568 457 config 0;
 #X obj 7 10 cnv 15 555 440 empty empty SETTINGS 10 12 0 18 -1 -262144
 0;
@@ -443,11 +443,11 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 429 259 cnv 15 50 12 empty empty RENDERING 0 7 0 14 -228856
 -1 0;
 #X obj 474 297 cnv 15 50 12 empty empty ON 0 7 0 10 -228856 -1 0;
-#X restore 50 69 pd config ___________________;
-#X obj 50 -52 render ______________________;
-#X obj 50 -32 live/init_config ____________;
-#X obj 50 -11 live/param_down _____________;
-#X coords 0 455 1 454 100 20 0;
+#X restore 50 27 pd config ___________________;
+#X obj 50 -94 render ______________________;
+#X obj 50 -74 live/init_config ____________;
+#X obj 50 -53 live/param_down _____________;
+#X coords 0 413 1 412 100 20 0;
 #X restore 100 61 pd engine;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
@@ -541,7 +541,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #N canvas 142 82 574 299 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 2;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty LIVE 14 9 0 10 -1 -228856 0
@@ -550,8 +550,14 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#X text 7 29 A live is downloaded at the moment. Wait a few seconds
-to play it!;
+#X text 7 29 A live is available on the web.;
+#X obj 8 45 bng 15 250 50 0 dowload_live2 empty empty 17 7 0 10 -262144
+-1 -1;
+#X text 27 45 click here to download;
+#X floatatom 59 66 5 0 0 0 - written_file -, f 5;
+#X text 10 65 file no;
+#X text 96 66 /;
+#X floatatom 107 66 5 0 0 0 - init_cfg_current -, f 5;
 #X restore 233 206 pd live2;
 #X obj 125 146 r init_cfg_live;
 #X obj 100 175 f -1;
