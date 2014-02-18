@@ -46,8 +46,8 @@
 ;
 #X obj 54 82 route ligne0 ligne1 ligne2 ligne3;
 #X obj 264 462 translateXYZ -1.3 -0.89 0;
-#X obj 442 646 loadbang;
-#X msg 442 669 12;
+#X obj 388 648 loadbang;
+#X msg 388 671 12;
 #X obj 71 296 delay 7000;
 #X obj 284 291 delay 7000;
 #X obj 417 84 r init_cfg_live;
@@ -64,10 +64,13 @@
 \$1;
 #X obj 454 274 r performance_date;
 #X obj 433 302 list;
-#X msg 417 199 ligne1 A live performance will happen the: \, ligne0
-\$1 \$2 \$3 / \$4\$5:\$6\$7 CET;
 #X msg 433 357 ligne1 Live will happen soon : \, ligne0 \$1 \$2 \$3
 / \$4\$5:\$6\$7 CET;
+#X obj 465 561 s \$0-text;
+#X msg 465 527 ligne1 A live is available for download : \, ligne0
+click [live] to download it;
+#X msg 417 199 ligne1 A live performance will happen the : \, ligne0
+\$1 \$2 \$3 / \$4\$5:\$6\$7 CET;
 #X connect 0 0 12 0;
 #X connect 1 0 4 0;
 #X connect 2 0 4 0;
@@ -134,13 +137,15 @@
 #X connect 51 0 53 0;
 #X connect 51 1 62 0;
 #X connect 51 2 58 0;
+#X connect 51 3 65 0;
 #X connect 52 0 53 1;
-#X connect 53 0 63 0;
+#X connect 53 0 66 0;
 #X connect 54 0 44 0;
 #X connect 58 0 60 0;
 #X connect 59 0 58 1;
 #X connect 60 0 57 0;
 #X connect 61 0 62 1;
-#X connect 62 0 64 0;
-#X connect 63 0 55 0;
-#X connect 64 0 56 0;
+#X connect 62 0 63 0;
+#X connect 63 0 56 0;
+#X connect 65 0 64 0;
+#X connect 66 0 55 0;
