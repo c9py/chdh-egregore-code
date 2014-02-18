@@ -1,4 +1,4 @@
-#N canvas 630 26 583 583 10;
+#N canvas 630 26 575 574 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
 -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
@@ -45,9 +45,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 33 256;
+-1 -262144 -262144 64 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 5 256;
+10 -1 -262144 -262144 67 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -123,7 +123,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X restore 261 490 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 148 t b;
 #N canvas 556 323 266 302 engine 0;
 #N canvas 257 186 849 560 initialisation 0;
@@ -541,7 +541,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #N canvas 0 313 574 299 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 2;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty LIVE 14 9 0 10 -1 -228856 0
@@ -562,15 +562,15 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 125 146 r init_cfg_live;
 #X obj 100 175 f -1;
 #X msg 100 221 \; pd-live\$1 vis 1;
-#N canvas 168 633 362 97 live3 0;
+#N canvas 88 582 362 97 live3 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
 #X obj 11 32 tgl 15 0 replay_data_live replay_data_live_set empty 17
-7 0 10 -262144 -1 -1 0 1;
+7 0 10 -262144 -1 -1 1 1;
 #X text 30 31 replay the live !;
 #X obj 13 62 hsl 300 15 0 127 0 0 replay_data_pos replay_data_pos_set
-empty -2 -8 0 10 -262144 -1 -1 29900 1;
+empty -2 -8 0 10 -262144 -1 -1 11242 1;
 #X restore 233 226 pd live3;
 #N canvas 0 50 361 96 live1 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
@@ -593,13 +593,15 @@ run the software at this moment you can attend it.;
 #X obj 106 99 r performance_date;
 #X msg 22 124 set a live performance will happend the \$1 \$2 \$3.
 ;
-#X msg 13 62 a live performance will happend the 19 3 2014.;
+#X msg 13 62 a live performance will happend the 19 3 2014;
 #X connect 3 0 4 0;
 #X connect 4 0 5 0;
 #X restore 233 146 pd live-1;
+#X obj 160 179 print;
 #X connect 0 0 6 0;
 #X connect 1 0 0 0;
 #X connect 5 0 6 1;
 #X connect 6 0 7 0;
+#X connect 6 0 12 0;
 #X coords 0 -1 1 1 54 18 2 100 100;
 #X restore 320 490 pd config_button;

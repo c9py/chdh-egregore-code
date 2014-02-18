@@ -24,21 +24,20 @@ patch cote client:
 -- faire les package separés linux / osx / win
 
 - crosseplateforme
--- finir script windows: boucle client download / quit (c)
 -- mettre gem 64 bit 12.04 linux : test avec pd-extended
 
 - faire un ficher log automatique
 -- modif  des scripts
 
 - faire mode 2 : apres live
--- faire mode 2 : tout telecharger et update config.txt
--- barre de progression
+x barre de progression
 
 - faire mode 3 : apres download
--- refaire sous patch "pd live" avec lecteur
--- faire nouveau mode de lecture
+x refaire sous patch "pd live" avec lecteur
 
-- faire protection : lien entre fichiers lu et fichier à telecharger
+x faire protection : lien entre fichiers lu et fichier à telecharger (tester)
+
+- gerer l'absence de fichier de config
 
 patch cote serveur:
 -------------------

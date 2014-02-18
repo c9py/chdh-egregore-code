@@ -74,6 +74,7 @@ click [live] to download it;
 #X obj 485 631 s \$0-text;
 #X msg 485 597 ligne1 A live is available on your computer : \, ligne0
 click [live] to replay it;
+#X obj 115 22 r text_display;
 #X connect 0 0 12 0;
 #X connect 1 0 4 0;
 #X connect 2 0 4 0;
@@ -154,3 +155,4 @@ click [live] to replay it;
 #X connect 65 0 64 0;
 #X connect 66 0 55 0;
 #X connect 68 0 67 0;
+#X connect 69 0 44 0;
