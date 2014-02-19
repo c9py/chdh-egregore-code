@@ -1,19 +1,37 @@
-Egregore source Version 0.5 19/02/2014
+EGREGORE SOURCE 
+---------------
+ * authors: chdh
+ * web site: http://www.chdh.net
+ * source code: http://sourceforge.net/p/chdh-egregore/code
+ * date: 2014-02-20
+ * version: 0.5 Beta1
 
 CONTENTS OF THIS FILE
 ---------------------
  * Introduction
+ * General Usage
  * Requirements
  * Installation
  * Troubleshooting
- * FAQ
- * Maintainers
-
+ * License
 
 INTRODUCTION
 ------------
-This is an adptation of the instrument siftware used by chdh for the performance 
-egregore in 2011-2013. 
+This is an adaptation of the software used by chdh for the performance 
+egregore in 2011-2013. It is based on five different audiovisual instruments
+that you can directly control. They will also be played by chdh live on the
+19 February 2014
+
+GENERAL USAGE
+-------------
+The egregore instrument is divided in five different behaviors, click on
+the on/off button to activate them separatly and move the faders to change 
+the state.
+
+You can adjust the video settings by clicking on the [config] button. This 
+section allows the control of the rendering window size and position. Use 
+negative or big positive offset values to move the window on another screen.
+
 
 REQUIREMENTS
 ------------
@@ -39,12 +57,41 @@ INSTALLATION & LAUNCH
  * Windows : Uncompress the egregore_source.zip, move the directory where you want
    on your computer and double-click on egregore.bat
 
-
+FILE MANIFEST
+-------------
+ * data/ : This directory contend data controlling the instrument.
+  This data will be generated in live by chdh
+ * src/
+   - abs/ : useful pure data abstraction
+   - bin/ : osX and windows pure data binary
+   - etc/ : application icon file and various files
+   - instruments/ : instruments used for the performance (pure data patch)
+   - lib/ : various library (src + binary) used by the patch
+   - config.txt : computer specific configuration text file
+   - egregore.pd : main patch 
 
 CONTACT
 -------
 Visit the chdh website to have news and infos
   http://www.chdh.net
+
+or contact us directly by mail
+  info@chdh.net
+
+TROUBLESHOOTING
+--------------
+ * Conflict with existing Pure Data installations : There should be no conflict 
+  with existing pd instalation. Startup script should start pd with it's own 
+  preference file, and do not overwrite preferences. 
+ * If you have problem with your video settings and can't launch the application
+  anymore, you can delete the config.txt file in the src folder. A new one with 
+  basic value will be generated. 
+
+LICENSE
+-------
+GNU GENERAL PUBLIC LICENSE Version 3
+See License.txt for more details.
+
 
 
 
@@ -74,30 +121,10 @@ run:
 - double-click "egregore_windows.bat"
 
 ------------------ Using the patch ----------------------------------------
-somes setting can be edited in the "config" section.
-This section allow the control of the rendering windows size and position
 
-In case of probleme, you can remove the src/config.txt file to use default parametters
-
-You can play with the instrument using the fader in the main interface. 
-
------------------- confict with existing pure data instalation ------------
-there should be no conflict with existing pd instalation :
-Startup script should start pd with it's own preference, and did not overwrite preferences. 
 
 ------------------ sources ------------------------------------------------
-data/
- this directory contend data controling the instrument.
- This data will be generated in live by chdh
 
-src/
- src/abs : usefull pure data abstraction
- src/bin : osX and windows pure data binary
- src/etc : application icone file and various files
- src/instruments : instruments used for the performance (pure data patch)
- src/lib : various library (src + binary) used by the patch
- src/config.txt : computer specific configuration text file
- src/egregore.pd : main patch 
 
 ------------------ technical explanation ----------------------------------
 The main part of the patch is composed of various parts :
