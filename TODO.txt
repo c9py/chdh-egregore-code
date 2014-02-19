@@ -3,7 +3,7 @@ TODO
 
 general:
 -------------------
-x decider date de live BETA : 19/02/2014 21:00
+x decider date de live BETA : 19/03/2014 21:00
 - faire mode d'emploi
 
 - finir fichier README
@@ -20,25 +20,8 @@ x decider date de live BETA : 19/02/2014 21:00
 patch cote client:
 ------------------
 
-- finir package a downloader
--- faire les package separés linux / osx / win
-
-- crosseplateforme
--- mettre gem 64 bit 12.04 linux : test avec pd-extended
-
 - faire un ficher log automatique
 -- modif  des scripts
-
-- finir sous patch pd live
-
-- faire mode 2 : apres live
-
-- faire mode 3 : apres download
-x refaire sous patch "pd live" avec lecteur
-
-x faire protection : lien entre fichiers lu et fichier à telecharger (tester)
-
-- gerer l'absence de fichier de config
 
 patch cote serveur:
 -------------------

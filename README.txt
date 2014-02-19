@@ -1,29 +1,54 @@
-egregore - source
-chdh - 2014
-v 0.3 / beta
---
+Egregore source Version 0.5 19/02/2014
 
------------------- Intro --------------------------------------------------
-This is an adptation of the patch used by chdh for the performance egregore in 2011-2013. 
+CONTENTS OF THIS FILE
+---------------------
+ * Introduction
+ * Requirements
+ * Installation
+ * Troubleshooting
+ * FAQ
+ * Maintainers
 
------------------- Content ---------------------------------------ul---------
-bla bla
 
------------------- Minimum requirement ------------------------------------
-Hardware : 
-This patch should run on any recent computer with average performance in 2013
- CPU : a minimum of 2 core is mandatory. intel core 2 duo 2GHz is a minimum
- GPU : intel HD 4000 works. most ATI or NVIDIA GPU since 2010 should be OK
+INTRODUCTION
+------------
+This is an adptation of the instrument siftware used by chdh for the performance 
+egregore in 2011-2013. 
 
-Software : 
--- Linux (32 and 64 bits)
- Pure Data version >= 0.43 and Gem version >= 0.93.3 have to be installed on your computer 
--- OSX 
- Nothing have to be installed, software was tested on osX.3 to osX.7
--- Windows
- Nothing have to be installed, software should work from winXP to win8
+REQUIREMENTS
+------------
+ * Hardware : 
+   This patch should run on any recent computer with average performance in 2014.
+   - CPU : a minimum of 2 core is mandatory. Intel core 2 duo 2GHz is a minimum
+   - GPU : Intel HD 4000 works. Most ATI or NVIDIA GPU since 2010 should work as well
+ * Software : 
+   The software needed depend of your operating system and its version.
+   - Linux (32 and 64 bits)
+     Pure Data version >= 0.43 and Gem version >= 0.93.3 have to be installed on 
+     your computer. 
+   - OSX (from 10.5 to 10.9)
+     Nothing have to be installed.
+   - Windows XP / Vista / seven / 8 
+     Nothing have to be installed.
 
------------------- Usage --------------------------------------------------
+INSTALLATION & LAUNCH
+---------------------
+ * OSX : Drag the egregore_source.app in your Application folder and click on it.
+ * Linux : Uncompress the egregore_source.tar.gz, move the directory where you want
+   on your computer and double-click on egregore.sh
+ * Windows : Uncompress the egregore_source.zip, move the directory where you want
+   on your computer and double-click on egregore.bat
+
+
+
+CONTACT
+-------
+Visit the chdh website to have news and infos
+  http://www.chdh.net
+
+
+
+------ Usage --------------------------------------------------
 -- OSX --
 install:
 Copy the directory where you want on your computer.
