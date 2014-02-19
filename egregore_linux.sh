@@ -11,7 +11,7 @@
 function do_loop_download { 
 
   while [ true ]; do
-    $pdbin -nogui live/param_down_sub.pd
+    $pdbin -nogui -stderr live/param_down_sub.pd
     echo ------------------------------------------
     echo --------------- CRASH --------------------
     date
@@ -44,9 +44,10 @@ fi
 
 if [ $pdbin = "null" ]
 then
-    echo "no version of pure data was found"
-    echo "please install a version (> 0.43)"
-    echo "use sudo apt-get install puredata or somthing similar"
+    echo "No version of pure data was found"
+    echo "Please install a version (> 0.43)"
+    echo "See instructions online :"
+    echo "http://puredata.info/downloads/pd-extended"
     exit 0
 fi
 
@@ -58,7 +59,7 @@ do_loop_download &
 pid_loop=$!
 
 # pd -noprefs -nosleep -rt -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os linux" egregore.pd
-$pdbin -noprefs -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os linux" egregore.pd
+$pdbin -noprefs -stderr -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os linux" egregore.pd
 
 kill $pid_loop
 pkill -f live/param_down_sub.pd
