@@ -1,4 +1,4 @@
 *.o
 *.a
 data/data-*.txt
-data/completed.txt
+*~
