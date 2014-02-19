@@ -44,9 +44,9 @@ fi
 
 if [ $pdbin = "null" ]
 then
-    echo "no version of pure data was found"
-    echo "please install a version (> 0.43)"
-    echo "use sudo apt-get install puredata or somthing similar"
+    echo "No version of pure data was found"
+    echo "Please install a version (> 0.43)"
+    echo "Use sudo apt-get install puredata or something similar"
     exit 0
 fi
 
