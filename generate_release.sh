@@ -18,15 +18,14 @@ cp -r chdh-egregore chdh-egregore-release/chdh-egregore-all
 cd chdh-egregore-release
 echo "///////////////// CLEAN all in chdh-egregore-all"
 
-cd chdh-egregore-all
-sudo rm -rf .git .gitignore
-sudo rm TODO.txt
-sudo rm data/data*.txt
-sudo rm src/config.txt
-sudo rm -f *~
-sudo rm -rf template
-sudo rm generate_release.sh
-cd ..
+sudo rm -rf chdh-egregore-all/.git chdh-egregore-all/.gitignore
+sudo rm chdh-egregore-all/TODO.txt
+sudo rm chdh-egregore-all/data/data*.txt
+sudo rm chdh-egregore-all/src/config.txt
+sudo rm -f chdh-egregore-all/*~
+sudo rm -rf chdh-egregore-all/template
+sudo rm chdh-egregore-all/generate_release.sh
+
 echo "///////////////// ZIP all in chdh-egregore-all"
 zip -rq chdh-egregore-all chdh-egregore-all
 
@@ -76,7 +75,4 @@ sudo rm egregore_source.app/Contents/Resources/src/lib/*/*.l_ia64
 sudo rm egregore_source.app/Contents/Resources/src/lib/*/*/*.dll
 sudo rm egregore_source.app/Contents/Resources/src/lib/*/*/*.l_i386
 sudo rm egregore_source.app/Contents/Resources/src/lib/*/*/*.l_ia64
-
-
-
 
