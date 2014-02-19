@@ -17,6 +17,7 @@ rm data/data*.txt
 rm src/config.txt
 rm -rf src/lib/Gem
 rm *~
+rm -rf template
 rm generate_release.sh
 cd ..
 
