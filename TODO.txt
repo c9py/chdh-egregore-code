@@ -30,7 +30,6 @@ patch cote client:
 -- modif  des scripts
 
 - faire mode 2 : apres live
-x barre de progression
 
 - faire mode 3 : apres download
 x refaire sous patch "pd live" avec lecteur
