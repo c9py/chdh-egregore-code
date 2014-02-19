@@ -1,4 +1,4 @@
-#N canvas 630 26 575 574 10;
+#N canvas 628 82 575 574 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
 -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
@@ -45,9 +45,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 19 256;
+-1 -262144 -262144 36 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 3 256;
+10 -1 -262144 -262144 12 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -125,8 +125,8 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
 -1 -1 1;
 #X obj 100 148 t b;
-#N canvas 526 301 266 302 engine 0;
-#N canvas 257 186 849 560 initialisation 0;
+#N canvas 524 334 266 302 engine 0;
+#N canvas 255 191 849 560 initialisation 0;
 #X obj -99 202 loadbang;
 #X obj -99 251 delay 100;
 #X obj -178 173 s gemwin;
@@ -157,10 +157,6 @@ symbol chaos \;;
 #X obj -156 298 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144
 -1 -1;
 #X obj -175 251 delay 1000;
-#X obj 257 40 r os;
-#X obj 257 62 route windows;
-#X obj 257 110 s pd-param_down.pd;
-#X msg 257 88 obj 500 10 ../live/param_down_sub \, loadbang bang;
 #X obj -177 16 declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
 -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
@@ -169,7 +165,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj -99 273 t b b b b b b;
 #X connect 0 0 1 0;
 #X connect 0 0 23 0;
-#X connect 1 0 29 0;
+#X connect 1 0 25 0;
 #X connect 9 0 14 0;
 #X connect 10 0 11 0;
 #X connect 12 0 13 0;
@@ -182,15 +178,12 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X connect 20 0 19 0;
 #X connect 22 0 21 0;
 #X connect 23 0 21 0;
-#X connect 24 0 25 0;
-#X connect 25 0 27 0;
-#X connect 27 0 26 0;
-#X connect 29 0 8 0;
-#X connect 29 1 7 0;
-#X connect 29 2 6 0;
-#X connect 29 3 5 0;
-#X connect 29 4 4 0;
-#X connect 29 5 3 0;
+#X connect 25 0 8 0;
+#X connect 25 1 7 0;
+#X connect 25 2 6 0;
+#X connect 25 3 5 0;
+#X connect 25 4 4 0;
+#X connect 25 5 3 0;
 #X restore 50 -327 pd initialisation ___________;
 #X obj 50 -266 egregore_server nusmuk ______;
 #X obj 50 -286 egregore_metro ______________;
