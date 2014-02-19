@@ -26,6 +26,13 @@ sudo rm -f chdh-egregore-all/*~
 sudo rm -rf chdh-egregore-all/template
 sudo rm chdh-egregore-all/generate_release.sh
 sudo rm chdh-egregore-all/.DS_Store
+sudo rm chdh-egregore-all/*/.DS_Store
+sudo rm chdh-egregore-all/*/.DS_Store
+sudo rm chdh-egregore-all/*/*/.DS_Store
+sudo rm chdh-egregore-all/*/*/*/.DS_Store
+sudo rm chdh-egregore-all/*/*/*/*/.DS_Store
+sudo rm chdh-egregore-all/*/*/*/*/*/.DS_Store
+
 
 echo "///////////////// ZIP all in chdh-egregore-all"
 zip -rq chdh-egregore-all chdh-egregore-all
