@@ -11,7 +11,7 @@
 function do_loop_download { 
 
   while [ true ]; do
-    $pdbin -nogui live/param_down_sub.pd
+    $pdbin -nogui abs/param_down_sub.pd
     echo ------------------------------------------
     echo --------------- CRASH --------------------
     date
@@ -61,6 +61,6 @@ pid_loop=$!
 $pdbin -noprefs -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os linux" egregore.pd
 
 kill $pid_loop
-pkill -f live/param_down_sub.pd
+pkill -f abs/param_down_sub.pd
 
 
