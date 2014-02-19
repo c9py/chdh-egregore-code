@@ -1,63 +1,81 @@
 #!/bin/bash
 
+echo "///////////////// DELETE old releases"
+
 cd ..
-rm -rf chdh-egregore-source-all
-rm -rf chdh-egregore-source-windows
-rm -rf chdh-egregore-source-linux
-rm -rf chdh-egregore-source-osx
-rm chdh-egregore-source-all.zip
-rm chdh-egregore-source-windows.zip
-rm chdh-egregore-source-linux.tar.gz
-cp -r chdh-egregore-source chdh-egregore-source-all
+sudo rm -rf chdh-egregore-release/chdh-egregore-all
+sudo rm -rf chdh-egregore-release/chdh-egregore-windows
+sudo rm -rf chdh-egregore-release/chdh-egregore-linux
+sudo rm -rf chdh-egregore-release/egregore_source.app
+sudo rm -f chdh-egregore-release/chdh-egregore-all.zip
+sudo rm -f chdh-egregore-release/chdh-egregore-windows.zip
+sudo rm -f chdh-egregore-release/chdh-egregore-linux.tar.gz
 
-cd chdh-egregore-source-all
-rm -rf .git .gitignore
-rm TODO.txt
-rm data/data*.txt
-rm src/config.txt
-rm -rf src/lib/Gem
-rm *~
-rm -rf template
-rm generate_release.sh
+
+echo "///////////////// COPY all in chdh-egregore-all"
+cp -r chdh-egregore chdh-egregore-release/chdh-egregore-all
+
+cd chdh-egregore-release
+echo "///////////////// CLEAN all in chdh-egregore-all"
+
+cd chdh-egregore-all
+sudo rm -rf .git .gitignore
+sudo rm TODO.txt
+sudo rm data/data*.txt
+sudo rm src/config.txt
+sudo rm -f *~
+sudo rm -rf template
+sudo rm generate_release.sh
 cd ..
+echo "///////////////// ZIP all in chdh-egregore-all"
+zip -rq chdh-egregore-all chdh-egregore-all
 
-zip -r chdh-egregore-source-all chdh-egregore-source-all
+# LINUX
+echo "///////////////// COPY all in chdh-egregore-linux"
+cp -r chdh-egregore-all chdh-egregore-linux
+sudo rm chdh-egregore-linux/egregore_windows.bat
+sudo rm chdh-egregore-linux/egregore_osx.sh
+mv chdh-egregore-linux/egregore_linux.sh chdh-egregore-linux/egregore.sh
+sudo rm -rf chdh-egregore-linux/src/bin/*
+sudo rm -rf chdh-egregore-linux/src/lib/Gem
+sudo rm chdh-egregore-linux/src/lib/*/*.pd_darwin 
+sudo rm chdh-egregore-linux/src/lib/*/*.dll
+sudo rm chdh-egregore-linux/src/lib/*/*/*.pd_darwin 
+sudo rm chdh-egregore-linux/src/lib/*/*/*.dll
+echo "///////////////// TAR in chdh-egregore-linux"
+tar -zcvf chdh-egregore-linux.tar.gz chdh-egregore-linux/ > /dev/null
 
-cp -r chdh-egregore-source-all chdh-egregore-source-linux
-rm chdh-egregore-source-linux/egregore_windows.bat
-rm chdh-egregore-source-linux/egregore_osx.sh
-mv chdh-egregore-source-linux/egregore_linux.sh chdh-egregore-source-linux/egregore.sh
-rm -rf chdh-egregore-source-linux/src/bin/*
-rm chdh-egregore-source-linux/src/lib/*/*.pd_darwin 
-rm chdh-egregore-source-linux/src/lib/*/*.dll
-rm chdh-egregore-source-linux/src/lib/*/*/*.pd_darwin 
-rm chdh-egregore-source-linux/src/lib/*/*/*.dll
-tar -zcvf chdh-egregore-source-linux.tar.gz chdh-egregore-source-linux/
+# WINDOWS
+echo "///////////////// COPY all in chdh-egregore-windows"
+cp -r chdh-egregore-all chdh-egregore-windows
+sudo rm chdh-egregore-windows/egregore_linux.sh
+sudo rm chdh-egregore-windows/egregore_osx.sh
+mv chdh-egregore-windows/egregore_windows.bat chdh-egregore-windows/egregore.bat
+sudo rm -rf chdh-egregore-windows/src/bin/Pd-0.45-3.app
+sudo rm chdh-egregore-windows/src/lib/*/*.pd_darwin 
+sudo rm chdh-egregore-windows/src/lib/*/*.l_i386
+sudo rm chdh-egregore-windows/src/lib/*/*.l_ia64
+sudo rm chdh-egregore-windows/src/lib/*/*/*.pd_darwin 
+sudo rm chdh-egregore-windows/src/lib/*/*/*.l_i386
+sudo rm chdh-egregore-windows/src/lib/*/*/*.l_ia64
+echo "///////////////// ZIP in chdh-egregore-windows"
+zip -rq chdh-egregore-windows.zip chdh-egregore-windows
 
-cp -r chdh-egregore-source-all chdh-egregore-source-windows
-rm chdh-egregore-source-windows/egregore_linux.sh
-rm chdh-egregore-source-windows/egregore_osx.sh
-mv chdh-egregore-source-windows/egregore_windows.bat chdh-egregore-source-windows/egregore.bat
-rm -rf chdh-egregore-source-windows/src/bin/Pd-0.45-3.app
-rm chdh-egregore-source-windows/src/lib/*/*.pd_darwin 
-rm chdh-egregore-source-windows/src/lib/*/*.l_i386
-rm chdh-egregore-source-windows/src/lib/*/*.l_ia64
-rm chdh-egregore-source-windows/src/lib/*/*/*.pd_darwin 
-rm chdh-egregore-source-windows/src/lib/*/*/*.l_i386
-rm chdh-egregore-source-windows/src/lib/*/*/*.l_ia64
-zip -r chdh-egregore-source-windows.zip chdh-egregore-source-windows
-
-cp -r chdh-egregore-source-all chdh-egregore-source-osx
-rm chdh-egregore-source-osx/egregore_linux.sh
-rm chdh-egregore-source-osx/egregore_windows.bat
-rm -rf chdh-egregore-source-osx/src/bin/Pd-0.45-3.win
-rm chdh-egregore-source-osx/src/bin/egregore_windows2.bat
-rm chdh-egregore-source-osx/src/lib/*/*.dll
-rm chdh-egregore-source-osx/src/lib/*/*.l_i386
-rm chdh-egregore-source-osx/src/lib/*/*.l_ia64
-rm chdh-egregore-source-osx/src/lib/*/*/*.dll
-rm chdh-egregore-source-osx/src/lib/*/*/*.l_i386
-rm chdh-egregore-source-osx/src/lib/*/*/*.l_ia64
+# OSX
+echo "///////////////// COPY in egregore_source.app"
+cp -r ../chdh-egregore/template/egregore_source.app egregore_source.app
+cp -r chdh-egregore-all/* egregore_source.app/Contents/Resources
+sudo rm egregore_source.app/Contents/Resources/egregore_linux.sh
+sudo rm egregore_source.app/Contents/Resources/egregore_windows.bat
+mv egregore_source.app/Contents/Resources/egregore_osx.sh egregore_source.app/Contents/Resources/script
+sudo rm -rf egregore_source.app/Contents/Resources/src/bin/Pd-0.45-3.win
+sudo rm egregore_source.app/Contents/Resources/src/bin/egregore_windows2.bat
+sudo rm egregore_source.app/Contents/Resources/src/lib/*/*.dll
+sudo rm egregore_source.app/Contents/Resources/src/lib/*/*.l_i386
+sudo rm egregore_source.app/Contents/Resources/src/lib/*/*.l_ia64
+sudo rm egregore_source.app/Contents/Resources/src/lib/*/*/*.dll
+sudo rm egregore_source.app/Contents/Resources/src/lib/*/*/*.l_i386
+sudo rm egregore_source.app/Contents/Resources/src/lib/*/*/*.l_ia64
 
 
 
