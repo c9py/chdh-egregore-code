@@ -11,7 +11,7 @@
 function do_loop_download { 
 
   while [ true ]; do
-    $pdbin -nogui -stderr live/param_down_sub.pd
+    $pdbin -nogui -stderr abs/param_down_sub.pd
     echo ------------------------------------------
     echo --------------- CRASH --------------------
     date
