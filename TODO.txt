@@ -29,6 +29,8 @@ patch cote client:
 - faire un ficher log automatique
 -- modif  des scripts
 
+- finir sous patch pd live
+
 - faire mode 2 : apres live
 
 - faire mode 3 : apres download
