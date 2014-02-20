@@ -59,7 +59,7 @@ INSTALLATION & RUN
    - Uncompress the egregore_source.tar.gz
    - Move the directory where you want on your computer
    - Recompile the included libraries by doing
-       cd PATH/egregore_source_X.X/src/
+       cd PATH/egregore_source_X.X/src/lib
        make
    - Double-click on egregore.sh
 
