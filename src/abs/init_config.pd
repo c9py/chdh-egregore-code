@@ -1,4 +1,4 @@
-#N canvas 70 419 667 341 10;
+#N canvas 84 365 667 341 10;
 #N canvas 349 28 762 731 ask_cfg_file 0;
 #X obj 162 189 list trim;
 #X msg 237 201 disconnect;
@@ -888,7 +888,7 @@
 #X obj 21 1 r lb5;
 #X obj 21 90 f;
 #X obj 36 59 r data_completed;
-#N canvas 556 342 450 300 print_info_cfg_file 0;
+#N canvas 556 342 450 300 print_info_cfg_file 1;
 #X obj 43 22 r init_cfg_live;
 #X obj 43 47 print_debug CFG_LIVE_STATE;
 #X connect 0 0 1 0;
@@ -898,15 +898,24 @@
 #X msg 306 170 send get_config_txt;
 #X obj 93 32 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
 -1;
+#X obj 306 137 t b b;
 #X obj 21 29 delay 1000;
+#X obj 455 170 delay 10000;
+#X obj 455 125 r init_cfg_live;
+#X msg 455 148 stop;
 #X connect 3 0 1 0;
-#X connect 3 0 12 0;
+#X connect 3 0 14 0;
 #X connect 3 1 5 0;
 #X connect 5 0 4 0;
-#X connect 6 0 14 0;
+#X connect 6 0 15 0;
 #X connect 7 0 3 0;
 #X connect 8 0 7 1;
 #X connect 10 0 2 0;
 #X connect 12 0 11 0;
 #X connect 13 0 7 0;
-#X connect 14 0 7 0;
+#X connect 14 0 12 0;
+#X connect 14 1 16 0;
+#X connect 15 0 7 0;
+#X connect 16 0 14 0;
+#X connect 17 0 18 0;
+#X connect 18 0 16 0;
