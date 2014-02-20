@@ -5,9 +5,9 @@
 function do_loop_download {
 	while [ 0 ]; do
         echo "STARTING param down sub pd">>../log.txt
-		./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -noadc -nodac -nogui -stderr ../../../../../abs/param_down_sub.pd 2>>../log.txt
+		./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -noadc -nodac -nogui -stderr -open "../../../../../abs/param_down_sub.pd" 2>> log.txt
 		echo "////////////////////////////// CRASH"
-		echo date
+		echo $(date)
         echo "CRASH : param_down_sub : $(date)">>../log.txt
 	done
 }
@@ -27,7 +27,7 @@ pid_loop=$!
 
 # launch egregore
 echo "STARTING main pd">>../log.txt
-./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os osx" -stderr ../../../../../egregore.pd 2>>log.txt
+./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os osx" -stderr -open "../../../../../egregore.pd" 2>> log.txt
 
 # finish
 kill $pid_loop
