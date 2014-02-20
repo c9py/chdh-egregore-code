@@ -43,12 +43,25 @@ REQUIREMENTS
  
 INSTALLATION & RUN
 ------------------
- * OSX : Uncompress the egregore_source.zip, drag the egregore_source.app where you 
-  want on your computer and click on it.
- * Linux : Uncompress the egregore_source.tar.gz, move the directory where you want
-  on your computer and double-click on egregore.sh
- * Windows : Uncompress the egregore_source.zip, move the directory where you want
-  on your computer and double-click on egregore.bat
+ * OSX : 
+   - Uncompress the egregore_source.zip, 
+   - Drag the egregore_source.app where you want on your computer
+   - Click on egregore_source.app.
+ * Windows : 
+   - Uncompress the egregore_source.zip
+   - Move the directory where you want on your computer 
+   - Double-click on egregore.bat
+ * Ubuntu : 
+   - Uncompress the egregore_source.tar.gz
+   - Move the directory where you want on your computer 
+   - Double-click on egregore.sh
+ * Other Linux Distribution : 
+   - Uncompress the egregore_source.tar.gz
+   - Move the directory where you want on your computer
+   - Recompile the included libraries by doing
+       cd PATH/egregore_source_X.X/src/
+       make
+   - Double-click on egregore.sh
 
 GENERAL USAGE
 -------------
