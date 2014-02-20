@@ -12,7 +12,7 @@ cd $DIR
 
     echo "////////////////////////////// START : $(date)" > log.txt
     echo "linux : $(uname -r)" >> log.txt
-    echo "pross : ">>log.txt
+    echo "proc : ">>log.txt
     cat /proc/cpuinfo | grep model | grep name >>log.txt
 
 function do_loop_download { 

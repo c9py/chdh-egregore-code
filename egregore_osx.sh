@@ -16,6 +16,9 @@ DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 cd $DIR
 
 echo "////////////////////////////// START : $(date)" >> ../log.txt
+echo "osx : $(uname -a)" >> ../log.txt
+echo "HARDWARE" >> ../log.txt
+echo "$(sysctl hw)" >> ../log.txt
 # echo "osX : $(uname -r)" >> log.txt
 # echo "pross : ">>log.txt
 # cat /proc/cpuinfo | grep model | grep name >>log.txt
