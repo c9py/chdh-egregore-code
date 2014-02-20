@@ -10,7 +10,7 @@ cd $DIR
 
 # cat /proc/cpuinfo
 
-    echo "START : $(date)" > log.txt
+    echo "////////////////////////////// START : $(date)" > log.txt
     echo "linux : $(uname -r)" >> log.txt
     echo "pross : ">>log.txt
     cat /proc/cpuinfo | grep model | grep name >>log.txt
@@ -74,4 +74,4 @@ $pdbin -noprefs -stderr -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -se
 kill $pid_loop
 pkill -f abs/param_down_sub.pd
 
-echo "STOP: $(date)" >>../log.txt
+echo "////////////////////////////// STOP: $(date)" >>../log.txt

@@ -43,25 +43,13 @@ REQUIREMENTS
  
 INSTALLATION & RUN
 ------------------
- * OSX : 
-   - Uncompress the egregore_source.zip, 
-   - Move the directory where you want on your computer
-   - Click on egregore_source.app.
- * Windows : 
-   - Uncompress the egregore_source.zip
-   - Move the directory where you want on your computer 
-   - Double-click on egregore.bat
- * Ubuntu : 
-   - Uncompress the egregore_source.tar.gz
-   - Move the directory where you want on your computer 
-   - Double-click on egregore.sh
- * Other Linux Distribution : 
-   - Uncompress the egregore_source.tar.gz
-   - Move the directory where you want on your computer
-   - Recompile the included libraries by doing
-       cd PATH/egregore_source_X.X/src/lib
-       make
-   - Double-click on egregore.sh
+ * OSX : Uncompress the egregore_source.zip, move the egregore_source.app where you 
+  want on your computer and click on it.
+ * Windows : Uncompress the egregore_source.zip, move the directory where you want
+  on your computer and double-click on egregore.bat
+ * Linux : Uncompress the egregore_source.tar.gz, move the directory where you want
+  on your computer and double-click on egregore.sh
+
 
 GENERAL USAGE
 -------------
@@ -118,6 +106,10 @@ TROUBLESHOOTING
   do that, choose your settings, click save and relaunch the software.
  * The displaying of the text can slow down the rendering in osx. If you have this 
   problem just wait for the text to disappear (~7s).
+ * If you have another Linux distribution than Ubuntu, you may need to recompile
+  the sources. To do that do
+    cd PATH/egregore_source_X.X/src/lib
+    make
 
 PD USERS DETAILS
 ----------------

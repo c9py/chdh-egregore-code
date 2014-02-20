@@ -5,7 +5,7 @@ REM chdh - 2013
 cd src
 cd bin
 
-echo START on windows %date% %time% > ../../log.txt
+echo START on windows %date% %time% >> ../../log.txt
 start egregore_windows2.bat
 
 cd Pd-0.45-3.win
