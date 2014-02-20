@@ -45,7 +45,7 @@ INSTALLATION & RUN
 ------------------
  * OSX : 
    - Uncompress the egregore_source.zip, 
-   - Drag the egregore_source.app where you want on your computer
+   - Move the directory where you want on your computer
    - Click on egregore_source.app.
  * Windows : 
    - Uncompress the egregore_source.zip
