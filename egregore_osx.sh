@@ -5,7 +5,7 @@
 function do_loop_download {
 	while [ 0 ]; do
         echo "STARTING param down sub pd">>../log.txt
-		./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -noadc -nodac -nogui -stderr -open "../../../../../abs/param_down_sub.pd" 2>> ../log.txt
+		./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -noadc -nodac -stderr -open "../../../../../abs/param_down_sub.pd" 2>> ../log.txt
 		echo "////////////////////////////// CRASH"
 		echo $(date)
         echo "CRASH : param_down_sub : $(date)">>../log.txt
