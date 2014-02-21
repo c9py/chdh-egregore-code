@@ -1,4 +1,4 @@
-#N canvas 628 82 575 574 10;
+#N canvas 624 92 575 574 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
 -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
@@ -45,9 +45,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 68 256;
+-1 -262144 -262144 26 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 3 256;
+10 -1 -262144 -262144 6 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -123,9 +123,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X restore 261 490 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 148 t b;
-#N canvas 22 35 266 302 engine 0;
+#N canvas 22 50 266 302 engine 0;
 #N canvas 255 191 849 560 initialisation 0;
 #X obj -99 202 loadbang;
 #X obj -99 251 delay 100;
@@ -531,15 +531,15 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj -79 -23 instrument_interface mouches 1;
 #X obj -79 121 instrument_interface emergence 2;
 #X obj -79 340 instrument_interface chaos 5;
-#N canvas 460 387 604 324 config_button 0;
+#N canvas 330 427 604 324 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 2;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty LIVE 14 9 0 10 -1 -228856 0
 ;
-#N canvas 0 50 364 98 live2 0;
+#N canvas 50 143 364 98 live2 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
@@ -551,11 +551,10 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X text 10 65 file no;
 #X text 96 66 /;
 #X floatatom 107 66 5 0 0 0 - init_cfg_current -, f 5;
-#X restore 233 206 pd live2;
-#X obj 125 146 r init_cfg_live;
-#X obj 100 175 f -1;
-#X msg 100 221 \; pd-live\$1 vis 1;
-#N canvas 370 365 362 97 live3 0;
+#X restore 333 206 pd live2;
+#X obj 175 80 r init_cfg_live;
+#X msg 100 251 \; pd-live\$1 vis 1;
+#N canvas 368 398 362 97 live3 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
@@ -564,14 +563,14 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X text 30 31 replay the live !;
 #X obj 13 62 hsl 300 15 0 127 0 0 replay_data_pos replay_data_pos_set
 empty -2 -8 0 10 -262144 -1 -1 0 1;
-#X restore 233 226 pd live3;
-#N canvas 0 50 361 96 live1 0;
+#X restore 333 226 pd live3;
+#N canvas 50 110 361 96 live1 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
 #X text 7 29 A live is happening at the moment!!;
-#X restore 233 186 pd live1;
-#N canvas 0 50 361 96 live0 0;
+#X restore 333 186 pd live1;
+#N canvas 50 110 361 96 live0 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
@@ -579,8 +578,8 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 2 5 0 10 -233017 -66577 0;
 #X text 7 29 A live will happen soon:;
 #X text 7 65 Stay connected to attend it;
-#X restore 233 166 pd live0;
-#N canvas 50 82 363 99 live-1 0;
+#X restore 333 166 pd live0;
+#N canvas 50 181 363 99 live-1 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
@@ -588,22 +587,34 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 2 5 0 10 -233017 -66577 0;
 #X text 7 30 A live performance will happen on the:;
 #X text 8 67 Run egregore at this time to attend it.;
-#X restore 233 146 pd live-1;
-#X obj 160 179 print;
-#X obj 354 100 r performance_date;
-#X obj 354 271 s performance_date_display;
-#X obj 354 138 list;
-#X obj 354 221 list prepend label;
-#X obj 354 247 list trim;
-#X msg 354 164 \$1_\$2_\$3_/_\$4\$5:\$6\$7_CET;
-#X connect 0 0 6 0;
+#X restore 333 146 pd live-1;
+#X obj 424 100 r performance_date;
+#X obj 424 271 s performance_date_display;
+#X obj 424 138 list;
+#X obj 424 221 list prepend label;
+#X obj 424 247 list trim;
+#X msg 424 164 \$1_\$2_\$3_/_\$4\$5:\$6\$7_CET;
+#N canvas 50 280 363 99 live-2 0;
+#X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
+#X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
+0;
+#X text 7 30 internet connection failed;
+#X restore 333 126 pd live-2;
+#X obj 100 175 f -2;
+#X obj 175 103 t f b;
+#X msg 202 179 \; pd-live\$1 vis 0;
+#X msg 202 154 -2 \, -1 \, 0 \, 1 \, 2 \, 3;
+#X connect 0 0 18 0;
 #X connect 1 0 0 0;
-#X connect 5 0 6 1;
-#X connect 6 0 7 0;
-#X connect 13 0 15 0;
-#X connect 15 0 18 0;
-#X connect 16 0 17 0;
-#X connect 17 0 14 0;
-#X connect 18 0 16 0;
+#X connect 5 0 19 0;
+#X connect 11 0 13 0;
+#X connect 13 0 16 0;
+#X connect 14 0 15 0;
+#X connect 15 0 12 0;
+#X connect 16 0 14 0;
+#X connect 18 0 6 0;
+#X connect 19 0 18 1;
+#X connect 19 1 21 0;
+#X connect 21 0 20 0;
 #X coords 0 -1 1 1 54 18 2 100 100;
 #X restore 320 490 pd config_button;
