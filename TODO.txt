@@ -1,32 +1,21 @@
 TODO
-18/02/2014
+24/02/2014
 
 general:
 -------------------
-x decider date de live BETA : 19/03/2014 21:00
 - faire mode d'emploi
-
-- finir fichier README
--- maj les install + run
--- txt pour ceux qui connaissent pd
--- minimum requirments hardware / software
 
 - rediger mail
 -- pd-list
 -- aka
 
 
-
 patch cote client:
 ------------------
 
-- faire un ficher log automatique
--- modif  des scripts
 
 patch cote serveur:
 -------------------
-
-- script pr enlever les premiers fichiers data ou rien ne se passe
 
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
@@ -35,15 +24,12 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 faire une application mac:
 -------------------
-- ouvrir le patch egregore.pd, le selectionner puis faire "faire une application ˆ partir du dossier"
 - explications:
 http://developer.apple.com/library/mac/documentation/General/Conceptual/MOSXAppProgrammingGuide/BuildTimeConfiguration/BuildTimeConfiguration.html#//apple_ref/doc/uid/TP40010543-CH8-SW2
 - faire une icone transparente avec pic2icon
 - remplacer l'icone pd.icns
 - faire un dmg avec dmgcreator
 http://margopowell.wordpress.com/2012/04/25/using-dmgcreator-to-package-air-apps-on-mac/
-
---> attention apparemment sous osx pd 0.45-3 prend 20% de cpu de moins (pr emergence) que Pd-extended 0.43-4
 
 -------------------
 - configuration ecran
