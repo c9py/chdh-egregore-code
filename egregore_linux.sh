@@ -36,16 +36,22 @@ then
     pdbin=puredata
 fi
 
-pdversion=pd_$(which pdextended) 
-if [ $pdversion != "pd_" ]
-then
-    pdbin=pdextended
-fi
-
 pdversion=pd_$(which pd) 
 if [ $pdversion != "pd_" ]
 then
     pdbin=pd
+fi
+
+pdversion=pd_$(which pd-extended) 
+if [ $pdversion != "pd_" ]
+then
+    pdbin=pd-extended
+fi
+
+pdversion=pd_$(which pdextended) 
+if [ $pdversion != "pd_" ]
+then
+    pdbin=pdextended
 fi
 
 if [ $pdbin = "null" ]
