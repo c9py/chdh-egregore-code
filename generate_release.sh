@@ -17,7 +17,7 @@ echo "///////////////// COPY all in chdh-egregore-all"
 cp -r chdh-egregore chdh-egregore-release/egregore_source_0.5_all
 
 cd chdh-egregore-release
-echo "///////////////// CLEAN all in chdh-egregore-all"
+echo "///////////////// CLEAN in chdh-egregore-all"
 
 sudo rm -rf egregore_source_0.5_all/.git egregore_source_0.5_all/.gitignore
 sudo rm -f egregore_source_0.5_all/TODO.txt
@@ -35,11 +35,11 @@ sudo rm -f egregore_source_0.5_all/*/*/*/*/.DS_Store
 sudo rm -f egregore_source_0.5_all/*/*/*/*/*/.DS_Store
 
 
-echo "///////////////// ZIP all in egregore_source_0.5_all"
+echo "///////////////// ZIP egregore_source_0.5_all"
 zip -rq egregore_source_0.5_all.zip egregore_source_0.5_all
 
 # LINUX
-echo "///////////////// COPY all in egregore_source_0.5_linux"
+echo "///////////////// COPY all egregore_source_0.5_linux"
 cp -r egregore_source_0.5_all egregore_source_0.5_linux
 sudo rm -f egregore_source_0.5_linux/egregore_windows.bat
 sudo rm -f egregore_source_0.5_linux/egregore_osx.sh
@@ -50,7 +50,7 @@ sudo rm -f egregore_source_0.5_linux/src/lib/*/*.pd_darwin
 sudo rm -f egregore_source_0.5_linux/src/lib/*/*.dll
 sudo rm -f egregore_source_0.5_linux/src/lib/*/*/*.pd_darwin 
 sudo rm -f egregore_source_0.5_linux/src/lib/*/*/*.dll
-echo "///////////////// TAR in egregore_source_0.5_linux"
+echo "///////////////// TAR egregore_source_0.5_linux"
 tar -zcvf egregore_source_0.5_linux.tar.gz egregore_source_0.5_linux/ > /dev/null
 
 # WINDOWS
@@ -66,24 +66,26 @@ sudo rm -f egregore_source_0.5_windows/src/lib/*/*.l_ia64
 sudo rm -f egregore_source_0.5_windows/src/lib/*/*/*.pd_darwin 
 sudo rm -f egregore_source_0.5_windows/src/lib/*/*/*.l_i386
 sudo rm -f egregore_source_0.5_windows/src/lib/*/*/*.l_ia64
-echo "///////////////// ZIP in egregore_source_0.5_windows"
+echo "///////////////// ZIP egregore_source_0.5_windows"
 zip -rq egregore_source_0.5_windows.zip egregore_source_0.5_windows
 
 # OSX
-echo "///////////////// COPY in egregore_source.app"
-cp -r ../chdh-egregore/template/egregore_source.app egregore_source.app
-cp -r egregore_source_0.5_all/* egregore_source.app/Contents/Resources
-sudo rm egregore_source.app/Contents/Resources/egregore_linux.sh
-sudo rm egregore_source.app/Contents/Resources/egregore_windows.bat
-mv egregore_source.app/Contents/Resources/egregore_osx.sh egregore_source.app/Contents/Resources/script
-sudo rm -rf egregore_source.app/Contents/Resources/src/bin/Pd-0.45-3.win
-sudo rm egregore_source.app/Contents/Resources/src/bin/egregore_windows2.bat
-sudo rm egregore_source.app/Contents/Resources/src/lib/*/*.dll
-sudo rm egregore_source.app/Contents/Resources/src/lib/*/*.l_i386
-sudo rm egregore_source.app/Contents/Resources/src/lib/*/*.l_ia64
-sudo rm egregore_source.app/Contents/Resources/src/lib/*/*/*.dll
-sudo rm egregore_source.app/Contents/Resources/src/lib/*/*/*.l_i386
-sudo rm egregore_source.app/Contents/Resources/src/lib/*/*/*.l_ia64
-echo "///////////////// ZIP in egregore_source_osx"
-zip -rq egregore_source_0.5_osx.zip egregore_source.app
+echo "///////////////// COPY all in egregore_source_0.5_osx"
+mkdir egregore_source_0.5_osx
+cp -r ../chdh-egregore/template/egregore_source.app egregore_source_0.5_osx/egregore_source.app
+cp -r egregore_source_0.5_all/* egregore_source_0.5_osx/egregore_source.app/Contents/Resources
+sudo rm egregore_source_0.5_osx/egregore_source.app/Contents/Resources/egregore_linux.sh
+sudo rm egregore_source_0.5_osx/egregore_source.app/Contents/Resources/egregore_windows.bat
+mv egregore_source_0.5_osx/egregore_source.app/Contents/Resources/egregore_osx.sh egregore_source_0.5_osx/egregore_source.app/Contents/Resources/script
+sudo rm -rf egregore_source_0.5_osx/egregore_source.app/Contents/Resources/src/bin/Pd-0.45-3.win
+sudo rm egregore_source_0.5_osx/egregore_source.app/Contents/Resources/src/bin/egregore_windows2.bat
+sudo rm egregore_source_0.5_osx/egregore_source.app/Contents/Resources/src/lib/*/*.dll
+sudo rm egregore_source_0.5_osx/egregore_source.app/Contents/Resources/src/lib/*/*.l_i386
+sudo rm egregore_source_0.5_osx/egregore_source.app/Contents/Resources/src/lib/*/*.l_ia64
+sudo rm egregore_source_0.5_osx/egregore_source.app/Contents/Resources/src/lib/*/*/*.dll
+sudo rm egregore_source_0.5_osx/egregore_source.app/Contents/Resources/src/lib/*/*/*.l_i386
+sudo rm egregore_source_0.5_osx/egregore_source.app/Contents/Resources/src/lib/*/*/*.l_ia64
+cp egregore_source_0.5_all/README.txt egregore_source_0.5_osx/
+echo "///////////////// ZIP egregore_source_osx"
+zip -rq egregore_source_0.5_osx.zip egregore_source_0.5_osx
 
