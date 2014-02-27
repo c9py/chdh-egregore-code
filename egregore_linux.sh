@@ -3,7 +3,7 @@
 # chdh - 2013
 
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
-cd $DIR
+cd "$DIR"
 
 # put cpu to full speed since it reduce audio dropout
 # for i in `seq 0 15`; do cpufreq-selector -c $i --governor performance; done
