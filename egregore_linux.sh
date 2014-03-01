@@ -20,7 +20,7 @@ function do_loop_download {
 
   while [ true ]; do
     echo "STARTING param down sub pd">>../log.txt
-    $pdbin -nogui -noadc -nodac -stderr abs/param_down_sub.pd 2>>../log.txt
+    $pdbin -noprefs -nogui -noadc -nodac -stderr abs/param_down_sub.pd 2>>../log.txt
     echo ------------------------------------------
     echo --------------- CRASH --------------------
     date
