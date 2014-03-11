@@ -1,4 +1,4 @@
-#N canvas 624 92 575 574 10;
+#N canvas 415 72 575 574 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
 -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
@@ -45,7 +45,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 21 256;
+-1 -262144 -262144 22 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
 10 -1 -262144 -262144 5 256;
 #X obj 123 57 f;
@@ -112,7 +112,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 100 148 t b;
 #X msg 100 220 \; pd-config vis 1;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 52 16 empty empty CONFIG 8 9 0 10 -1 -228856
@@ -317,7 +317,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X connect 38 0 31 0;
 #X connect 39 0 31 0;
 #X restore 50 -104 pd save_preset_______________;
-#N canvas 85 305 441 372 config 0;
+#N canvas 85 305 450 376 config 0;
 #X obj 2 2 cnv 15 435 365 empty empty SETTINGS 10 12 0 14 -1 -262144
 0;
 #X obj 10 29 cnv 15 420 330 empty empty empty 10 12 0 12 -233017 -66577
@@ -404,7 +404,7 @@ empty 0 -6 0 8 -262144 -262144 -33289 0;
 border of the main window. Positive values are for right and negative
 values for left;
 #X obj 194 223 nbx 4 14 -1e+37 1e+37 0 0 custom_offset_x_ext custom_offset_x_file
-empty 0 -8 0 10 -262144 -1 -1 1111 256;
+empty 0 -8 0 10 -262144 -1 -1 100 256;
 #X obj 194 205 cnv 15 50 12 empty empty custom: 0 7 0 10 -228856 -1
 0;
 #X obj 194 240 nbx 4 14 -1e+37 1e+37 0 0 custom_offset_y_ext custom_offset_y_file
@@ -615,3 +615,20 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X connect 21 0 20 0;
 #X coords 0 -1 1 1 54 18 2 100 100;
 #X restore 320 490 pd config_button;
+#N canvas 45 392 604 324 config_button 0;
+#X obj 100 148 t b;
+#X obj 100 100 hradio 18 1 0 5 empty empty empty 0 -8 0 10 -262144
+-1 -1 1;
+#X obj 100 100 cnv 15 90 18 empty empty empty 20 12 0 14 -262144 -66577
+0;
+#X obj 101 101 cnv 15 44 16 empty empty GLOBAL 5 9 0 10 -1 -228856
+0;
+#X msg 100 251 \; pd-global_preset vis 1;
+#N canvas 0 22 450 300 global_preset 0;
+#X restore 307 118 pd global_preset;
+#X obj 146 101 cnv 15 43 16 empty empty PRESET 3 9 0 10 -1 -228856
+0;
+#X connect 0 0 4 0;
+#X connect 1 0 0 0;
+#X coords 0 -1 1 1 90 18 2 100 100;
+#X restore 379 490 pd config_button;
