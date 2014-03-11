@@ -21,7 +21,7 @@ GENERAL :
 
 PATCH CLIENT :
 --------------
-
+- virer les presets de la release
 
 PATCH SERVEUR :
 ---------------
