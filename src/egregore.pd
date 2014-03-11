@@ -45,9 +45,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 21 256;
+-1 -262144 -262144 22 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 5 256;
+10 -1 -262144 -262144 6 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -123,7 +123,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X restore 261 490 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 148 t b;
 #N canvas 22 50 266 311 engine 0;
 #N canvas 255 191 849 560 initialisation 0;
@@ -863,13 +863,135 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #N canvas 45 392 604 324 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 5 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 2;
 #X obj 100 100 cnv 15 90 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 44 16 empty empty GLOBAL 5 9 0 10 -1 -228856
 0;
 #X msg 100 251 \; pd-global_preset vis 1;
-#N canvas 0 22 450 300 global_preset 0;
+#N canvas 54 208 211 140 global_preset 0;
+#X obj 3 2 cnv 15 200 130 empty empty empty 20 12 0 14 -1 -66577 0
+;
+#X obj 12 12 cnv 15 180 50 empty empty READ_LOCAL_PRESET 10 10 0 12
+-233017 -66577 0;
+#N canvas 0 22 450 300 write_local_preset 0;
+#X obj 100 100 bng 15 250 50 0 empty preset0 empty 17 7 0 10 -99865
+-1 -1;
+#X msg 100 127 0;
+#X obj 115 100 bng 15 250 50 0 empty preset1 empty 17 7 0 10 -99865
+-1 -1;
+#X msg 115 147 1;
+#X obj 130 100 bng 15 250 50 0 empty preset2 empty 17 7 0 10 -99865
+-1 -1;
+#X obj 145 100 bng 15 250 50 0 empty preset3 empty 17 7 0 10 -99865
+-1 -1;
+#X msg 130 127 2;
+#X msg 145 147 3;
+#X obj 160 100 bng 15 250 50 0 empty preset4 empty 17 7 0 10 -99865
+-1 -1;
+#X obj 175 100 bng 15 250 50 0 empty preset5 empty 17 7 0 10 -99865
+-1 -1;
+#X obj 190 100 bng 15 250 50 0 empty preset6 empty 17 7 0 10 -99865
+-1 -1;
+#X obj 205 100 bng 15 250 50 0 empty preset7 empty 17 7 0 10 -99865
+-1 -1;
+#X msg 160 127 4;
+#X msg 175 147 5;
+#X msg 190 127 6;
+#X msg 205 147 7;
+#X obj 220 100 bng 15 250 50 0 empty preset8 empty 17 7 0 10 -99865
+-1 -1;
+#X obj 235 100 bng 15 250 50 0 empty preset9 empty 17 7 0 10 -99865
+-1 -1;
+#X msg 220 127 8;
+#X msg 235 147 9;
+#X obj 102 197 s read_preset;
+#X connect 0 0 1 0;
+#X connect 1 0 20 0;
+#X connect 2 0 3 0;
+#X connect 3 0 20 0;
+#X connect 4 0 6 0;
+#X connect 5 0 7 0;
+#X connect 6 0 20 0;
+#X connect 7 0 20 0;
+#X connect 8 0 12 0;
+#X connect 9 0 13 0;
+#X connect 10 0 14 0;
+#X connect 11 0 15 0;
+#X connect 12 0 20 0;
+#X connect 13 0 20 0;
+#X connect 14 0 20 0;
+#X connect 15 0 20 0;
+#X connect 16 0 18 0;
+#X connect 17 0 19 0;
+#X connect 18 0 20 0;
+#X connect 19 0 20 0;
+#X coords 0 -1 1 1 150 15 2 100 100;
+#X restore 21 44 pd write_local_preset;
+#X obj 21 28 cnv 15 15 12 empty empty 1 2 10 0 10 -233017 -66577 0
+;
+#X obj 156 28 cnv 15 15 12 empty empty 10 2 10 0 10 -233017 -66577
+0;
+#X obj 12 72 cnv 15 180 50 empty empty WRITE_LOCAL_PRESET 10 10 0 12
+-233017 -66577 0;
+#X obj 21 88 cnv 15 15 12 empty empty 1 2 10 0 10 -233017 -66577 0
+;
+#X obj 156 88 cnv 15 15 12 empty empty 10 2 10 0 10 -233017 -66577
+0;
+#N canvas 0 22 450 300 write_local_preset 0;
+#X obj 100 100 bng 15 250 50 0 empty preset0 empty 17 7 0 10 -99865
+-1 -1;
+#X msg 100 127 0;
+#X obj 115 100 bng 15 250 50 0 empty preset1 empty 17 7 0 10 -99865
+-1 -1;
+#X msg 115 147 1;
+#X obj 130 100 bng 15 250 50 0 empty preset2 empty 17 7 0 10 -99865
+-1 -1;
+#X obj 145 100 bng 15 250 50 0 empty preset3 empty 17 7 0 10 -99865
+-1 -1;
+#X msg 130 127 2;
+#X msg 145 147 3;
+#X obj 160 100 bng 15 250 50 0 empty preset4 empty 17 7 0 10 -99865
+-1 -1;
+#X obj 175 100 bng 15 250 50 0 empty preset5 empty 17 7 0 10 -99865
+-1 -1;
+#X obj 190 100 bng 15 250 50 0 empty preset6 empty 17 7 0 10 -99865
+-1 -1;
+#X obj 205 100 bng 15 250 50 0 empty preset7 empty 17 7 0 10 -99865
+-1 -1;
+#X msg 160 127 4;
+#X msg 175 147 5;
+#X msg 190 127 6;
+#X msg 205 147 7;
+#X obj 220 100 bng 15 250 50 0 empty preset8 empty 17 7 0 10 -99865
+-1 -1;
+#X obj 235 100 bng 15 250 50 0 empty preset9 empty 17 7 0 10 -99865
+-1 -1;
+#X msg 220 127 8;
+#X msg 235 147 9;
+#X obj 102 197 s write_preset;
+#X connect 0 0 1 0;
+#X connect 1 0 20 0;
+#X connect 2 0 3 0;
+#X connect 3 0 20 0;
+#X connect 4 0 6 0;
+#X connect 5 0 7 0;
+#X connect 6 0 20 0;
+#X connect 7 0 20 0;
+#X connect 8 0 12 0;
+#X connect 9 0 13 0;
+#X connect 10 0 14 0;
+#X connect 11 0 15 0;
+#X connect 12 0 20 0;
+#X connect 13 0 20 0;
+#X connect 14 0 20 0;
+#X connect 15 0 20 0;
+#X connect 16 0 18 0;
+#X connect 17 0 19 0;
+#X connect 18 0 20 0;
+#X connect 19 0 20 0;
+#X coords 0 -1 1 1 150 15 2 100 100;
+#X restore 21 104 pd write_local_preset;
 #X restore 307 118 pd global_preset;
 #X obj 146 101 cnv 15 43 16 empty empty PRESET 3 9 0 10 -1 -228856
 0;
