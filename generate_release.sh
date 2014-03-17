@@ -5,21 +5,14 @@ VERSION='0.5'
 echo "///////////////// DELETE old releases"
 
 cd ..
-sudo rm -rf chdh-egregore-release/chdh-egregore-all
-sudo rm -rf chdh-egregore-release/chdh-egregore-windows
-sudo rm -rf chdh-egregore-release/chdh-egregore-linux
-sudo rm -rf chdh-egregore-release/egregore_source.app
-sudo rm -f chdh-egregore-release/chdh-egregore-all.zip
-sudo rm -f chdh-egregore-release/chdh-egregore-windows.zip
-sudo rm -f chdh-egregore-release/chdh-egregore-linux.tar.gz
 sudo rm -rf chdh-egregore-release/egregore_source_"$VERSION"*
 
 
-echo "///////////////// COPY all in chdh-egregore-all"
+echo "///////////////// COPY all in egregore_source_"$VERSION"_all"
 cp -r chdh-egregore chdh-egregore-release/egregore_source_"$VERSION"_all
 
 cd chdh-egregore-release
-echo "///////////////// CLEAN in chdh-egregore-all"
+echo "///////////////// CLEAN in egregore_source_"$VERSION"_all"
 
 sudo rm -rf egregore_source_"$VERSION"_all/.git egregore_source_"$VERSION"_all/.gitignore
 sudo rm -f egregore_source_"$VERSION"_all/TODO.txt
@@ -91,6 +84,6 @@ sudo rm egregore_source_"$VERSION"_osx/egregore_source.app/Contents/Resources/sr
 sudo rm egregore_source_"$VERSION"_osx/egregore_source.app/Contents/Resources/src/lib/*/*/*.l_i386
 sudo rm egregore_source_"$VERSION"_osx/egregore_source.app/Contents/Resources/src/lib/*/*/*.l_ia64
 cp egregore_source_"$VERSION"_all/README.txt egregore_source_"$VERSION"_osx/
-echo "///////////////// ZIP egregore_source_osx"
+echo "///////////////// ZIP egregore_source_"$VERSION"_osx"
 zip -rq egregore_source_"$VERSION"_osx.zip egregore_source_"$VERSION"_osx
 
