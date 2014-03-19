@@ -78,7 +78,7 @@ fi
 echo using pd binary : $pdbin
 echo "using pd binary : $pdbin" >> log.txt
 echo "pd version :" >> log.txt 
-pd -version 2>> log.txt
+$pdbin -version 2>> log.txt
 
 cd src
 
