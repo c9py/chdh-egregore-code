@@ -1,14 +1,17 @@
 #!/bin/bash
 # egregore launching script
-# chdh - 2013
+# chdh - 2014
 
+userpd=null
+
+# uncomment one of the next line to force a specific command to start pd
+# userpd=pd
+# userpd=pdextended
+
+
+# add few comment on a log file
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 cd "$DIR"
-
-# put cpu to full speed since it reduce audio dropout
-# for i in `seq 0 15`; do cpufreq-selector -c $i --governor performance; done
-
-# cat /proc/cpuinfo
 
     echo "////////////////////////////// START : $(date)" > log.txt
     echo "script version 0.5.1" >> log.txt
@@ -29,6 +32,8 @@ function do_loop_download {
   done
 }
 
+
+# try to find the best pd version to start
 pdbin=null
 
 pdversion=pd_$(which puredata) 
@@ -64,6 +69,12 @@ then
     exit 0
 fi
 
+if [ $userpd != "null" ]
+then
+    pdbin=$userpd
+fi
+
+# adding few more comment on the log
 echo using pd binary : $pdbin
 echo "using pd binary : $pdbin" >> log.txt
 echo "pd version :" >> log.txt 
@@ -71,13 +82,15 @@ pd -version 2>> log.txt
 
 cd src
 
+# start a background loop on a part that may crash
 do_loop_download &
 pid_loop=$!
 
-# pd -noprefs -nosleep -rt -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os linux" egregore.pd
+# start main patch
 echo "STARTING main pd">>../log.txt
 $pdbin -noprefs -stderr -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os linux" egregore.pd 2>>../log.txt
 
+# end background loop when man patch exit
 kill $pid_loop
 pkill -f abs/param_down_sub.pd
 
