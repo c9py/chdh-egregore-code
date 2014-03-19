@@ -4,12 +4,8 @@ TODO
 
 COMMENTAIRES :
 --------------
-- preset : pour sauvegarder ou pour lire?
-- save dans config : necessaire ?
-- preset general? (menu save)
-- LÕinterface est trs claire, sauf les paramtres preset_1, preset_2, etc. dÕemergence. Tous les prŽsets fonctionnent sauf le premier justement dÕemergence qui est vide. 
 
-- ƒvidemment en local, on aurait envie dÕavoir un master volume par engine, lÕassignation sur des sorties sŽparŽes, la sauvegarde des prŽsets (pas trs clair dans le patch engine Ñ> save_preset ).
+- un master volume par engine, 
 
 GENERAL :
 ---------
@@ -18,10 +14,10 @@ GENERAL :
 - rediger mail
 -- pd-list
 
+- positioner les fenettres proprement
 
 PATCH CLIENT :
 --------------
-- virer les presets de la release
 
 PATCH SERVEUR :
 ---------------
