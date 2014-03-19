@@ -16,9 +16,12 @@
 -1;
 #X obj 21 194 t b b;
 #X obj 21 29 delay 1000;
-#X obj 143 204 delay 10000;
+#X obj 143 244 delay 10000;
 #X obj 143 159 r init_cfg_live;
-#X msg 143 182 stop;
+#X msg 181 222 stop;
+#X obj 143 181 route 0;
+#X obj 143 203 t b;
+#X obj 181 201 t b;
 #X connect 0 0 10 0;
 #X connect 0 1 2 0;
 #X connect 2 0 1 0;
@@ -31,5 +34,9 @@
 #X connect 10 1 12 0;
 #X connect 11 0 4 0;
 #X connect 12 0 10 0;
-#X connect 13 0 14 0;
+#X connect 13 0 15 0;
 #X connect 14 0 12 0;
+#X connect 15 0 16 0;
+#X connect 15 1 17 0;
+#X connect 16 0 12 0;
+#X connect 17 0 14 0;
