@@ -1,6 +1,6 @@
 #!/bin/bash
 
-VERSION='0.5'
+VERSION='0.6'
 
 echo "///////////////// DELETE old releases"
 
