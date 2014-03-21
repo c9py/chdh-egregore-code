@@ -4,7 +4,7 @@ EGREGORE SOURCE
  * web site: http://www.chdh.net
  * source code: http://sourceforge.net/p/chdh-egregore/code
  * date: 2014-02-20
- * version: 0.5 Beta1
+ * version: 0.6 Beta1
 
 CONTENTS OF THIS FILE
 ---------------------
