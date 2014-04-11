@@ -1,4 +1,4 @@
-#N canvas 501 133 573 568 10;
+#N canvas 338 177 573 568 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
 -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
@@ -45,9 +45,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 25 256;
+-1 -262144 -262144 18 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 60 256;
+10 -1 -262144 -262144 12 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -62,7 +62,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 100 204 delay 1000;
 #X obj 100 258 f 1;
 #X obj 140 102 tgl 15 0 empty start_stop_ext render -37 7 0 10 -258113
--262144 -262144 1 1;
+-262144 -262144 0 1;
 #X connect 0 0 5 0;
 #X connect 1 0 3 0;
 #X connect 2 0 1 0;
@@ -123,9 +123,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X restore 261 490 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 2;
 #X obj 100 148 t b;
-#N canvas 352 50 266 311 engine 0;
+#N canvas 388 506 266 366 engine 0;
 #N canvas 255 191 849 560 initialisation 0;
 #X obj -99 202 loadbang;
 #X obj -99 251 delay 100;
@@ -184,18 +184,18 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X connect 25 3 5 0;
 #X connect 25 4 4 0;
 #X connect 25 5 3 0;
-#X restore 50 -318 pd initialisation ___________;
-#X obj 50 -257 egregore_server nusmuk ______;
-#X obj 50 -277 egregore_metro ______________;
-#X obj 50 -237 egregore_dac;
+#X restore 50 -263 pd initialisation ___________;
+#X obj 50 -202 egregore_server nusmuk ______;
+#X obj 50 -222 egregore_metro ______________;
+#X obj 50 -182 egregore_dac;
 #N canvas 729 418 450 300 instruments_______________ 0;
 #X obj 15 35 instruments/mouches/mouches mouches 1;
 #X obj 15 55 instruments/emergence/emergence emergence 2;
 #X obj 15 74 instruments/fluide/fluide fluide 3;
 #X obj 15 95 instruments/morphing/morphing morphing 4;
 #X obj 15 115 instruments/chaos/chaos chaos 5;
-#X restore 50 -297 pd instruments_______________;
-#X obj 50 -338 egregore_gemwin 50 __________;
+#X restore 50 -242 pd instruments_______________;
+#X obj 50 -283 egregore_gemwin 50 __________;
 #N canvas 85 305 450 376 config 0;
 #X obj 2 2 cnv 15 435 365 empty empty SETTINGS 10 12 0 14 -1 -262144
 0;
@@ -204,7 +204,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 29 304 cnv 15 360 50 empty empty empty 20 12 0 14 -191407 -66577
 0;
 #X obj 18 55 vradio 15 1 0 14 window_size_ext window_size_file empty
-0 -6 0 8 -262144 -1 -1 1;
+0 -6 0 8 -262144 -1 -1 3;
 #X obj 37 56 cnv 15 50 12 empty empty 320x240px 0 7 0 10 -228856 -1
 0;
 #X obj 18 37 cnv 15 50 12 empty empty SIZE 0 7 0 12 -228856 -1 0;
@@ -310,12 +310,12 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 338 145 cnv 15 50 12 empty empty ANTIALIASING 0 7 0 12 -228856
 -1 0;
 #X obj 357 164 cnv 15 50 12 empty empty ON 0 7 0 10 -228856 -1 0;
-#X restore 50 -75 pd config ___________________;
-#X obj 50 -196 render ______________________;
-#X obj 50 -176 init_config _________________;
-#X obj 50 -155 param_down __________________;
-#X obj 50 -135 param_read __________________;
-#X obj 50 -115 text_display ________________;
+#X restore 50 -20 pd config ___________________;
+#X obj 50 -141 render ______________________;
+#X obj 50 -121 init_config _________________;
+#X obj 50 -100 param_down __________________;
+#X obj 50 -80 param_read __________________;
+#X obj 50 -60 text_display ________________;
 #N canvas 588 206 699 477 save_preset_old___________ 0;
 #X obj 16 34 vradio 15 1 0 6 empty empty empty 0 -6 0 8 -66577 -262144
 -262144 0;
@@ -392,7 +392,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X connect 23 0 17 0;
 #X connect 24 0 17 0;
 #X connect 25 0 17 0;
-#X restore 50 -55 pd save_preset_old___________;
+#X restore 50 0 pd save_preset_old___________;
 #N canvas 266 396 243 133 presets 0;
 #N canvas 197 78 1113 554 write_preset 0;
 #X obj 331 -60 r chdh_post;
@@ -724,8 +724,9 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X connect 14 2 13 0;
 #X connect 15 0 8 0;
 #X restore 23 55 pd list_preset ______;
-#X restore 50 -94 pd presets __________________;
-#X coords 0 311 1 310 100 20 0;
+#X restore 50 -39 pd presets __________________;
+#X obj 50 20 midi_learn __________________;
+#X coords 0 366 1 365 100 20 0;
 #X restore 100 61 pd engine;
 #X obj 100 100 cnv 15 54 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
@@ -902,7 +903,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #N canvas 50 402 604 324 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 5 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 100 cnv 15 90 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 40 16 empty empty USER 5 9 0 10 -1 -228856 0

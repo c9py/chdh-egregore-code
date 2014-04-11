@@ -1,0 +1,21 @@
+#N canvas 357 324 738 508 10;
+#X obj 243 39 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+1;
+#X text 268 39 midi learn;
+#X obj 321 109 r chdh_pre;
+#X obj 321 132 route interface;
+#X obj 321 154 route local;
+#X obj 198 78 ctlin;
+#X obj 211 103 pack f f;
+#X obj 210 123 spigot;
+#X obj 306 205 s;
+#X msg 321 177 \$1-\$3-midi_learn;
+#X connect 0 0 7 1;
+#X connect 2 0 3 0;
+#X connect 3 0 4 0;
+#X connect 4 0 9 0;
+#X connect 5 1 6 0;
+#X connect 5 2 6 1;
+#X connect 6 0 7 0;
+#X connect 7 0 8 0;
+#X connect 9 0 8 1;
