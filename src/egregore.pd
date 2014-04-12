@@ -856,7 +856,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#X obj 6 49 cnv 15 200 20 empty performance_date_display 19_3_2014_/_21:00_CET
+#X obj 6 49 cnv 15 200 20 empty performance_date_display 19_9_2014_/_21:00_CET
 2 5 0 10 -233017 -66577 0;
 #X text 7 29 A live will happen soon:;
 #X text 7 65 Stay connected to attend it;
@@ -865,7 +865,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#X obj 6 51 cnv 15 200 20 empty performance_date_display 19_3_2014_/_21:00_CET
+#X obj 6 51 cnv 15 200 20 empty performance_date_display 19_9_2014_/_21:00_CET
 2 5 0 10 -233017 -66577 0;
 #X text 7 30 A live performance will happen on the:;
 #X text 8 67 Run egregore at this time to attend it.;

@@ -16,6 +16,8 @@ GENERAL :
 
 - positioner les fenettres proprement
 
+- dans le README : ajouter config son
+
 PATCH CLIENT :
 --------------
 
