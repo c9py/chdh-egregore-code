@@ -1,20 +1,20 @@
-#N canvas 338 177 573 568 10;
+#N canvas 437 193 577 614 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
 -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
 lib/iem_tab/iem_tab -path lib/gemvertexbuffer -path lib/mrpeach -path
 lib/mrpeach/net -path lib/mrpeach/binfile;
-#X obj -85 -52 cnv 15 570 565 empty empty egregore 5 8 0 14 -1 -228856
+#X obj -83 -50 cnv 15 570 605 empty empty egregore 5 8 0 14 -1 -228856
 0;
-#X obj 202 241 cnv 15 277 244 empty empty empty 20 12 0 14 -191407
+#X obj 204 256 cnv 15 277 244 empty empty empty 20 12 0 14 -191407
 -66577 0;
-#X obj 202 -24 cnv 15 277 259 empty empty empty 20 12 0 14 -191407
+#X obj 204 -21 cnv 15 277 274 empty empty empty 20 12 0 14 -191407
 -66577 0;
-#X obj -80 339 cnv 15 277 169 empty empty empty 20 12 0 14 -191407
+#X obj -78 368 cnv 15 277 184 empty empty empty 20 12 0 14 -191407
 -66577 0;
-#X obj -80 120 cnv 15 277 214 empty empty empty 20 12 0 14 -191407
+#X obj -78 136 cnv 15 277 229 empty empty empty 20 12 0 14 -191407
 -66577 0;
-#X obj -80 -24 cnv 15 277 139 empty empty empty 20 12 0 14 -191407
+#X obj -78 -21 cnv 15 277 154 empty empty empty 20 12 0 14 -191407
 -66577 0;
 #N canvas 240 276 657 466 cpu 0;
 #X obj 26 114 cputime;
@@ -45,7 +45,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 18 256;
+-1 -262144 -262144 44 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
 10 -1 -262144 -262144 12 256;
 #X obj 123 57 f;
@@ -62,7 +62,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 100 204 delay 1000;
 #X obj 100 258 f 1;
 #X obj 140 102 tgl 15 0 empty start_stop_ext render -37 7 0 10 -258113
--262144 -262144 0 1;
+-262144 -262144 1 1;
 #X connect 0 0 5 0;
 #X connect 1 0 3 0;
 #X connect 2 0 1 0;
@@ -107,7 +107,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X connect 39 0 40 0;
 #X connect 40 0 36 0;
 #X coords 0 -1 1 1 203 18 2 100 100;
-#X restore 281 -47 pd cpu;
+#X restore 283 -44 pd cpu;
 #N canvas 469 110 450 300 config_button 0;
 #X obj 100 148 t b;
 #X msg 100 220 \; pd-config vis 1;
@@ -120,10 +120,10 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X connect 0 0 1 0;
 #X connect 2 0 0 0;
 #X coords 0 -1 1 1 54 18 2 100 100;
-#X restore 261 490 pd config_button;
+#X restore 263 505 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
+-1 -1 0;
 #X obj 100 148 t b;
 #N canvas 388 506 266 366 engine 0;
 #N canvas 255 191 849 560 initialisation 0;
@@ -736,8 +736,8 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X connect 0 0 1 0;
 #X connect 1 0 5 0;
 #X coords 0 -1 1 1 54 18 2 100 100;
-#X restore 202 490 pd config_button;
-#X obj 203 409 fader_interface fluide 5;
+#X restore 204 505 pd config_button;
+#X obj 205 424 fader_interface fluide 5;
 #N canvas 328 284 450 300 volume 0;
 #X msg 135 48 90;
 #X obj 134 23 r lb3;
@@ -755,64 +755,64 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X connect 4 0 2 0;
 #X connect 6 0 3 0;
 #X coords 0 -1 1 1 110 15 2 100 100;
-#X restore 174 -46 pd volume;
-#X obj -79 9 fader_interface mouches 0;
-#X obj -79 24 fader_interface mouches 1;
-#X obj -79 39 fader_interface mouches 2;
-#X obj -79 54 fader_interface mouches 3;
-#X obj -79 69 fader_interface mouches 4;
-#X obj -79 84 fader_interface mouches 5;
-#X obj -79 99 fader_interface mouches 6;
-#X obj -79 258 fader_interface emergence 0;
-#X obj -79 153 fader_interface emergence 1;
-#X obj -79 168 fader_interface emergence 2;
-#X obj -79 183 fader_interface emergence 3;
-#X obj -79 198 fader_interface emergence 4;
-#X obj -79 213 fader_interface emergence 5;
-#X obj -79 228 fader_interface emergence 6;
-#X obj -79 243 fader_interface emergence 7;
-#X obj -79 273 fader_interface emergence 8;
-#X obj -79 288 fader_interface emergence 9;
-#X obj -79 303 fader_interface emergence 10;
-#X obj -79 318 fader_interface emergence 14;
-#X obj -79 372 fader_interface chaos 0;
-#X obj -79 387 fader_interface chaos 1;
-#X obj -79 447 fader_interface chaos 2;
-#X obj -79 462 fader_interface chaos 3;
-#X obj -79 402 fader_interface chaos 4;
-#X obj -79 417 fader_interface chaos 5;
-#X obj -79 432 fader_interface chaos 6;
-#X obj -79 492 fader_interface chaos 7;
-#X obj -79 477 fader_interface chaos 9;
-#X obj 203 219 fader_interface morphing 0;
-#X obj 203 9 fader_interface morphing 1;
-#X obj 203 39 fader_interface morphing 2;
-#X obj 203 24 fader_interface morphing 3;
-#X obj 203 54 fader_interface morphing 4;
-#X obj 203 69 fader_interface morphing 5;
-#X obj 203 84 fader_interface morphing 6;
-#X obj 203 174 fader_interface morphing 7;
-#X obj 203 144 fader_interface morphing 8;
-#X obj 203 129 fader_interface morphing 9;
-#X obj 203 189 fader_interface morphing 10;
-#X obj 203 99 fader_interface morphing 11;
-#X obj 203 204 fader_interface morphing 12;
-#X obj 203 114 fader_interface morphing 13;
-#X obj 203 159 fader_interface morphing 14;
-#X obj 203 304 fader_interface fluide 0;
-#X obj 203 319 fader_interface fluide 1;
-#X obj 203 289 fader_interface fluide 2;
-#X obj 203 364 fader_interface fluide 3;
-#X obj 203 394 fader_interface fluide 4;
-#X obj 203 274 fader_interface fluide 6;
-#X obj 203 379 fader_interface fluide 7;
-#X obj 203 334 fader_interface fluide 9;
-#X obj 203 349 fader_interface fluide 10;
-#X obj 203 424 fader_interface fluide 11;
-#X obj 203 439 fader_interface fluide 12;
-#X obj 203 454 fader_interface fluide 13;
-#X obj 203 469 fader_interface fluide 14;
-#X obj -79 -23 instrument_interface mouches 1;
+#X restore 176 -43 pd volume;
+#X obj -77 12 fader_interface mouches 0;
+#X obj -77 27 fader_interface mouches 1;
+#X obj -77 42 fader_interface mouches 2;
+#X obj -77 57 fader_interface mouches 3;
+#X obj -77 72 fader_interface mouches 4;
+#X obj -77 87 fader_interface mouches 5;
+#X obj -77 102 fader_interface mouches 6;
+#X obj -77 274 fader_interface emergence 0;
+#X obj -77 169 fader_interface emergence 1;
+#X obj -77 184 fader_interface emergence 2;
+#X obj -77 199 fader_interface emergence 3;
+#X obj -77 214 fader_interface emergence 4;
+#X obj -77 229 fader_interface emergence 5;
+#X obj -77 244 fader_interface emergence 6;
+#X obj -77 259 fader_interface emergence 7;
+#X obj -77 289 fader_interface emergence 8;
+#X obj -77 304 fader_interface emergence 9;
+#X obj -77 319 fader_interface emergence 10;
+#X obj -77 334 fader_interface emergence 14;
+#X obj -77 401 fader_interface chaos 0;
+#X obj -77 416 fader_interface chaos 1;
+#X obj -77 476 fader_interface chaos 2;
+#X obj -77 491 fader_interface chaos 3;
+#X obj -77 431 fader_interface chaos 4;
+#X obj -77 446 fader_interface chaos 5;
+#X obj -77 461 fader_interface chaos 6;
+#X obj -77 521 fader_interface chaos 7;
+#X obj -77 506 fader_interface chaos 9;
+#X obj 205 222 fader_interface morphing 0;
+#X obj 205 12 fader_interface morphing 1;
+#X obj 205 42 fader_interface morphing 2;
+#X obj 205 27 fader_interface morphing 3;
+#X obj 205 57 fader_interface morphing 4;
+#X obj 205 72 fader_interface morphing 5;
+#X obj 205 87 fader_interface morphing 6;
+#X obj 205 177 fader_interface morphing 7;
+#X obj 205 147 fader_interface morphing 8;
+#X obj 205 132 fader_interface morphing 9;
+#X obj 205 192 fader_interface morphing 10;
+#X obj 205 102 fader_interface morphing 11;
+#X obj 205 207 fader_interface morphing 12;
+#X obj 205 117 fader_interface morphing 13;
+#X obj 205 162 fader_interface morphing 14;
+#X obj 205 319 fader_interface fluide 0;
+#X obj 205 334 fader_interface fluide 1;
+#X obj 205 304 fader_interface fluide 2;
+#X obj 205 379 fader_interface fluide 3;
+#X obj 205 409 fader_interface fluide 4;
+#X obj 205 289 fader_interface fluide 6;
+#X obj 205 394 fader_interface fluide 7;
+#X obj 205 349 fader_interface fluide 9;
+#X obj 205 364 fader_interface fluide 10;
+#X obj 205 439 fader_interface fluide 11;
+#X obj 205 454 fader_interface fluide 12;
+#X obj 205 469 fader_interface fluide 13;
+#X obj 205 484 fader_interface fluide 14;
+#X obj -77 -20 instrument_interface mouches 1;
 #N canvas 330 427 604 324 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
@@ -899,7 +899,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X connect 19 1 21 0;
 #X connect 21 0 20 0;
 #X coords 0 -1 1 1 54 18 2 100 100;
-#X restore 320 490 pd config_button;
+#X restore 322 505 pd config_button;
 #N canvas 50 402 604 324 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 5 empty empty empty 0 -8 0 10 -262144
@@ -1038,8 +1038,12 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X connect 0 0 4 0;
 #X connect 1 0 0 0;
 #X coords 0 -1 1 1 90 18 2 100 100;
-#X restore 379 490 pd config_button;
-#X obj 203 242 instrument_interface fluide 3;
-#X obj 203 -23 instrument_interface morphing 4;
-#X obj -79 121 instrument_interface emergence 2;
-#X obj -79 340 instrument_interface chaos 5;
+#X restore 381 505 pd config_button;
+#X obj 205 257 instrument_interface fluide 3;
+#X obj 205 -20 instrument_interface morphing 4;
+#X obj -77 137 instrument_interface emergence 2;
+#X obj -77 369 instrument_interface chaos 5;
+#X obj -77 117 fader_interface mouches 15;
+#X obj -77 349 fader_interface emergence 15;
+#X obj -77 536 fader_interface chaos 15;
+#X obj 205 237 fader_interface morphing 15;
