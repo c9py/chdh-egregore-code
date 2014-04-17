@@ -1,4 +1,4 @@
-#N canvas 292 339 688 293 10;
+#N canvas 290 344 688 293 10;
 #X obj 21 192 switch~;
 #N canvas 1 83 450 300 tables 0;
 #X obj 36 125 table pos_ext-X 377;
@@ -9,7 +9,7 @@
 #X obj 36 104 table tab_forceY-\$2 377;
 #X obj 37 24 table tab_link-\$2 377;
 #X restore 21 122 pd tables _______________________;
-#N canvas 128 323 510 463 sound 0;
+#N canvas 562 350 510 463 sound 0;
 #N canvas 890 126 554 478 compress_limit 0;
 #X obj 23 14 inlet~;
 #X obj 24 373 /~;
@@ -59,9 +59,9 @@
 #X connect 20 1 21 0;
 #X connect 21 0 22 1;
 #X connect 22 0 17 0;
-#X restore 186 299 pd compress_limit;
-#X obj 95 366 r \$0_on_off;
-#N canvas 214 64 928 806 mixer 0;
+#X restore 188 302 pd compress_limit;
+#X obj 97 409 r \$0_on_off;
+#N canvas 212 82 928 806 mixer 0;
 #X obj 26 38 inlet~;
 #X obj 109 39 inlet~;
 #X obj 195 66 route 24;
@@ -131,11 +131,11 @@
 #X obj 709 584 delay 30;
 #X msg 708 609 1;
 #X msg 750 609 0;
-#X floatatom 852 230 5 0 0 0 - - -;
-#X floatatom 225 120 5 0 0 0 - - -;
+#X floatatom 852 230 5 0 0 0 - - -, f 5;
+#X floatatom 225 120 5 0 0 0 - - -, f 5;
 #X obj 22 415 *~ 10;
 #X obj 103 419 *~ 10;
-#X floatatom 811 360 5 0 0 0 - - -;
+#X floatatom 811 360 5 0 0 0 - - -, f 5;
 #X obj 789 221 / 50;
 #X obj 326 417 env~ 10000;
 #X obj 326 438 i;
@@ -240,9 +240,9 @@
 #X connect 79 1 78 1;
 #X connect 80 0 78 0;
 #X connect 81 0 22 0;
-#X restore 32 364 pd mixer;
+#X restore 34 407 pd mixer;
 #X obj 34 22 r lb3;
-#X obj 32 128 route 0 1 2;
+#X obj 34 131 route 0 1 2;
 #X obj 34 109 pbank 3 3;
 #X msg 55 43 set 0 2 0.7 0 0;
 #N canvas 760 446 686 351 sound2 0;
@@ -340,23 +340,23 @@
 #X connect 18 0 14 0;
 #X connect 19 0 17 0;
 #X connect 21 0 9 0;
-#X restore 158 222 pd sound2 _______________;
+#X restore 160 225 pd sound2 _______________;
 #N canvas 281 95 993 741 sound_speedXY__________ 0;
-#X obj 620 126 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
+#X obj 620 126 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X obj 112 104 phasor~;
 #X obj 393 392 env~;
-#X floatatom 395 413 5 0 0 0 - - -;
+#X floatatom 395 413 5 0 0 0 - - -, f 5;
 #X obj 124 389 env~;
-#X floatatom 126 410 5 0 0 0 - - -;
-#X floatatom 112 69 5 0 0 0 - - -;
+#X floatatom 126 410 5 0 0 0 - - -, f 5;
+#X floatatom 112 69 5 0 0 0 - - -, f 5;
 #X obj 110 26 r lb4;
 #X obj 111 672 outlet~;
 #X obj 380 673 outlet~;
 #X obj 282 95 phasor~;
-#X floatatom 282 60 5 0 0 0 - - -;
+#X floatatom 282 60 5 0 0 0 - - -, f 5;
 #X obj 280 17 r lb4;
-#X obj 649 201 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
+#X obj 649 201 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X msg 281 38 44;
 #X msg 111 47 35;
@@ -444,25 +444,25 @@
 #X connect 43 0 46 0;
 #X connect 44 0 40 0;
 #X connect 45 0 43 0;
-#X restore 95 201 pd sound_speedXY__________;
-#N canvas 137 22 1776 826 sound_speedXY*forceXY__ 0;
-#X floatatom 162 -10 5 0 0 0 - - -;
+#X restore 97 204 pd sound_speedXY__________;
+#N canvas 137 50 1776 826 sound_speedXY*forceXY__ 0;
+#X floatatom 162 -10 5 0 0 0 - - -, f 5;
 #X obj 167 7 phasor~;
 #X obj 448 160 *~;
 #X obj 71 832 outlet~;
 #X obj 1001 849 outlet~;
 #X obj 161 -54 r lb4;
-#X floatatom 66 95 5 0 0 0 - - -;
+#X floatatom 66 95 5 0 0 0 - - -, f 5;
 #X obj 62 116 phasor~;
 #X obj 465 290 *~;
 #X obj 66 54 r lb4;
 #X obj 999 677 _pitchshift2~;
 #X obj 71 631 _pitchshift2~;
-#X floatatom 72 251 5 0 0 0 - - -;
+#X floatatom 72 251 5 0 0 0 - - -, f 5;
 #X obj 51 272 phasor~;
 #X obj 469 459 *~;
 #X obj 72 210 r lb4;
-#X floatatom 56 425 5 0 0 0 - - -;
+#X floatatom 56 425 5 0 0 0 - - -, f 5;
 #X obj 62 451 phasor~;
 #X obj 447 649 *~;
 #X obj 56 384 r lb4;
@@ -512,16 +512,16 @@
 #X obj 1684 89 != 0;
 #X obj 1684 198 delay 24;
 #X obj 1684 253 switch~;
-#X obj 765 106 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
+#X obj 765 106 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X obj 1027 128 *~;
-#X obj 803 268 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
+#X obj 803 268 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X obj 1366 251 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1
-1 1;
+0 1;
 #X obj 1034 306 *~;
 #X obj 1041 352 *~ 3;
-#X floatatom 1093 650 5 0 0 0 - - -;
+#X floatatom 1093 650 5 0 0 0 - - -, f 5;
 #X obj 1095 605 r lb4;
 #X msg 1096 626 -50;
 #X obj 1178 428 *~;
@@ -530,17 +530,17 @@
 #X obj 765 87 r \$0_on_off;
 #X obj 1366 228 r \$0_on_off;
 #X obj 803 241 r \$0_on_off;
-#X obj 782 398 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
+#X obj 782 398 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X obj 782 371 r \$0_on_off;
-#X obj 779 592 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
+#X obj 779 592 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X obj 779 565 r \$0_on_off;
 #X obj 1506 371 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1
-1 1;
+0 1;
 #X obj 1506 351 r \$0_on_off;
 #X obj 1523 517 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1
-1 1;
+0 1;
 #X obj 1523 497 r \$0_on_off;
 #X obj 450 89 ping_pong_read_new tab_speedX-\$2 377 80;
 #X obj 468 116 ping_pong_read_new tab_forceX-\$2 377 80;
@@ -556,7 +556,7 @@
 #X obj 481 598 ping_pong_read_new tab_forceY-\$2 377 80;
 #X obj 447 573 ping_pong_read_new tab_speedY-\$2 377 80;
 #X obj 494 402 ping_pong_read_new tab_forceX-\$2 377 80;
-#X obj 1355 77 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 1
+#X obj 1355 77 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X obj 1355 56 r \$0_on_off;
 #X obj 1062 79 ping_pong_read_new tab_forceY-\$2 377 80;
@@ -733,13 +733,13 @@
 #X connect 126 0 67 1;
 #X connect 127 0 67 0;
 #X connect 128 0 2 0;
-#X restore 32 178 pd sound_speedXY*forceXY__;
+#X restore 34 181 pd sound_speedXY*forceXY__;
 #X msg 45 64 set 0 1 0.5 1 0;
-#X obj 32 152 * 1.5;
+#X obj 34 155 * 1.5;
 #X msg 34 84 set 0 0 0 0 1.3;
-#X obj 31 302 compress_limit;
-#X obj 32 387 outlet;
-#X obj 270 40 r \$0-sel_sound;
+#X obj 33 305 compress_limit;
+#X obj 34 430 outlet;
+#X obj 265 46 r \$0-sel_sound;
 #X msg 265 114 recall \$1;
 #X obj 265 69 / 127;
 #X obj 265 92 * 2;
@@ -839,7 +839,7 @@
 #X msg 395 361 mass fixe 0 1 \$1 \$2;
 #X obj 175 277 + 379;
 #X msg 122 322 link Linit \$2 \$1 0 0;
-#X floatatom 407 445 5 0 0 0 - - -;
+#X floatatom 407 445 5 0 0 0 - - -, f 5;
 #X obj 391 311 pack f f f;
 #X obj 526 228 random 1001;
 #X obj 526 250 - 500;
@@ -1018,7 +1018,7 @@
 #X obj 36 256 gemhead;
 #X obj 54 207 loadbang;
 #X msg 53 228 0;
-#X floatatom 452 668 5 0 0 0 - - -;
+#X floatatom 452 668 5 0 0 0 - - -, f 5;
 #X obj 535 700 f;
 #X obj 421 699 + 0.2;
 #X msg 80 510 quality 1;
@@ -1357,7 +1357,7 @@ linksLengthSpeedNormT tab_link-\$1;
 #X connect 20 0 17 0;
 #X connect 22 0 10 0;
 #X restore 21 102 pd physical_model _______________;
-#N canvas 393 172 1087 737 control_interface 0;
+#N canvas 387 187 1087 737 control_interface 0;
 #X obj 315 20 route 0 1 2 3 4 5 6 7;
 #X obj 655 272 s \$0-msd;
 #X msg 655 251 setK Lcentre \$1;
@@ -1405,10 +1405,10 @@ linksLengthSpeedNormT tab_link-\$1;
 #X obj 655 167 / 127;
 #X obj 655 187 pow 2;
 #X obj 655 209 * 8;
-#X obj 904 101 / 127;
-#X obj 904 164 s \$0-random_pos_indep;
-#X obj 904 122 pow 2;
-#X obj 904 143 * 0.3;
+#X obj 904 138 / 127;
+#X obj 904 201 s \$0-random_pos_indep;
+#X obj 904 159 pow 2;
+#X obj 904 180 * 0.3;
 #X obj 376 237 / 15;
 #X obj 31 103 s \$0_on_off;
 #X obj 130 98 s \$0-metro2;
@@ -1523,8 +1523,8 @@ linksLengthSpeedNormT tab_link-\$1;
 #X connect 3 0 2 0;
 #X restore 361 103 pd setDEnvOffset;
 #X obj 844 581 f;
-#X obj 944 56 s \$0-sel_sound;
-#X obj 924 81 s \$0-split10;
+#X obj 944 93 s \$0-sel_sound;
+#X obj 924 118 s \$0-split10;
 #X obj 91 376 r \$0-vol;
 #X connect 0 0 92 0;
 #X connect 0 1 93 0;
