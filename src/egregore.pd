@@ -1,4 +1,4 @@
-#N canvas 261 121 575 579 10;
+#N canvas 178 145 575 579 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
 -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
@@ -45,9 +45,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 28 256;
+-1 -262144 -262144 47 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 57 256;
+10 -1 -262144 -262144 9 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -123,9 +123,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X restore 265 482 pd config_button;
 #N canvas 530 126 450 300 config_button 0;
 #X obj 100 100 hradio 18 1 0 3 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 100 148 t b;
-#N canvas 92 300 266 366 engine 1;
+#N canvas 90 333 266 366 engine 0;
 #N canvas 255 191 849 560 initialisation 0;
 #X obj -99 202 loadbang;
 #X obj -99 251 delay 100;
@@ -188,7 +188,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 50 -202 egregore_server nusmuk ______;
 #X obj 50 -222 egregore_metro ______________;
 #X obj 50 -182 egregore_dac;
-#N canvas 299 441 450 300 instruments_______________ 1;
+#N canvas 297 446 450 300 instruments_______________ 0;
 #X obj 15 35 instruments/mouches/mouches mouches 1;
 #X obj 15 55 instruments/emergence/emergence emergence 2;
 #X obj 15 74 instruments/fluide/fluide fluide 3;
