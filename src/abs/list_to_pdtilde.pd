@@ -1,10 +1,10 @@
-#N canvas 769 441 945 413 10;
+#N canvas 114 138 945 413 10;
 #X obj 99 226 r \$1-on;
 #X obj 28 203 r read_sommation;
-#X obj 102 251 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
+#X obj 101 251 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
-#X obj 30 298 s sommation;
-#X obj 29 275 \$2;
+#X obj 28 298 s sommation;
+#X obj 28 275 \$2;
 #X obj 28 228 spigot 0;
 #X obj 428 45 inlet;
 #X obj 24 19 table tab_posX-\$2 377;
@@ -19,7 +19,7 @@
 #X text 585 255 bloc : offset \, nombre a ajouter;
 #X text 584 269 random : % random diferent a chaque image;
 #X text 585 283 pourcent : % constant ds le temps;
-#X obj 29 251 spigot 0;
+#X obj 28 251 spigot 0;
 #X obj 328 93 r \$1-on;
 #X obj 257 95 spigot 0;
 #X obj 257 69 r ask_table;
