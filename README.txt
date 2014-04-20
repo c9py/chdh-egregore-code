@@ -3,8 +3,8 @@ EGREGORE SOURCE
  * authors: chdh
  * web site: http://www.chdh.net
  * source code: http://sourceforge.net/p/chdh-egregore/code
- * date: 2014-02-20
- * version: 0.6 Beta1
+ * date: 2014-04-20
+ * version: 0.7 Beta2
 
 CONTENTS OF THIS FILE
 ---------------------
