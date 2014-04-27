@@ -91,7 +91,7 @@ pid_loop=$!
 
 # start main patch
 echo "STARTING main pd">>../log.txt
-$pdbin -noprefs -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128  -send "debug "$debug"" -send "os linux" egregore.pd 2>>../log.txt
+$pdbin -noprefs -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 -send "debug "$debug"" -send "os linux" egregore.pd 2>>../log.txt
 
 # end background loop when man patch exit
 kill $pid_loop
