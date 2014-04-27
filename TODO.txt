@@ -6,13 +6,10 @@ TODO
 GENERAL :
 ---------
 - positionner les fenetres proprement: live, config, engine, midi learn
-- dans le README : enlever infos
 - faire une release
 
 PATCH CLIENT :
 --------------
-
-- ajouter bouton midi learn
 
 PATCH SERVEUR :
 ---------------
