@@ -8,6 +8,7 @@ GENERAL :
 - inclure doc ds git
 - positionner les fenetres proprement: live, config, engine, midi learn
 - dans le README : ajouter config son, ajouter x11 pour pd osx
+- faire une release
 
 PATCH CLIENT :
 --------------
