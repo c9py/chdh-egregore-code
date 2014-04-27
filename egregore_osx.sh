@@ -34,7 +34,7 @@ pid_loop=$!
 
 # launch egregore
 echo "STARTING main pd">>../log.txt
-./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "debug "$debug"" -send "os osx" -open "../../../../../egregore.pd" 2>> ../log.txt
+./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 1 -send "debug "$debug"" -send "os osx" -open "../../../../../egregore.pd" 2>> ../log.txt
 
 # finish
 kill $pid_loop
