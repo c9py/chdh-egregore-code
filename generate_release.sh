@@ -1,6 +1,6 @@
 #!/bin/bash
 
-VERSION='0.6'
+VERSION='0.7'
 
 echo "///////////////// DELETE old releases"
 
@@ -84,6 +84,9 @@ sudo rm egregore_source_"$VERSION"_osx/egregore_source.app/Contents/Resources/sr
 sudo rm egregore_source_"$VERSION"_osx/egregore_source.app/Contents/Resources/src/lib/*/*/*.l_i386
 sudo rm egregore_source_"$VERSION"_osx/egregore_source.app/Contents/Resources/src/lib/*/*/*.l_ia64
 cp egregore_source_"$VERSION"_all/README.txt egregore_source_"$VERSION"_osx/
+cp egregore_source_"$VERSION"_all/manual.html egregore_source_"$VERSION"_osx/
+cp -r egregore_source_"$VERSION"_all/doc egregore_source_"$VERSION"_osx/doc
+
 echo "///////////////// ZIP egregore_source_"$VERSION"_osx"
 zip -rq egregore_source_"$VERSION"_osx.zip egregore_source_"$VERSION"_osx
 
