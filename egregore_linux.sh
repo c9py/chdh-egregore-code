@@ -2,8 +2,11 @@
 # egregore launching script
 # chdh - 2014
 
-userpd=null
+# change to debug=1 to have more informations on pd log
+debug=0
 
+
+userpd=null
 # uncomment one of the next line to force a specific command to start pd
 # userpd=pd
 # userpd=pdextended
@@ -23,7 +26,7 @@ function do_loop_download {
 
   while [ true ]; do
     echo "STARTING param down sub pd">>../log.txt
-    $pdbin -noprefs -nogui -noadc -nodac -stderr abs/param_down_sub.pd 2>>../log.txt
+    $pdbin -noprefs -nogui -noadc -nodac -send "debug "$debug"" abs/param_down_sub.pd 2>>../log.txt
     echo ------------------------------------------
     echo --------------- CRASH --------------------
     date
@@ -88,7 +91,7 @@ pid_loop=$!
 
 # start main patch
 echo "STARTING main pd">>../log.txt
-$pdbin -noprefs -stderr -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -send "os linux" egregore.pd 2>>../log.txt
+$pdbin -noprefs -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128  -send "debug "$debug"" -send "os linux" egregore.pd 2>>../log.txt
 
 # end background loop when man patch exit
 kill $pid_loop
