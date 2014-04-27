@@ -1,4 +1,4 @@
-#N canvas 681 313 738 508 10;
+#N canvas 677 323 738 508 10;
 #X obj 351 40 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0
 1;
 #X text 376 40 midi learn;
@@ -29,6 +29,8 @@
 #X obj 521 40 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
 -1;
 #X text 550 38 reset midi assignation;
+#X obj 521 17 r reset_midi_gui;
+#X obj 351 16 r midi_learn_gui;
 #X connect 0 0 5 1;
 #X connect 2 0 3 0;
 #X connect 3 0 4 0;
@@ -57,3 +59,5 @@
 #X connect 23 0 24 1;
 #X connect 24 0 8 0;
 #X connect 26 0 25 0;
+#X connect 28 0 26 0;
+#X connect 29 0 0 0;

@@ -1,4 +1,4 @@
-#N canvas 202 103 575 579 10;
+#N canvas 196 118 575 579 10;
 #X declare -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem
 -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
 -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
@@ -45,9 +45,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 11 256;
+-1 -262144 -262144 28 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 9 256;
+10 -1 -262144 -262144 8 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -62,7 +62,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 100 204 delay 1000;
 #X obj 100 258 f 1;
 #X obj 140 102 tgl 15 0 empty start_stop_ext render -37 7 0 10 -258113
--262144 -262144 0 1;
+-262144 -262144 1 1;
 #X connect 0 0 5 0;
 #X connect 1 0 3 0;
 #X connect 2 0 1 0;
@@ -108,9 +108,8 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X connect 40 0 36 0;
 #X coords 0 -1 1 1 203 18 2 100 100;
 #X restore 285 -62 pd cpu;
-#N canvas 461 130 450 300 config_button 0;
+#N canvas 459 135 450 300 config_button 0;
 #X obj 100 148 t b;
-#X msg 100 220 \; pd-config vis 1;
 #X obj 100 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
 -1 -1 1;
 #X obj 108 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
@@ -119,14 +118,15 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 0;
 #X obj 101 101 cnv 15 42 16 empty empty VIDEO 6 9 0 10 -1 -228856 0
 ;
-#X connect 0 0 1 0;
+#X msg 100 220 \; pd-video vis 1;
+#X connect 0 0 5 0;
+#X connect 1 0 0 0;
 #X connect 2 0 0 0;
-#X connect 3 0 0 0;
 #X coords 0 -1 1 1 44 18 2 100 100;
 #X restore 255 482 pd config_button;
-#N canvas 528 131 450 300 config_button 0;
+#N canvas 526 136 450 300 config_button 0;
 #X obj 100 148 t b;
-#N canvas 74 309 266 366 engine 0;
+#N canvas 66 441 266 366 engine 0;
 #N canvas 255 191 849 560 initialisation 0;
 #X obj -99 202 loadbang;
 #X obj -99 251 delay 100;
@@ -197,121 +197,6 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 15 115 instruments/chaos/chaos chaos 5;
 #X restore 50 -242 pd instruments_______________;
 #X obj 50 -283 egregore_gemwin 50 __________;
-#N canvas 150 257 444 371 config 0;
-#X obj 5 3 cnv 15 435 365 empty empty SETTINGS 10 12 0 14 -1 -262144
-0;
-#X obj 13 30 cnv 15 420 330 empty empty empty 10 12 0 12 -233017 -66577
-0;
-#X obj 32 305 cnv 15 360 50 empty empty empty 20 12 0 14 -191407 -66577
-0;
-#X obj 21 56 vradio 15 1 0 14 window_size_ext window_size_file empty
-0 -6 0 8 -262144 -1 -1 3;
-#X obj 40 57 cnv 15 50 12 empty empty 320x240px 0 7 0 10 -228856 -1
-0;
-#X obj 21 38 cnv 15 50 12 empty empty SIZE 0 7 0 12 -228856 -1 0;
-#X obj 40 72 cnv 15 50 12 empty empty 640x480px 0 7 0 10 -228856 -1
-0;
-#X obj 40 87 cnv 15 50 12 empty empty 800x600px 0 7 0 10 -228856 -1
-0;
-#X obj 40 102 cnv 15 50 12 empty empty 1024x768px 0 7 0 10 -228856
--1 0;
-#X obj 40 117 cnv 15 50 12 empty empty 1280x720px 0 7 0 10 -228856
--1 0;
-#X obj 40 132 cnv 15 50 12 empty empty 1280x800px 0 7 0 10 -228856
--1 0;
-#X obj 40 147 cnv 15 50 12 empty empty 1280x1024px 0 7 0 10 -228856
--1 0;
-#X obj 40 162 cnv 15 50 12 empty empty 1360x768px 0 7 0 10 -228856
--1 0;
-#X obj 40 177 cnv 15 50 12 empty empty 1366x768px 0 7 0 10 -228856
--1 0;
-#X obj 40 192 cnv 15 50 12 empty empty 1440x900px 0 7 0 10 -228856
--1 0;
-#X obj 40 207 cnv 15 50 12 empty empty 1600x900px 0 7 0 10 -228856
--1 0;
-#X obj 40 222 cnv 15 50 12 empty empty 1680x1050px 0 7 0 10 -228856
--1 0;
-#X obj 40 237 cnv 15 50 12 empty empty 1920x1080px 0 7 0 10 -228856
--1 0;
-#X obj 178 38 cnv 15 50 12 empty empty HORIZONTAL 0 7 0 12 -228856
--1 0;
-#X obj 178 56 vradio 15 1 0 11 window_position_ext window_position_file
-empty 0 -6 0 8 -262144 -33289 -33289 0;
-#X obj 197 87 cnv 15 50 12 empty empty -1024px 0 7 0 10 -228856 -1
-0;
-#X obj 197 102 cnv 15 50 12 empty empty -1280px 0 7 0 10 -228856 -1
-0;
-#X obj 197 117 cnv 15 50 12 empty empty -1360px 0 7 0 10 -228856 -1
-0;
-#X obj 197 132 cnv 15 50 12 empty empty -1366px 0 7 0 10 -228856 -1
-0;
-#X obj 197 147 cnv 15 50 12 empty empty -1440px 0 7 0 10 -228856 -1
-0;
-#X obj 197 162 cnv 15 50 12 empty empty -1600px 0 7 0 10 -228856 -1
-0;
-#X obj 197 177 cnv 15 50 12 empty empty -1680px 0 7 0 10 -228856 -1
-0;
-#X obj 197 192 cnv 15 50 12 empty empty -1920px 0 7 0 10 -228856 -1
-0;
-#X obj 197 57 cnv 15 50 12 empty empty mobile 0 7 0 10 -228856 -1 0
-;
-#X obj 197 72 cnv 15 50 12 empty empty 0px 0 7 0 10 -228856 -1 0;
-#X obj 343 235 bng 15 250 50 0 apply_window_settings empty APPLY 20
-8 0 10 -258113 -1 -1;
-#X obj 343 252 bng 15 250 50 0 save_window_settings empty SAVE 20 8
-0 10 -258113 -1 -1;
-#X obj 258 86 vradio 15 1 0 8 window_position_ext_neg window_position_file_neg
-empty 0 -6 0 8 -262144 -262144 -33289 0;
-#X obj 277 87 cnv 15 50 12 empty empty 1024px 0 7 0 10 -228856 -1 0
-;
-#X obj 277 102 cnv 15 50 12 empty empty 1280px 0 7 0 10 -228856 -1
-0;
-#X obj 277 117 cnv 15 50 12 empty empty 1360px 0 7 0 10 -228856 -1
-0;
-#X obj 277 132 cnv 15 50 12 empty empty 1366px 0 7 0 10 -228856 -1
-0;
-#X obj 277 147 cnv 15 50 12 empty empty 1440px 0 7 0 10 -228856 -1
-0;
-#X obj 277 162 cnv 15 50 12 empty empty 1600px 0 7 0 10 -228856 -1
-0;
-#X obj 277 177 cnv 15 50 12 empty empty 1680px 0 7 0 10 -228856 -1
-0;
-#X obj 277 192 cnv 15 50 12 empty empty 1920px 0 7 0 10 -228856 -1
-0;
-#X obj 251 38 cnv 15 50 12 empty empty POSITION 0 7 0 12 -228856 -1
-0;
-#X text 35 308 The horizontal position value is taken from the left
-border of the main window. Positive values are for right and negative
-values for left;
-#X obj 197 224 nbx 4 14 -1e+37 1e+37 0 0 custom_offset_x_ext custom_offset_x_file
-empty 0 -8 0 10 -262144 -1 -1 100 256;
-#X obj 197 206 cnv 15 50 12 empty empty custom: 0 7 0 10 -228856 -1
-0;
-#X obj 197 241 nbx 4 14 -1e+37 1e+37 0 0 custom_offset_y_ext custom_offset_y_file
-empty 0 -8 0 10 -262144 -1 -1 30 256;
-#X obj 247 224 cnv 15 15 12 empty empty horizontal 0 7 0 10 -228856
--1 0;
-#X obj 247 240 cnv 15 15 12 empty empty vertical 0 7 0 10 -228856 -1
-0;
-#X obj 41 253 nbx 4 14 -1e+37 1e+37 0 0 custom_size_x_ext custom_size_x_file
-empty 0 -8 0 10 -262144 -1 -1 1920 256;
-#X obj 88 253 cnv 15 15 12 empty empty x 0 7 0 10 -228856 -1 0;
-#X obj 95 253 nbx 4 14 -1e+37 1e+37 0 0 custom_size_y_ext custom_size_y_file
-empty 0 -8 0 10 -262144 -1 -1 1200 256;
-#X obj 341 56 vradio 15 1 0 5 window_framerate_ext window_framerate_file
-empty 0 -6 0 8 -262144 -33289 -33289 0;
-#X obj 360 57 cnv 15 50 12 empty empty 50 0 7 0 10 -228856 -1 0;
-#X obj 360 72 cnv 15 50 12 empty empty 40 0 7 0 10 -228856 -1 0;
-#X obj 360 102 cnv 15 50 12 empty empty 25 0 7 0 10 -228856 -1 0;
-#X obj 360 117 cnv 15 50 12 empty empty 20 0 7 0 10 -228856 -1 0;
-#X obj 360 87 cnv 15 50 12 empty empty 30 0 7 0 10 -228856 -1 0;
-#X obj 341 37 cnv 15 50 12 empty empty FPS 0 7 0 12 -228856 -1 0;
-#X obj 341 165 tgl 15 0 window_fsaa_ext window_fsaa_file empty 17 7
-0 10 -262144 -1 -1 1 1;
-#X obj 341 146 cnv 15 50 12 empty empty ANTIALIASING 0 7 0 12 -228856
--1 0;
-#X obj 360 165 cnv 15 50 12 empty empty ON 0 7 0 10 -228856 -1 0;
-#X restore 50 -20 pd config ___________________;
 #X obj 50 -141 render ______________________;
 #X obj 50 -121 init_config _________________;
 #X obj 50 -100 param_down __________________;
@@ -393,7 +278,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X connect 23 0 17 0;
 #X connect 24 0 17 0;
 #X connect 25 0 17 0;
-#X restore 50 0 pd save_preset_old___________;
+#X restore 50 -20 pd save_preset_old___________;
 #N canvas 266 396 243 133 presets 0;
 #N canvas 197 78 1113 554 write_preset 0;
 #X obj 331 -60 r chdh_post;
@@ -726,20 +611,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X connect 15 0 8 0;
 #X restore 23 55 pd list_preset ______;
 #X restore 50 -39 pd presets __________________;
-#X obj 50 20 midi_learn __________________;
-#N canvas 129 154 450 95 midi 0;
-#X obj 8 4 cnv 15 435 85 empty empty MIDI 10 12 0 14 -1 -262144 0;
-#X obj 16 31 cnv 15 420 50 empty empty empty 10 12 0 12 -233017 -66577
-0;
-#X obj 26 39 tgl 15 0 empty empty empty 17 7 0 10 -262144 -1 -1 0 1
-;
-#X obj 46 40 cnv 15 50 12 empty empty MIDI_LEARN 0 7 0 10 -228856 -1
-0;
-#X obj 26 59 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
--1;
-#X obj 46 60 cnv 15 50 12 empty empty RESET_MIDI_ASSIGNATIONS 0 7 0
-10 -228856 -1 0;
-#X restore 50 40 pd midi _____________________;
+#X obj 50 0 midi_learn __________________;
 #X coords 0 366 1 365 100 20 0;
 #X restore 100 61 pd engine;
 #X msg 100 220 \; pd-engine vis 1;
@@ -751,6 +623,121 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 0;
 #X obj 101 101 cnv 15 42 16 empty empty ENGINE 4 9 0 10 -1 -228856
 0;
+#N canvas 140 282 446 375 video 0;
+#X obj 6 4 cnv 15 435 365 empty empty SETTINGS 10 12 0 14 -1 -262144
+0;
+#X obj 14 31 cnv 15 420 330 empty empty empty 10 12 0 12 -233017 -66577
+0;
+#X obj 33 306 cnv 15 360 50 empty empty empty 20 12 0 14 -191407 -66577
+0;
+#X obj 22 57 vradio 15 1 0 14 window_size_ext window_size_file empty
+0 -6 0 8 -262144 -1 -1 3;
+#X obj 41 58 cnv 15 50 12 empty empty 320x240px 0 7 0 10 -228856 -1
+0;
+#X obj 22 39 cnv 15 50 12 empty empty SIZE 0 7 0 12 -228856 -1 0;
+#X obj 41 73 cnv 15 50 12 empty empty 640x480px 0 7 0 10 -228856 -1
+0;
+#X obj 41 88 cnv 15 50 12 empty empty 800x600px 0 7 0 10 -228856 -1
+0;
+#X obj 41 103 cnv 15 50 12 empty empty 1024x768px 0 7 0 10 -228856
+-1 0;
+#X obj 41 118 cnv 15 50 12 empty empty 1280x720px 0 7 0 10 -228856
+-1 0;
+#X obj 41 133 cnv 15 50 12 empty empty 1280x800px 0 7 0 10 -228856
+-1 0;
+#X obj 41 148 cnv 15 50 12 empty empty 1280x1024px 0 7 0 10 -228856
+-1 0;
+#X obj 41 163 cnv 15 50 12 empty empty 1360x768px 0 7 0 10 -228856
+-1 0;
+#X obj 41 178 cnv 15 50 12 empty empty 1366x768px 0 7 0 10 -228856
+-1 0;
+#X obj 41 193 cnv 15 50 12 empty empty 1440x900px 0 7 0 10 -228856
+-1 0;
+#X obj 41 208 cnv 15 50 12 empty empty 1600x900px 0 7 0 10 -228856
+-1 0;
+#X obj 41 223 cnv 15 50 12 empty empty 1680x1050px 0 7 0 10 -228856
+-1 0;
+#X obj 41 238 cnv 15 50 12 empty empty 1920x1080px 0 7 0 10 -228856
+-1 0;
+#X obj 179 39 cnv 15 50 12 empty empty HORIZONTAL 0 7 0 12 -228856
+-1 0;
+#X obj 179 57 vradio 15 1 0 11 window_position_ext window_position_file
+empty 0 -6 0 8 -262144 -33289 -33289 0;
+#X obj 198 88 cnv 15 50 12 empty empty -1024px 0 7 0 10 -228856 -1
+0;
+#X obj 198 103 cnv 15 50 12 empty empty -1280px 0 7 0 10 -228856 -1
+0;
+#X obj 198 118 cnv 15 50 12 empty empty -1360px 0 7 0 10 -228856 -1
+0;
+#X obj 198 133 cnv 15 50 12 empty empty -1366px 0 7 0 10 -228856 -1
+0;
+#X obj 198 148 cnv 15 50 12 empty empty -1440px 0 7 0 10 -228856 -1
+0;
+#X obj 198 163 cnv 15 50 12 empty empty -1600px 0 7 0 10 -228856 -1
+0;
+#X obj 198 178 cnv 15 50 12 empty empty -1680px 0 7 0 10 -228856 -1
+0;
+#X obj 198 193 cnv 15 50 12 empty empty -1920px 0 7 0 10 -228856 -1
+0;
+#X obj 198 58 cnv 15 50 12 empty empty mobile 0 7 0 10 -228856 -1 0
+;
+#X obj 198 73 cnv 15 50 12 empty empty 0px 0 7 0 10 -228856 -1 0;
+#X obj 344 236 bng 15 250 50 0 apply_window_settings empty APPLY 20
+8 0 10 -258113 -1 -1;
+#X obj 344 253 bng 15 250 50 0 save_window_settings empty SAVE 20 8
+0 10 -258113 -1 -1;
+#X obj 259 87 vradio 15 1 0 8 window_position_ext_neg window_position_file_neg
+empty 0 -6 0 8 -262144 -262144 -33289 0;
+#X obj 278 88 cnv 15 50 12 empty empty 1024px 0 7 0 10 -228856 -1 0
+;
+#X obj 278 103 cnv 15 50 12 empty empty 1280px 0 7 0 10 -228856 -1
+0;
+#X obj 278 118 cnv 15 50 12 empty empty 1360px 0 7 0 10 -228856 -1
+0;
+#X obj 278 133 cnv 15 50 12 empty empty 1366px 0 7 0 10 -228856 -1
+0;
+#X obj 278 148 cnv 15 50 12 empty empty 1440px 0 7 0 10 -228856 -1
+0;
+#X obj 278 163 cnv 15 50 12 empty empty 1600px 0 7 0 10 -228856 -1
+0;
+#X obj 278 178 cnv 15 50 12 empty empty 1680px 0 7 0 10 -228856 -1
+0;
+#X obj 278 193 cnv 15 50 12 empty empty 1920px 0 7 0 10 -228856 -1
+0;
+#X obj 252 39 cnv 15 50 12 empty empty POSITION 0 7 0 12 -228856 -1
+0;
+#X text 36 309 The horizontal position value is taken from the left
+border of the main window. Positive values are for right and negative
+values for left;
+#X obj 198 225 nbx 4 14 -1e+37 1e+37 0 0 custom_offset_x_ext custom_offset_x_file
+empty 0 -8 0 10 -262144 -1 -1 100 256;
+#X obj 198 207 cnv 15 50 12 empty empty custom: 0 7 0 10 -228856 -1
+0;
+#X obj 198 242 nbx 4 14 -1e+37 1e+37 0 0 custom_offset_y_ext custom_offset_y_file
+empty 0 -8 0 10 -262144 -1 -1 30 256;
+#X obj 248 225 cnv 15 15 12 empty empty horizontal 0 7 0 10 -228856
+-1 0;
+#X obj 248 241 cnv 15 15 12 empty empty vertical 0 7 0 10 -228856 -1
+0;
+#X obj 42 254 nbx 4 14 -1e+37 1e+37 0 0 custom_size_x_ext custom_size_x_file
+empty 0 -8 0 10 -262144 -1 -1 1920 256;
+#X obj 89 254 cnv 15 15 12 empty empty x 0 7 0 10 -228856 -1 0;
+#X obj 96 254 nbx 4 14 -1e+37 1e+37 0 0 custom_size_y_ext custom_size_y_file
+empty 0 -8 0 10 -262144 -1 -1 1200 256;
+#X obj 342 57 vradio 15 1 0 5 window_framerate_ext window_framerate_file
+empty 0 -6 0 8 -262144 -33289 -33289 0;
+#X obj 361 58 cnv 15 50 12 empty empty 50 0 7 0 10 -228856 -1 0;
+#X obj 361 73 cnv 15 50 12 empty empty 40 0 7 0 10 -228856 -1 0;
+#X obj 361 103 cnv 15 50 12 empty empty 25 0 7 0 10 -228856 -1 0;
+#X obj 361 118 cnv 15 50 12 empty empty 20 0 7 0 10 -228856 -1 0;
+#X obj 361 88 cnv 15 50 12 empty empty 30 0 7 0 10 -228856 -1 0;
+#X obj 342 38 cnv 15 50 12 empty empty FPS 0 7 0 12 -228856 -1 0;
+#X obj 342 166 tgl 15 0 window_fsaa_ext window_fsaa_file empty 17 7
+0 10 -262144 -1 -1 1 1;
+#X obj 342 147 cnv 15 50 12 empty empty ANTIALIASING 0 7 0 12 -228856
+-1 0;
+#X obj 361 166 cnv 15 50 12 empty empty ON 0 7 0 10 -228856 -1 0;
+#X restore 209 150 pd video;
 #X connect 0 0 2 0;
 #X connect 3 0 0 0;
 #X connect 4 0 0 0;
@@ -835,7 +822,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #N canvas 320 452 604 324 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #N canvas 50 143 364 98 live2 0;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
@@ -876,7 +863,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X text 7 29 A live will happen soon:;
 #X text 7 65 Stay connected to attend it;
 #X restore 333 166 pd live0;
-#N canvas 106 319 361 99 live-1 0;
+#N canvas 87 370 361 98 live-1 0;
 #X obj 3 4 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 5 27 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
@@ -922,15 +909,21 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X connect 20 0 0 0;
 #X coords 0 -1 1 1 44 18 2 100 100;
 #X restore 304 482 pd config_button;
-#N canvas 50 412 604 324 config_button 0;
+#N canvas 50 417 604 324 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 2;
-#X msg 100 251 \; pd-global_preset vis 1;
-#N canvas 87 292 211 140 global_preset 0;
-#X obj 5 4 cnv 15 200 130 empty empty empty 20 12 0 14 -1 -66577 0
+-1 -1 1;
+#X obj 109 100 hradio 18 1 0 4 empty empty empty 0 -8 0 10 -262144
+-1 -1 0;
+#X obj 100 100 cnv 15 81 18 empty empty empty 20 12 0 14 -262144 -66577
+0;
+#X obj 101 101 cnv 15 79 16 empty empty USER_PRESET 5 9 0 10 -1 -228856
+0;
+#X msg 100 251 \; pd-user_preset vis 1;
+#N canvas 75 490 213 144 user_preset 0;
+#X obj 4 4 cnv 15 200 130 empty empty empty 20 12 0 14 -1 -66577 0
 ;
-#X obj 14 14 cnv 15 180 50 empty empty READ_LOCAL_PRESET 10 10 0 12
+#X obj 13 14 cnv 15 180 50 empty empty READ_LOCAL_PRESET 10 10 0 12
 -233017 -66577 0;
 #N canvas 0 50 450 300 write_local_preset 0;
 #X obj 100 100 bng 15 250 50 0 empty preset0 empty 17 7 0 10 -166441
@@ -985,16 +978,16 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X connect 18 0 20 0;
 #X connect 19 0 20 0;
 #X coords 0 -1 1 1 150 15 2 100 100;
-#X restore 23 46 pd write_local_preset;
-#X obj 23 30 cnv 15 15 12 empty empty 1 2 10 0 10 -233017 -66577 0
+#X restore 22 46 pd write_local_preset;
+#X obj 22 30 cnv 15 15 12 empty empty 1 2 10 0 10 -233017 -66577 0
 ;
-#X obj 158 30 cnv 15 15 12 empty empty 10 2 10 0 10 -233017 -66577
+#X obj 157 30 cnv 15 15 12 empty empty 10 2 10 0 10 -233017 -66577
 0;
-#X obj 14 74 cnv 15 180 50 empty empty WRITE_LOCAL_PRESET 10 10 0 12
+#X obj 13 74 cnv 15 180 50 empty empty WRITE_LOCAL_PRESET 10 10 0 12
 -233017 -66577 0;
-#X obj 23 90 cnv 15 15 12 empty empty 1 2 10 0 10 -233017 -66577 0
+#X obj 22 90 cnv 15 15 12 empty empty 1 2 10 0 10 -233017 -66577 0
 ;
-#X obj 158 90 cnv 15 15 12 empty empty 10 2 10 0 10 -233017 -66577
+#X obj 157 90 cnv 15 15 12 empty empty 10 2 10 0 10 -233017 -66577
 0;
 #N canvas 0 50 450 300 write_local_preset 0;
 #X obj 100 100 bng 15 250 50 0 empty preset0 empty 17 7 0 10 -166441
@@ -1049,24 +1042,18 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X connect 18 0 20 0;
 #X connect 19 0 20 0;
 #X coords 0 -1 1 1 150 15 2 100 100;
-#X restore 23 106 pd write_local_preset;
-#X restore 307 118 pd global_preset;
-#X obj 109 100 hradio 18 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
-#X obj 100 100 cnv 15 81 18 empty empty empty 20 12 0 14 -262144 -66577
-0;
-#X obj 101 101 cnv 15 79 16 empty empty USER_PRESET 5 9 0 10 -1 -228856
-0;
-#X connect 0 0 2 0;
+#X restore 22 106 pd write_local_preset;
+#X restore 308 118 pd user_preset;
+#X connect 0 0 5 0;
 #X connect 1 0 0 0;
-#X connect 4 0 0 0;
+#X connect 2 0 0 0;
 #X coords 0 -1 1 1 81 18 2 100 100;
 #X restore 402 482 pd config_button;
 #X obj 207 -38 instrument_interface morphing 4;
 #X obj -75 108 instrument_interface emergence 2;
 #X obj -75 329 instrument_interface chaos 5;
 #X obj 207 228 instrument_interface fluide 3;
-#N canvas 459 135 450 300 config_button 0;
+#N canvas 455 145 450 300 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
 -1 -1 1;
@@ -1077,6 +1064,20 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 101 101 cnv 15 42 16 empty empty MIDI 10 9 0 10 -1 -228856 0
 ;
 #X msg 100 220 \; pd-midi vis 1;
+#N canvas 109 204 442 92 midi 0;
+#X obj -10 3 cnv 15 435 85 empty empty MIDI 10 12 0 14 -1 -262144 0
+;
+#X obj -2 30 cnv 15 420 50 empty empty empty 10 12 0 12 -233017 -66577
+0;
+#X obj 8 38 tgl 15 0 midi_learn_gui empty empty 17 7 0 10 -262144 -1
+-1 0 1;
+#X obj 28 39 cnv 15 50 12 empty empty MIDI_LEARN 0 7 0 10 -228856 -1
+0;
+#X obj 8 58 bng 15 250 50 0 reset_midi_gui empty empty 17 7 0 10 -262144
+-1 -1;
+#X obj 28 59 cnv 15 50 12 empty empty RESET_MIDI_ASSIGNATIONS 0 7 0
+10 -228856 -1 0;
+#X restore 220 156 pd midi;
 #X connect 0 0 5 0;
 #X connect 1 0 0 0;
 #X connect 2 0 0 0;
