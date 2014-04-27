@@ -111,7 +111,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #N canvas 459 135 450 300 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 108 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 100 100 cnv 15 44 18 empty empty empty 20 12 0 14 -262144 -66577
@@ -621,12 +621,10 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 0;
 #X obj 101 101 cnv 15 42 16 empty empty ENGINE 4 9 0 10 -1 -228856
 0;
-#N canvas 140 282 446 375 video 0;
-#X obj 6 4 cnv 15 435 365 empty empty SETTINGS 10 12 0 14 -1 -262144
-0;
-#X obj 14 31 cnv 15 420 330 empty empty empty 10 12 0 12 -233017 -66577
-0;
-#X obj 33 306 cnv 15 360 50 empty empty empty 20 12 0 14 -191407 -66577
+#N canvas 140 282 445 293 video 0;
+#X obj 6 4 cnv 15 435 285 empty empty VIDEO_SETTINGS 10 12 0 14 -1
+-262144 0;
+#X obj 14 31 cnv 15 420 250 empty empty empty 10 12 0 12 -233017 -66577
 0;
 #X obj 22 57 vradio 15 1 0 14 window_size_ext window_size_file empty
 0 -6 0 8 -262144 -1 -1 1;
@@ -704,9 +702,6 @@ empty 0 -6 0 8 -262144 -262144 -33289 0;
 0;
 #X obj 252 39 cnv 15 50 12 empty empty POSITION 0 7 0 12 -228856 -1
 0;
-#X text 36 309 The horizontal position value is taken from the left
-border of the main window. Positive values are for right and negative
-values for left;
 #X obj 198 225 nbx 4 14 -1e+37 1e+37 0 0 custom_offset_x_ext custom_offset_x_file
 empty 0 -8 0 10 -262144 -1 -1 100 256;
 #X obj 198 207 cnv 15 50 12 empty empty custom: 0 7 0 10 -228856 -1
