@@ -45,9 +45,9 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 32 256;
+-1 -262144 -262144 16 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 11 256;
+10 -1 -262144 -262144 4 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -126,7 +126,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 #X restore 255 482 pd config_button;
 #N canvas 526 136 450 300 config_button 0;
 #X obj 100 148 t b;
-#N canvas 629 262 192 317 engine 0;
+#N canvas 640 100 192 317 engine 0;
 #N canvas 253 196 849 560 initialisation 0;
 #X obj -99 202 loadbang;
 #X obj -99 251 delay 100;
@@ -621,7 +621,7 @@ lib/mrpeach/net -path lib/mrpeach/binfile;
 0;
 #X obj 101 101 cnv 15 42 16 empty empty ENGINE 4 9 0 10 -1 -228856
 0;
-#N canvas 624 140 446 298 video 0;
+#N canvas 640 100 446 298 video 0;
 #X obj 6 7 cnv 15 435 285 empty empty VIDEO_SETTINGS 10 12 0 14 -1
 -262144 0;
 #X obj 14 34 cnv 15 420 250 empty empty empty 10 12 0 12 -233017 -66577
@@ -905,7 +905,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #N canvas 50 417 604 324 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 109 100 hradio 18 1 0 4 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 100 100 cnv 15 81 18 empty empty empty 20 12 0 14 -262144 -66577
@@ -913,7 +913,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 101 101 cnv 15 79 16 empty empty USER_PRESET 5 9 0 10 -1 -228856
 0;
 #X msg 100 251 \; pd-user_preset vis 1;
-#N canvas 632 232 220 149 user_preset 0;
+#N canvas 640 100 220 149 user_preset 0;
 #X obj 9 8 cnv 15 200 130 empty empty empty 20 12 0 14 -1 -66577 0
 ;
 #X obj 18 18 cnv 15 180 50 empty empty READ_LOCAL_PRESET 10 10 0 12
@@ -1049,7 +1049,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #N canvas 455 145 450 300 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 108 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 100 100 cnv 15 44 18 empty empty empty 20 12 0 14 -262144 -66577
@@ -1057,7 +1057,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 101 101 cnv 15 42 16 empty empty MIDI 10 9 0 10 -1 -228856 0
 ;
 #X msg 100 220 \; pd-midi vis 1;
-#N canvas 620 150 452 108 midi 0;
+#N canvas 640 100 452 108 midi 0;
 #X obj 4 11 cnv 15 435 85 empty empty MIDI 10 12 0 14 -1 -262144 0
 ;
 #X obj 12 38 cnv 15 420 50 empty empty empty 10 12 0 12 -233017 -66577
