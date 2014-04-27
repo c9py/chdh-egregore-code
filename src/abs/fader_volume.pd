@@ -1,7 +1,7 @@
-#N canvas 968 498 723 458 10;
+#N canvas 766 362 723 458 10;
 #X obj 103 100 hsl 128 15 0 127 0 0 empty empty empty -2 -8 0 10 -66577
--262144 -1 0 1;
-#X obj 234 100 cnv 15 61 15 empty \$0-canvas volume 3 8 0 10 -1 -228856
+-262144 -1 12700 1;
+#X obj 234 100 cnv 15 61 15 empty \$0-canvas volume 6 8 0 10 -1 -262144
 0;
 #X text 104 21 \$1 : nom patch;
 #X text 103 40 \$2 : numero control;

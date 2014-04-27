@@ -1,25 +1,18 @@
 TODO
-24/02/2014
+20/04/2014
 
 
-COMMENTAIRES :
---------------
-
-- un master volume par engine, 
 
 GENERAL :
 ---------
-- faire mode d'emploi
-
-- rediger mail
--- pd-list
-
-- positioner les fenettres proprement
-
+- inclure doc ds git
+- positionner les fenetres proprement: live, config, engine, midi learn
 - dans le README : ajouter config son
 
 PATCH CLIENT :
 --------------
+
+- ajouter bouton midi learn
 
 PATCH SERVEUR :
 ---------------
