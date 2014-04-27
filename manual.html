@@ -60,7 +60,7 @@ Each instrument has a specific sound synthesis engine. Each synthesizer is desig
 <tr><td width="33%">
 <img src="doc/config.png" width="100%">
 </td>
-<td width="67%">You can adjust the video settings by clicking on the [config] button. This section allows the control of the rendering window size and position amongst some others parameters:<br><br>
+<td width="67%">You can adjust the video settings by clicking on the [video] button. This section allows the control of the rendering window size and position amongst some others parameters:<br><br>
 * <b>size</b> : size of the rendering window in pixels.<br>
 * <b>position</b> : position of the rendering window. Use mobile if you don't need fullscreen. If you want to display the rendering on another screen, be careful of the position of the second screen compared to the principal. For example if your main screen is 1280x720 pixels and your second screen is 1920x1080 pixels positioned on the left, you should use an offset of -1920px and a size of 1920x1080 to have fullscreen on the left screen.<br> 
 * <b>fps</b> : frame per second of the rendering. If your computer is not powerful enough, you can decrease it.<br>
@@ -89,6 +89,17 @@ The software is divided in five instruments: mouches, morphing, chaos, emergence
 * <b>faders</b> : controls of the instrument. Each one of this parameter modify the state of the algorithm and thus the sound and video generated. Move these faders to play with the instrument.
 </td>
 </tr></table>
+
+<h3>MIDI CONFIGURATION</h3>
+To configure your midi interface, click on the "media->midi settings" menu and choose your midi input and output. See <a href="http://msp.ucsd.edu/Pd_documentation/x3.htm#s1.0">Pd documentation</a> for more informations.<br><br>
+You can assign your midi faders to any parameter:<br>
+* click on the [midi] button<br>
+* check the "midi learn" toggle<br>
+* move a parameter with the mouse<br>
+* move a fader on your midi device<br>
+* You can repeat the "move a parameter with mouse, move a fader" sequence to assign other parameters<br>
+* uncheck the "midi learn" toggle<br>
+If needed you can reset your settings by clicking the "reset midi assignations" button<br>
 
 <h3>INSTRUMENTS DESCRIPTION</h3>
 <td width="77%"><b>Mouches</b><br>
