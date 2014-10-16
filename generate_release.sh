@@ -127,3 +127,5 @@ cp ../chdh-egregore/template/open_models_by_atau_tanaka.pdf egregore_source_"$VE
 # --
 
 cp ../chdh-egregore/template/README.txt egregore_source_"$VERSION"_usb/
+
+zip -rq egregore_source_"$VERSION".zip egregore_source_"$VERSION"_usb
