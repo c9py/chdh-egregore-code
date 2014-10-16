@@ -3,8 +3,8 @@ EGREGORE SOURCE
  * authors: chdh
  * web site: http://www.chdh.net
  * source code: http://sourceforge.net/p/chdh-egregore/code
- * date: 2014-04-27
- * version: 0.7 Beta2
+ * date: 2014-10-16
+ * version: 0.9 RC
 
 INTRODUCTION
 ------------
@@ -28,5 +28,8 @@ or contact us directly by mail
 
 LICENSE
 -------
-GNU GENERAL PUBLIC LICENSE Version 3
-See License.txt for more details.
+Code is under the GNU GENERAL PUBLIC LICENSE Version 3
+  http://www.gnu.org/licenses/gpl-3.0.txt
+
+pdf files are under the CREATIVE COMMONS ATTRIBUTION NON-COMMERCIAL SHARE ALIKE Version 3
+  http://creativecommons.org/licenses/by-nc-sa/3.0

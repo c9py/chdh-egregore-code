@@ -6,7 +6,7 @@ software edition
  * platform : Linux / OSX / Windows
  * text : Atau tanaka
  * Graphic design : JBP76
- * supported by : Césaré / iMAL / HS63 / DICREAM / AFIM
+ * supported by : C√©sar√© / iMAL / HS63 / DICREAM / AFIM
  * web site: http://www.chdh.net
  * source code: http://sourceforge.net/p/chdh-egregore/code
  * version: 0.9
@@ -46,5 +46,5 @@ LICENSE
 Directory A & C are under the GNU GENERAL PUBLIC LICENSE Version 3
   http://www.gnu.org/licenses/gpl-3.0.txt
 
-Directory B & D are under the CREATIVE COMMONS
+Directory B & D are under the CREATIVE COMMONS ATTRIBUTION NON-COMMERCIAL SHARE ALIKE Version 3
   http://creativecommons.org/licenses/by-nc-sa/3.0
