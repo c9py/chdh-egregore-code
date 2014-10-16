@@ -5,11 +5,18 @@ TODO
 
 GENERAL :
 ---------
-- positionner les fenetres proprement: live, config, engine, midi learn
-- faire une release
+- faire une release 0.9
+- mise en forme texte atau pr inclusion release numerique
+- maj site web / liens code
+- test usb
 
 PATCH CLIENT :
 --------------
+- positionner les fenetres proprement: live, config, engine, midi learn
+- virer log
+- tout verifier
+- gerer text caché au cas ou
+- maj script windows
 
 PATCH SERVEUR :
 ---------------
