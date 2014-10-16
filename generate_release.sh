@@ -2,11 +2,10 @@
 
 VERSION='0.9'
 
-echo "///////////////// DELETE old releases"
+echo "///////////////// DELETE same release"
 
 cd ..
 sudo rm -rf chdh-egregore-release/egregore_source_"$VERSION"*
-
 
 echo "///////////////// COPY all in egregore_source_"$VERSION"_all"
 cp -r chdh-egregore chdh-egregore-release/egregore_source_"$VERSION"_all
@@ -49,7 +48,7 @@ sudo rm -f egregore_source_"$VERSION"_linux/src/lib/*/*.dll
 sudo rm -f egregore_source_"$VERSION"_linux/src/lib/*/*/*.pd_darwin 
 sudo rm -f egregore_source_"$VERSION"_linux/src/lib/*/*/*.dll
 echo "///////////////// TAR egregore_source_"$VERSION"_linux"
-tar -zcvf egregore_source_"$VERSION"_linux.tar.gz egregore_source_"$VERSION"_linux/ > /dev/null
+tar -zcf egregore_source_"$VERSION"_linux.tar.gz egregore_source_"$VERSION"_linux/ > /dev/null
 
 # WINDOWS
 echo "///////////////// COPY all in egregore_source_"$VERSION"_windows"
@@ -85,7 +84,7 @@ sudo rm egregore_source_"$VERSION"_osx/egregore_source.app/Contents/Resources/sr
 sudo rm egregore_source_"$VERSION"_osx/egregore_source.app/Contents/Resources/src/lib/*/*/*.l_ia64
 cp egregore_source_"$VERSION"_all/README.txt egregore_source_"$VERSION"_osx/
 cp egregore_source_"$VERSION"_all/manual.html egregore_source_"$VERSION"_osx/
-cp egregore_source_"$VERSION"_all/LICENCE.txt egregore_source_"$VERSION"_osx/
+cp egregore_source_"$VERSION"_all/LICENSE.txt egregore_source_"$VERSION"_osx/
 cp -r egregore_source_"$VERSION"_all/doc egregore_source_"$VERSION"_osx/doc
 
 echo "///////////////// ZIP egregore_source_"$VERSION"_osx"
@@ -93,37 +92,38 @@ zip -rq egregore_source_"$VERSION"_osx.zip egregore_source_"$VERSION"_osx
 
 # -------------------------------------------------------------------------------------
 
-rm -rf egregore_source_usb
-mkdir egregore_source_usb
-mkdir egregore_source_usb/A.Egregore_software
-cp egregore_source_"$VERSION"_linux egregore_source_usb/A.Egregore_software/Linux
-cp egregore_source_"$VERSION"_osx egregore_source_usb/A.Egregore_software/OSX
-cp egregore_source_"$VERSION"_windows egregore_source_usb/A.Egregore_software/Windows
+echo "///////////////// COPY all in egregore_source_"$VERSION"_usb"
+
+mkdir egregore_source_"$VERSION"_usb
+mkdir egregore_source_"$VERSION"_usb/A.Egregore_software
+cp -r egregore_source_"$VERSION"_linux egregore_source_"$VERSION"_usb/A.Egregore_software/Linux
+cp -r egregore_source_"$VERSION"_osx egregore_source_"$VERSION"_usb/A.Egregore_software/OSX
+cp -r egregore_source_"$VERSION"_windows egregore_source_"$VERSION"_usb/A.Egregore_software/Windows
 
 rm -rf egregore_source_usb/A.Egregore_software/*/doc
 rm -rf egregore_source_usb/A.Egregore_software/*/manual.html
 rm -rf egregore_source_usb/A.Egregore_software/*/README.txt
-rm -rf egregore_source_usb/A.Egregore_software/*/LICENCE.txt
+rm -rf egregore_source_usb/A.Egregore_software/*/LICENSE.txt
 
-cp -r egregore_source_"$VERSION"_all/doc egregore_source_usb/A.Egregore_software/
-cp egregore_source_"$VERSION"_all/manual.html egregore_source_usb/A.Egregore_software/
-
-# --
-
-mkdir egregore_source_usb/B.Algorythm
-cp ../chdh-egregore/template/maps.pdf egregore_source_usb/B.Algorythm/maps.pdf
+cp -r egregore_source_"$VERSION"_all/doc egregore_source_"$VERSION"_usb/A.Egregore_software/
+cp egregore_source_"$VERSION"_all/manual.html egregore_source_"$VERSION"_usb/A.Egregore_software/
 
 # --
- 
-mkdir egregore_source_usb/C.Sources
-cp -r egregore_source_"$VERSION"_all/* egregore_source_usb/C.Sources
-rm egregore_source_usb/C.Sources/manual.html
+
+mkdir egregore_source_"$VERSION"_usb/B.Algorithm
+cp ../chdh-egregore/template/map.pdf egregore_source_"$VERSION"_usb/B.Algorithm/map.pdf
 
 # --
  
-mkdir egregore_source_usb/D.Text
-cp ../chdh-egregore/template/open_models_by_atau_tanaka.pdf egregore_source_usb/D.Text/Open_models_by_Atau_Tanaka.pdf
+mkdir egregore_source_"$VERSION"_usb/C.Sources
+cp -r egregore_source_"$VERSION"_all/* egregore_source_"$VERSION"_usb/C.Sources
+rm egregore_source_"$VERSION"_usb/C.Sources/manual.html
+
+# --
+ 
+mkdir egregore_source_"$VERSION"_usb/D.Text
+cp ../chdh-egregore/template/open_models_by_atau_tanaka.pdf egregore_source_"$VERSION"_usb/D.Text/Open_models_by_Atau_Tanaka.pdf
 
 # --
 
-cp ../chdh-egregore/template/README.txt egregore_source_usb/
+cp ../chdh-egregore/template/README.txt egregore_source_"$VERSION"_usb/
