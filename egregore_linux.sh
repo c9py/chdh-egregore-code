@@ -3,7 +3,7 @@
 # chdh - 2014
 
 # change to debug=1 to have informations in log.txt
-debug=1
+debug=0
 
 
 userpd=null
