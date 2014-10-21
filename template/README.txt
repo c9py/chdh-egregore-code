@@ -35,10 +35,10 @@ troubleshooting informations can be found in the manual at:
 
 CONTACT
 -------
-Visit the chdh website to have news and infos
+Visit the chdh website to have news and infos:
   http://www.chdh.net
 
-or contact us directly by mail
+or contact us directly by mail:
   info chdh.net
 
 THANKS
@@ -53,5 +53,5 @@ Directory A & C are under the GNU GENERAL PUBLIC LICENSE Version 3
   http://www.gnu.org/licenses/gpl-3.0.txt
 
 Directory B & D are under the CREATIVE COMMONS ATTRIBUTION 
-  NON-COMMERCIAL SHARE ALIKE Version 3 :
+NON-COMMERCIAL SHARE ALIKE Version 3:
   http://creativecommons.org/licenses/by-nc-sa/3.0
