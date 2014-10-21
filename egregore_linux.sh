@@ -17,7 +17,7 @@ DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 cd "$DIR"
     if [[ $debug = 1 ]]; then
         echo "////////////////////////////// START : $(date)" >> log.txt
-        echo "script version 0.7" >> log.txt
+        echo "script version 1.0-RC1" >> log.txt
         echo "linux : $(uname -r)" >> log.txt
         echo "proc : ">>log.txt
         cat /proc/cpuinfo | grep model | grep name >>log.txt
