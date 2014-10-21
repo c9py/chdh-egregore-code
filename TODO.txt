@@ -9,6 +9,8 @@ GENERAL :
 - mise en forme texte atau pr inclusion release numerique
 - maj site web / liens code
 - test usb
+- add irc link
+- add thanks
 
 PATCH CLIENT :
 --------------
@@ -24,10 +26,6 @@ PATCH SERVEUR :
 SCRIPT :
 ---------------
 
-desactiver le screensaver (ou mettre ds mode d'emplois de le faire)
-    http://www.manpager.com/linux/man1/gnome-screensaver-command.1.html
-    http://www.techrepublic.com/article/using-registry-shortcuts-to-disable-and-enable-screen-savers-in-windows-xp/
-    osX?
 
 test caractere speciaux ds le path pour windows
 

@@ -31,7 +31,7 @@ INFORMATIONS
 ------------
 Installation instructions, requirements, general usage and troubleshooting 
 informations can be found in the manual at:
-  http://www.chdh.net/egregore_source/doc
+  http://www.chdh.net/egregore_source_manual.htm
 
 CONTACT
 -------
