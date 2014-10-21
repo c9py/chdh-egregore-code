@@ -35,7 +35,7 @@ function do_loop_download {
         echo ------------------------------------------
         echo "CRASH : param_down_sub : $(date)">>../log.txt
     else
-        $pdbin -noprefs -nogui -noadc -nodac -send "debug "$debug"" abs/param_down_sub.pd 2
+        $pdbin -noprefs -nogui -noadc -nodac -send "debug "$debug"" abs/param_down_sub.pd
     fi
   done
 }
@@ -101,7 +101,7 @@ if [[ $debug = 1 ]]; then
 echo "STARTING main pd">>../log.txt
     $pdbin -noprefs -stderr -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 -send "debug "$debug"" -send "os linux" egregore.pd 2>>../log.txt
 else
-    $pdbin -noprefs -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 -send "debug "$debug"" -send "os linux" egregore.pd 2
+    $pdbin -noprefs -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 -send "debug "$debug"" -send "os linux" egregore.pd
 fi
 
 
