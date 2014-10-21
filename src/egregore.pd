@@ -1,10 +1,10 @@
-#N canvas 327 381 581 583 10;
+#N canvas 564 362 581 583 10;
 #X declare declare -lib lib/Gem/l_386/Gem -lib lib/Gem/l_686/Gem -lib
-../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem -lib Gem
--stdpath Gem -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils
--path lib/pmpd -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab
--lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer -path lib/mrpeach
--path lib/mrpeach/net -path lib/mrpeach/binfile;
+../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem -stdpath
+Gem -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
+-path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
+lib/iem_tab/iem_tab -path lib/gemvertexbuffer -path lib/mrpeach -path
+lib/mrpeach/net -path lib/mrpeach/binfile;
 #X obj 5 4 cnv 15 570 575 empty empty egregore 5 8 0 14 -1 -228856
 0;
 #X obj 292 299 cnv 15 277 248 empty empty empty 20 12 0 14 -191407
@@ -44,11 +44,11 @@
 #X obj 100 101 cnv 15 203 16 empty empty empty 20 12 0 14 -1 -66577
 0;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
--1 -262144 -262144 0 256;
+-1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 22 256;
+-1 -262144 -262144 24 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 8 256;
+10 -1 -262144 -262144 9 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -127,8 +127,8 @@
 #X restore 341 554 pd config_button;
 #N canvas 526 136 450 300 config_button 0;
 #X obj 100 148 t b;
-#N canvas 616 495 200 318 engine 0;
-#N canvas 215 401 849 560 initialisation 0;
+#N canvas 55 679 200 318 engine 0;
+#N canvas 213 406 849 560 initialisation 0;
 #X obj 127 264 loadbang;
 #X obj 127 313 delay 100;
 #X obj 48 235 s gemwin;
@@ -161,11 +161,11 @@ symbol chaos \;;
 #X obj 51 313 delay 1000;
 #X obj 127 335 t b b b b b b;
 #X obj 45 16 declare declare -lib lib/Gem/l_386/Gem -lib lib/Gem/l_686/Gem
--lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem -lib
-Gem -stdpath Gem -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils
--path lib/pmpd -path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab
--lib lib/iem_tab/iem_tab -path lib/gemvertexbuffer -path lib/mrpeach
--path lib/mrpeach/net -path lib/mrpeach/binfile, f 102;
+-lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem -stdpath
+Gem -path abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd
+-path lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib
+lib/iem_tab/iem_tab -path lib/gemvertexbuffer -path lib/mrpeach -path
+lib/mrpeach/net -path lib/mrpeach/binfile, f 102;
 #X connect 0 0 1 0;
 #X connect 0 0 23 0;
 #X connect 1 0 24 0;
@@ -853,7 +853,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#X obj 6 49 cnv 15 200 20 empty performance_date_display 4_12_2014_/_21:00_CET
+#X obj 6 49 cnv 15 200 20 empty performance_date_display 3_3_2015_/_21:00_CET
 2 5 0 10 -233017 -66577 0;
 #X text 7 29 A live will happen soon:;
 #X text 7 65 Stay connected to attend it;
@@ -862,7 +862,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 2 2 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 4 25 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#X obj 6 51 cnv 15 200 20 empty performance_date_display 4_12_2014_/_21:00_CET
+#X obj 6 51 cnv 15 200 20 empty performance_date_display 3_3_2015_/_21:00_CET
 2 5 0 10 -233017 -66577 0;
 #X text 7 30 A live performance will happen on the:;
 #X text 8 67 Run egregore at this time to attend it.;
