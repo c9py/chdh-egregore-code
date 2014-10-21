@@ -1,11 +1,11 @@
 CHDH - EGREGORE SOURCE 
 software edition
 ---------------
- * authors: chdh
+ * authors: chdh - Cyrille Henry & Nicolas Montgermont
  * production : ART KILL ART
  * platform : Linux / OSX / Windows
- * text : Atau tanaka
- * Graphic design : JBP76
+ * text : Atau Tanaka
+ * graphic design : JBP76
  * supported by : Césaré / iMAL / HS63 / DICREAM / AFIM
  * web site: http://www.chdh.net
  * source code: http://sourceforge.net/p/chdh-egregore/code

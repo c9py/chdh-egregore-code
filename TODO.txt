@@ -7,7 +7,6 @@ GENERAL :
 ---------
 - mise en forme texte atau pr inclusion release numerique (jb)
 - mise en forme pdf carte (jb)
-- test usb
 
 PATCH CLIENT :
 --------------
