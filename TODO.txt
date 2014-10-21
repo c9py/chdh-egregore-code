@@ -8,14 +8,11 @@ GENERAL :
 - mise en forme texte atau pr inclusion release numerique (jb)
 - mise en forme pdf carte (jb)
 - test usb
-- add thanks
 
 PATCH CLIENT :
 --------------
 - positionner les fenetres proprement: live, config, engine, midi learn
-- virer log
 - tout verifier
-- gerer text caché au cas ou ( add irc link)
 - maj script windows
 
 PATCH SERVEUR :
