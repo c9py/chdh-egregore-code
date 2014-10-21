@@ -11,9 +11,7 @@ GENERAL :
 
 PATCH CLIENT :
 --------------
-- positionner les fenetres proprement: live, config, engine, midi learn
 - tout verifier
-- maj script windows
 
 PATCH SERVEUR :
 ---------------
