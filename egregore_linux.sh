@@ -2,8 +2,8 @@
 # egregore launching script
 # chdh - 2014
 
-# change to debug=1 to have more informations on pd log
-debug=0
+# change to debug=1 to have informations in log.txt
+debug=1
 
 
 userpd=null
@@ -15,23 +15,28 @@ userpd=null
 # add few comment on a log file
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 cd "$DIR"
-
-    echo "////////////////////////////// START : $(date)" >> log.txt
-    echo "script version 0.7" >> log.txt
-    echo "linux : $(uname -r)" >> log.txt
-    echo "proc : ">>log.txt
-    cat /proc/cpuinfo | grep model | grep name >>log.txt
+    if [[ $debug = 1 ]]; then
+        echo "////////////////////////////// START : $(date)" >> log.txt
+        echo "script version 0.7" >> log.txt
+        echo "linux : $(uname -r)" >> log.txt
+        echo "proc : ">>log.txt
+        cat /proc/cpuinfo | grep model | grep name >>log.txt
+    fi
 
 function do_loop_download { 
 
   while [ true ]; do
-    echo "STARTING param down sub pd">>../log.txt
-    $pdbin -noprefs -nogui -noadc -nodac -send "debug "$debug"" abs/param_down_sub.pd 2>>../log.txt
-    echo ------------------------------------------
-    echo --------------- CRASH --------------------
-    date
-    echo ------------------------------------------
-    echo "CRASH : param_down_sub : $(date)">>../log.txt
+    if [[ $debug = 1 ]]; then
+        echo "STARTING param down sub pd">>../log.txt
+        $pdbin -noprefs -nogui -noadc -nodac -send "debug "$debug"" abs/param_down_sub.pd 2>>../log.txt
+        echo ------------------------------------------
+        echo --------------- CRASH --------------------
+        date
+        echo ------------------------------------------
+        echo "CRASH : param_down_sub : $(date)">>../log.txt
+    else
+        $pdbin -noprefs -nogui -noadc -nodac -send "debug "$debug"" abs/param_down_sub.pd 2
+    fi
   done
 }
 
@@ -78,10 +83,12 @@ then
 fi
 
 # adding few more comment on the log
-echo using pd binary : $pdbin
-echo "using pd binary : $pdbin" >> log.txt
-echo "pd version :" >> log.txt 
-$pdbin -version 2>> log.txt
+if [[ $debug = 1 ]]; then
+    echo using pd binary : $pdbin
+    echo "using pd binary : $pdbin" >> log.txt
+    echo "pd version :" >> log.txt 
+    $pdbin -version 2>> log.txt
+fi
 
 cd src
 
@@ -90,11 +97,18 @@ do_loop_download &
 pid_loop=$!
 
 # start main patch
+if [[ $debug = 1 ]]; then
 echo "STARTING main pd">>../log.txt
-$pdbin -noprefs -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 -send "debug "$debug"" -send "os linux" egregore.pd 2>>../log.txt
+    $pdbin -noprefs -stderr -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 -send "debug "$debug"" -send "os linux" egregore.pd 2>>../log.txt
+else
+    $pdbin -noprefs -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 -send "debug "$debug"" -send "os linux" egregore.pd 2
+fi
+
 
 # end background loop when man patch exit
 kill $pid_loop
 pkill -f abs/param_down_sub.pd
 
-echo "////////////////////////////// STOP: $(date)" >>../log.txt
+if [[ $debug = 1 ]]; then
+    echo "////////////////////////////// STOP: $(date)" >>../log.txt
+fi
