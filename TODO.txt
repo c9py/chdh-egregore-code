@@ -5,11 +5,9 @@ TODO
 
 GENERAL :
 ---------
-- faire une release 0.9
-- mise en forme texte atau pr inclusion release numerique
-- maj site web / liens code
+- mise en forme texte atau pr inclusion release numerique (jb)
+- mise en forme pdf carte (jb)
 - test usb
-- add irc link
 - add thanks
 
 PATCH CLIENT :
@@ -17,7 +15,7 @@ PATCH CLIENT :
 - positionner les fenetres proprement: live, config, engine, midi learn
 - virer log
 - tout verifier
-- gerer text caché au cas ou
+- gerer text caché au cas ou ( add irc link)
 - maj script windows
 
 PATCH SERVEUR :

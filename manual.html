@@ -11,8 +11,8 @@
 <h1>EGREGORE SOURCE - USER MANUAL</h1>
  * authors: chdh<br>
  * last version: <a href="http://www.chdh.net/egregore_source/doc/">www.chdh.net/egregore_source/doc/</a><br>
- * date: 2014-04-27<br>
- * version: 0.7<br>
+ * date: 2014-10-21<br>
+ * version: 0.9-BETA3<br>
 
 <p>This document present <b>egregore source</b>, an adaptation of the software used by chdh for the performance egregore in 2011-2013. It is based on five different audiovisual instruments that you can directly control. They will be played live remotely by chdh for a one time only performance.</p>
 <h2>TABLE OF CONTENTS</h2>
@@ -198,7 +198,10 @@ Download the last version at : <a href="http://sourceforge.net/projects/chdh-egr
 
 
 <h2 id="7.trouble">7.TROUBLESHOOTING</h2>
-
+* If the main window is displayed twice on osx 10.6+, you my need to protect the application saved state. Forbid your user to write in the directories (create them if needed): <br>
+<pre>  ~/Library/Saved Application State/org.puredata.savedState 
+  ~/Library/Saved Application State/org.puredata.pd.wish.savedState
+</pre>
 * If you have problem with your video settings and can't launch the application anymore, you can delete the config.txt file in the src folder. A new one with basic value will be generated. <br>
 * To watch the live performance the application need to be connected to Internet. If you see a message in the rendering window announcing the show everything is ok, otherwise check your firewall settings.<br>
 * There is a known problem in some version of Gem/Ubuntu where the window can't recreate itself. This doesn't allow you to easily modify the video settings. To do that, choose your settings, click save and relaunch the software.<br>
@@ -210,10 +213,6 @@ Download the last version at : <a href="http://sourceforge.net/projects/chdh-egr
 Visit the chdh website to have news and infos<br>
   <a href="http://www.chdh.net">http://www.chdh.net</a><br>
 <br>
-or contact us directly by mail<br>
-  info@chdh.net
-<br><br>
-
 	  
   </body>
 </html>
