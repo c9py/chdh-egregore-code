@@ -27,6 +27,10 @@ function do_loop_download {
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 cd $DIR
 
+# PREVENT RESUME
+defaults write org.puredata NSQuitAlwaysKeepsWindows -int 0
+defaults write org.puredata.pd.wish NSQuitAlwaysKeepsWindows -int 0
+
 # PRINT HARDWARE INFO TO LOG
 if [[ $debug = 1 ]]; then
     echo "////////////////////////////// START : $(date)" >> ../log.txt
