@@ -11,6 +11,8 @@ GENERAL :
 PATCH CLIENT :
 --------------
 - tout verifier
+- position des fader à l'initialisation
+- utilité des presets? les refaire
 
 PATCH SERVEUR :
 ---------------
