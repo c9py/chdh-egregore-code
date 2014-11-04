@@ -11,12 +11,12 @@ debug=0
 function do_loop_download {
     if [[ $debug = 0 ]]; then
         while [ 0 ]; do
-            ./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -noadc -nodac -nogui -send "debug "$debug"" -open "../../../../../abs/param_down_sub.pd"
+            ./src/bin/Pd-0.46-2.app/Contents/Resources/bin/pd -noprefs -noadc -nodac -nogui -send "debug "$debug"" -open "../../../../../abs/param_down_sub.pd"
         done
     else
         while [ 0 ]; do
             echo "STARTING param down sub pd">>../log.txt
-            ./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -noadc -nodac -nogui -send "debug "$debug"" -open "../../../../../abs/param_down_sub.pd" 2>> ../log.txt
+            ./src/bin/Pd-0.46-2.app/Contents/Resources/bin/pd -noprefs -noadc -nodac -nogui -send "debug "$debug"" -open "../../../../../abs/param_down_sub.pd" 2>> ../log.txt
             echo "////////////////////////////// CRASH"
             echo $(date)
             echo "CRASH : param_down_sub : $(date)">>../log.txt
@@ -46,9 +46,9 @@ pid_loop=$!
 # LAUNCH MAIN PATCH
 if [[ $debug = 1 ]]; then
     echo "STARTING main pd">>../log.txt
-    ./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -stderr -noprefs -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 1 -send "debug "$debug"" -send "os osx" -open "../../../../../egregore.pd" 2>> ../log.txt
+    ./src/bin/Pd-0.46-2.app/Contents/Resources/bin/pd -stderr -noprefs -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 1 -send "debug "$debug"" -send "os osx" -open "../../../../../egregore.pd" 2>> ../log.txt
 else
-    ./src/bin/Pd-0.45-3.app/Contents/Resources/bin/pd -noprefs -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 1 -send "debug "$debug"" -send "os osx" -open "../../../../../egregore.pd"
+    ./src/bin/Pd-0.46-2.app/Contents/Resources/bin/pd -noprefs -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 1 -send "debug "$debug"" -send "os osx" -open "../../../../../egregore.pd"
 fi
 
 # KILLALL WHEN FINISH
