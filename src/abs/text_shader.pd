@@ -1,4 +1,4 @@
-#N canvas 434 298 482 508 10;
+#N canvas 176 369 482 508 10;
 #X obj 34 117 inlet;
 #X obj 169 43 inlet;
 #X msg 254 136 size \$1;
@@ -14,7 +14,7 @@
 #X obj 54 167 loadbang;
 #X msg 54 189 quality 1 \, rectangle 0;
 #X obj 34 211 pix_texture;
-#N canvas 847 341 586 611 text2ascii 0;
+#N canvas 843 351 586 611 text2ascii 0;
 #X obj 36 11 inlet;
 #X obj 36 45 list prepend send;
 #X obj 53 99 loadbang;
@@ -59,7 +59,7 @@
 #X connect 18 0 19 0;
 #X connect 19 0 5 0;
 #X restore 211 94 pd text2ascii;
-#N canvas 627 303 554 621 lettre_shader 0;
+#N canvas 619 323 554 621 lettre_shader 0;
 #X obj 74 472 glsl_program;
 #X obj 147 371 pack 0 0;
 #X obj 168 306 change;
@@ -68,7 +68,7 @@
 #X obj 74 286 glsl_fragment;
 #X obj 124 149 bng 15 250 50 0 empty empty empty 0 -6 0 8 -262144 -1
 -1;
-#N canvas 0 50 450 300 load_shader 0;
+#N canvas 1 85 450 300 load_shader 0;
 #X obj 89 99 t b b;
 #X msg 119 126 0;
 #X obj 89 154 outlet;
@@ -131,7 +131,7 @@
 #X connect 0 0 19 0;
 #X connect 1 0 17 0;
 #X connect 2 0 16 1;
-#X connect 3 0 16 1;
+#X connect 3 0 14 0;
 #X connect 4 0 2 0;
 #X connect 5 0 6 0;
 #X connect 6 0 11 0;
