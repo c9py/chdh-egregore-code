@@ -6,7 +6,7 @@ LIBRARY_NAME = backport_from_0.46
 # add your .c source files, one object per file, to the SOURCES
 # variable, help files will be included automatically, and for GUI
 # objects, the matching .tcl file too
-SOURCES = x_list.c
+SOURCES = x_list.c x_net.c
 
 # list all pd objects (i.e. myobject.pd) files here, and their helpfiles will
 # be included automatically
