@@ -1,6 +1,6 @@
 REM egregore launching script
 REM chdh - 2013
-cd Pd-0.45-3.win
+cd Pd-0.46-2.win
 cd bin
 IF %1=="1" echo log2 > ../../../../log2.txt
 
