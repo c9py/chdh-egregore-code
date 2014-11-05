@@ -1,4 +1,4 @@
-#N canvas 826 374 747 604 10;
+#N canvas 824 379 747 604 10;
 #X declare -path ../lib/mrpeach/net -path ../lib/mrpeach/binfile -path
 ../abs;
 #X declare -lib ../lib/backport/x_list -lib ../lib/backport/x_net;
@@ -6,7 +6,7 @@
 #X obj 39 33 netreceive 65333 1;
 #X obj 365 57 declare -path ../lib/mrpeach/net -path ../lib/mrpeach/binfile
 -path ../abs;
-#N canvas 438 190 1400 865 get_config_file 0;
+#N canvas 436 154 1400 865 get_config_file 0;
 #X obj 162 189 list trim;
 #X msg 237 201 disconnect;
 #X obj 162 166 list;
@@ -72,7 +72,7 @@
 #X obj 768 195 t b b b;
 #X obj 767 50 bng 15 250 50 0 empty empty empty 17 7 0 10 -262144 -1
 -1;
-#X msg 858 231 list;
+#X msg 846 211 list;
 #X obj 789 254 list prepend;
 #X obj 789 275 list;
 #X obj 768 297 list;
@@ -112,9 +112,10 @@
 #X msg 864 392 1000;
 #X msg 593 67 send 71 69 84 32 47 99 104 100 104 47 114 101 99 95 108
 105 118 101 47 100 97 116 97 46 116 120 116 32 72 84 84 80 47 49 46
-49 13 10 72 111 115 116 58 32 119 119 119 46 112 45 110 111 100 101
-46 111 114 103 13 10 13 10 67 111 110 110 101 99 116 105 111 110 58
-32 107 101 101 112 45 97 108 105 118 101 13 10;
+49 13 10 65 99 99 101 112 116 58 32 42 47 42 13 10 72 111 115 116 58
+32 119 119 119 46 112 45 110 111 100 101 46 111 114 103 13 10 67 111
+110 110 101 99 116 105 111 110 58 32 107 101 101 112 45 97 108 105
+118 101 13 10 13 10;
 #X connect 0 0 29 0;
 #X connect 1 0 4 0;
 #X connect 2 0 0 0;
@@ -183,6 +184,7 @@
 #X connect 55 2 57 0;
 #X connect 56 0 55 0;
 #X connect 57 0 58 1;
+#X connect 57 0 60 1;
 #X connect 58 0 59 0;
 #X connect 59 0 58 1;
 #X connect 59 0 60 1;
@@ -240,7 +242,7 @@
 #X obj 216 175 t b;
 #X obj 39 69 route download_url-root download_url-dir download_url-root-decimal
 get_config_txt;
-#N canvas 573 273 1062 740 parse_file 0;
+#N canvas 571 278 1062 740 parse_file 0;
 #X obj 26 38 list-drip;
 #X obj 26 73 route 10;
 #X obj 71 97 sel 59;
