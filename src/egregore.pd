@@ -1,4 +1,4 @@
-#N canvas 285 271 581 583 10;
+#N canvas 520 137 581 583 10;
 #X declare declare -lib lib/Gem/l_386/Gem -lib lib/Gem/l_686/Gem -lib
 ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem -path abs
 -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path
@@ -49,9 +49,9 @@ lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 21 256;
+-1 -262144 -262144 19 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 0 256;
+10 -1 -262144 -262144 4 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -834,10 +834,10 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 8 45 bng 15 250 50 0 dowload_live2 empty empty 17 7 0 10 -262144
 -1 -1;
 #X text 27 45 click here to download;
-#X floatatom 59 66 5 0 0 0 - written_file -;
+#X floatatom 59 66 5 0 0 0 - written_file -, f 5;
 #X text 10 65 file no;
 #X text 96 66 /;
-#X floatatom 107 66 5 0 0 0 - init_cfg_current -;
+#X floatatom 107 66 5 0 0 0 - init_cfg_current -, f 5;
 #X restore 333 206 pd live2;
 #X obj 175 80 r init_cfg_live;
 #X msg 100 251 \; pd-live\$1 vis 1;

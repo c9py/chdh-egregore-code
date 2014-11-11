@@ -11,7 +11,6 @@ GENERAL :
 PATCH CLIENT :
 --------------
 - tout verifier
-- position des fader à l'initialisation
 - faire selection sortie audio pour windows
 
 PATCH SERVEUR :
