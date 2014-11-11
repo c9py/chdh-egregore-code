@@ -1,4 +1,4 @@
-SUBDIRS = mrpeach/net mrpeach/binfile iem_tab/src share_mem pmpd nusmuk-utils nusmuk-audio rendu_egregore
+SUBDIRS = backport mrpeach/binfile iem_tab/src share_mem pmpd nusmuk-utils nusmuk-audio rendu_egregore
 
 .PHONY: all clean
 
