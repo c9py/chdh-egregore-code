@@ -33,12 +33,12 @@ void rendu_egregore_color(t_rendu_egregore *x, t_symbol *dstX, t_symbol *dstY)
 			{
 				vec[21*i+j].w_float = 1;
 			}
-				vec[21*(i+1)].w_float = 0;
+            vec[21*(i+1)].w_float = 0;
 		}
 		garray_redraw(a);
 	}
 
-// compute dstX (color Red)
+// compute dstY (color Green and blue)
 	if (!(a = (t_garray *)pd_findbyclass(dstY, garray_class)))
 		pd_error(x, "%s: no such array", dstY->s_name);
 	else if (!garray_getfloatwords(a, &vecsize, &vec))
@@ -55,12 +55,10 @@ void rendu_egregore_color(t_rendu_egregore *x, t_symbol *dstX, t_symbol *dstY)
 				else
 					vec[21*i+j].w_float = 0;
 			}
-				vec[21*(i+1)].w_float = 0;
+            vec[21*(i+1)].w_float = 0;
 		}
 		garray_redraw(a);
 	}
-
-
 }
 
 void rendu_egregore_update(t_rendu_egregore *x, t_symbol *srcX, t_symbol *srcY, t_symbol *dstX, t_symbol *dstY)
@@ -81,24 +79,26 @@ void rendu_egregore_update(t_rendu_egregore *x, t_symbol *srcX, t_symbol *srcY, 
 		pd_error(x, "%s: no such array", srcX->s_name);
 	else if (!garray_getfloatwords(a, &vecsize, &vec))
 		pd_error(x, "%s: bad template for tabread", srcX->s_name);
-	else {
+	else 
+    {
 		taille_max = min(377,vecsize);
 		// post("i=%d", index_max);
 		for (i=0; i<taille_max; i++)
 			x->dataX[x->t][i] = vec[i].w_float;
-		}
+    }
 
 // copy srxY to dataY[t]
 	if (!(a = (t_garray *)pd_findbyclass(srcY, garray_class)))
 		pd_error(x, "%s: no such array", srcY->s_name);
 	else if (!garray_getfloatwords(a, &vecsize, &vec))
 		pd_error(x, "%s: bad template for tabread", srcY->s_name);
-	else {
+	else 
+    {
 		taille_max = min(377,vecsize);
 		// post("i=%d", index_max);
 		for (i=0; i<taille_max; i++)
 			x->dataY[x->t][i] = vec[i].w_float;
-		}
+    }
 
 // compute dstX
 	if (!(a = (t_garray *)pd_findbyclass(dstX, garray_class)))
@@ -153,7 +153,6 @@ void rendu_egregore_update(t_rendu_egregore *x, t_symbol *srcX, t_symbol *srcY, 
 		}
 		garray_redraw(a);
 	}
-
 }
 
 t_class *rendu_egregore_class;
@@ -172,8 +171,7 @@ void *rendu_egregore_new(void)
 void rendu_egregore_setup(void)
 {
     post("rendu_egregore : loading external");
-    rendu_egregore_class = class_new(gensym("rendu_egregore"), (t_newmethod)rendu_egregore_new, 0,
-    	sizeof(t_rendu_egregore), 0, 0);
+    rendu_egregore_class = class_new(gensym("rendu_egregore"), (t_newmethod)rendu_egregore_new, 0, sizeof(t_rendu_egregore), 0, 0);
     class_addmethod(rendu_egregore_class, (t_method)rendu_egregore_update, gensym("update"), A_DEFSYMBOL, A_DEFSYMBOL, A_DEFSYMBOL, A_DEFSYMBOL, 0);
     class_addmethod(rendu_egregore_class, (t_method)rendu_egregore_color, gensym("color"), A_DEFSYMBOL, A_DEFSYMBOL, 0);
 }
