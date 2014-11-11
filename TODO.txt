@@ -12,7 +12,7 @@ PATCH CLIENT :
 --------------
 - tout verifier
 - position des fader à l'initialisation
-- utilité des presets? les refaire
+- faire selection sortie audio pour windows
 
 PATCH SERVEUR :
 ---------------
