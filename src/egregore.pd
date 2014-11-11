@@ -1,13 +1,13 @@
-#N canvas 520 137 581 583 10;
+#N canvas 374 173 581 583 10;
+#X declare -stdpath extra/Gem;
+#X declare -lib lib/backport/x_list;
+#X declare -lib lib/backport/x_net;
 #X declare declare -lib lib/Gem/l_386/Gem -lib lib/Gem/l_686/Gem -lib
 ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem -path abs
 -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path
 lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab
--path lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path
-lib/mrpeach/binfile;
-#X declare -stdpath extra/Gem;
-#X declare -lib lib/backport/x_list;
-#X declare -lib lib/backport/x_net;
+-path lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/binfile
+;
 #X obj 5 4 cnv 15 570 575 empty empty egregore 5 8 0 14 -1 -228856
 0;
 #X obj 292 299 cnv 15 277 248 empty empty empty 20 12 0 14 -191407
@@ -49,9 +49,9 @@ lib/mrpeach/binfile;
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 19 256;
+-1 -262144 -262144 29 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 4 256;
+10 -1 -262144 -262144 8 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -130,8 +130,8 @@ lib/mrpeach/binfile;
 #X restore 341 554 pd config_button;
 #N canvas 526 136 450 300 config_button 0;
 #X obj 100 148 t b;
-#N canvas 49 737 200 318 engine 0;
-#N canvas 154 420 849 560 initialisation 0;
+#N canvas 47 737 200 318 engine 0;
+#N canvas 436 459 849 560 initialisation 0;
 #X obj 127 264 loadbang;
 #X obj 127 313 delay 100;
 #X obj 48 235 s gemwin;
@@ -163,17 +163,17 @@ symbol chaos \;;
 -1;
 #X obj 51 313 delay 1000;
 #X obj 127 335 t b b b b b b;
-#X obj 45 17 declare declare -lib lib/Gem/l_386/Gem -lib lib/Gem/l_686/Gem
--lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem -path
-abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path
-lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab
--path lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/net -path
-lib/mrpeach/binfile;
 #X text 605 22 only for recent Gem release;
 #X text 642 47 for linux pd version < 0.46;
 #X obj 431 20 declare -stdpath extra/Gem;
 #X obj 431 47 declare -lib lib/backport/x_list;
 #X obj 431 67 declare -lib lib/backport/x_net;
+#X obj 45 17 declare declare -lib lib/Gem/l_386/Gem -lib lib/Gem/l_686/Gem
+-lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem -path
+abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path
+lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab
+-path lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/binfile
+;
 #X connect 0 0 1 0;
 #X connect 0 0 23 0;
 #X connect 1 0 24 0;
