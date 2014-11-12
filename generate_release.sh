@@ -110,7 +110,7 @@ sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/README.txt
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/egregore_linux.sh
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/egregore_osx.sh
 mv egregore_source_"$VERSION"_windows/A.Egregore_software/egregore_windows.bat egregore_source_"$VERSION"_windows/A.Egregore_software/egregore.bat
-sudo rm -rf egregore_source_"$VERSION"_windows/A.Egregore_software/src/bin/Pd-0.46-2.app
+sudo rm -rf egregore_source_"$VERSION"_windows/A.Egregore_software/src/bin/Pd-*.app
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/src/lib/*/*.pd_darwin 
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/src/lib/*/*.l_i386
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/src/lib/*/*.l_ia64
@@ -131,7 +131,7 @@ cp -r egregore_source_"$VERSION"_all/* egregore_source_"$VERSION"_osx/A.Egregore
 sudo rm egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/egregore_linux.sh
 sudo rm egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/egregore_windows.bat
 mv egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/egregore_osx.sh egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/script
-sudo rm -rf egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/src/bin/Pd-0.46-2.win
+sudo rm -rf egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/src/bin/Pd-*.win
 sudo rm egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/src/bin/egregore_windows2.bat
 sudo rm egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/src/lib/*/*.dll
 sudo rm egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/src/lib/*/*.l_i386
