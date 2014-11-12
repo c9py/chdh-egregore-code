@@ -2,5 +2,5 @@
 *.a
 data/data-*.txt
 *~
-src/config.txt
+data/config.txt
 log.txt
