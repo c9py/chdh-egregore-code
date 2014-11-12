@@ -49,9 +49,9 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 29 256;
+-1 -262144 -262144 14 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 8 256;
+10 -1 -262144 -262144 3 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -130,7 +130,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X restore 341 554 pd config_button;
 #N canvas 526 136 450 300 config_button 0;
 #X obj 100 148 t b;
-#N canvas 47 737 200 318 engine 0;
+#N canvas 119 542 200 318 engine 0;
 #N canvas 436 459 849 560 initialisation 0;
 #X obj 127 264 loadbang;
 #X obj 127 313 delay 100;
@@ -381,8 +381,8 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 67 245 list prepend;
 #X obj 37 27 r write_preset;
 #X obj 37 61 t f b b b b;
-#X msg 37 382 write ../src/presets/preset\$1.txt;
 #X msg 20 433 \; preset\$1 color 1 0 0;
+#X msg 37 382 write ../data/presets/preset\$1.txt;
 #X connect 0 0 28 0;
 #X connect 1 0 6 0;
 #X connect 2 0 26 0;
@@ -422,14 +422,14 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X connect 48 0 14 0;
 #X connect 49 0 45 0;
 #X connect 50 0 51 0;
-#X connect 51 0 52 0;
 #X connect 51 0 53 0;
+#X connect 51 0 52 0;
 #X connect 51 1 47 0;
 #X connect 51 2 43 0;
 #X connect 51 3 44 0;
 #X connect 51 3 49 1;
 #X connect 51 4 48 0;
-#X connect 52 0 14 0;
+#X connect 53 0 14 0;
 #X restore 23 15 pd write_preset _____;
 #N canvas 617 294 450 300 read_preset 0;
 #X obj 38 124 textfile;
@@ -578,7 +578,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X connect 28 3 26 0;
 #X restore 38 177 pd parse_text_file;
 #X obj 38 35 r read_preset;
-#X msg 38 90 read ../src/presets/preset\$1.txt \, rewind \, bang;
+#X msg 38 90 read ../data/presets/preset\$1.txt \, rewind \, bang;
 #X connect 0 0 1 0;
 #X connect 2 0 3 0;
 #X connect 3 0 0 0;
@@ -591,7 +591,6 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 43 132 f 0;
 #X msg 87 102 0;
 #X obj 43 233 textfile;
-#X msg 43 199 read ../src/presets/preset\$1.txt \, rewind \, bang;
 #X obj 43 300 f;
 #X obj 43 252 route egregore_data;
 #X msg 43 327 \; preset\$1 color 1 0 0;
@@ -600,23 +599,25 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 127 161 + 1;
 #X obj 43 159 t f f f;
 #X obj 43 274 t b;
+#X msg 43 199 read ../data/presets/preset\$1.txt \, rewind \, bang
+;
 #X connect 0 0 2 0;
 #X connect 1 0 4 0;
 #X connect 2 0 3 0;
 #X connect 2 1 5 0;
 #X connect 3 0 1 0;
-#X connect 4 0 13 0;
+#X connect 4 0 12 0;
 #X connect 5 0 4 1;
-#X connect 6 0 9 0;
-#X connect 7 0 6 0;
-#X connect 8 0 10 0;
-#X connect 9 0 14 0;
-#X connect 11 0 2 0;
-#X connect 12 0 4 1;
+#X connect 6 0 8 0;
+#X connect 7 0 9 0;
+#X connect 8 0 13 0;
+#X connect 10 0 2 0;
+#X connect 11 0 4 1;
+#X connect 12 0 14 0;
+#X connect 12 1 7 1;
+#X connect 12 2 11 0;
 #X connect 13 0 7 0;
-#X connect 13 1 8 1;
-#X connect 13 2 12 0;
-#X connect 14 0 8 0;
+#X connect 14 0 6 0;
 #X restore 23 55 pd list_preset ______;
 #X restore 4 252 pd presets __________________;
 #X obj 4 291 midi_learn __________________;

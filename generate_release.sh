@@ -24,6 +24,7 @@ echo "///////////////// CLEAN in egregore_source_"$VERSION"_all"
 sudo rm -rf egregore_source_"$VERSION"_all/.git egregore_source_"$VERSION"_all/.gitignore
 sudo rm egregore_source_"$VERSION"_all/TODO.txt
 sudo rm egregore_source_"$VERSION"_all/data/data*.txt
+sudo rm egregore_source_"$VERSION"_all/data/null.txt
 sudo rm egregore_source_"$VERSION"_all/data/config.txt
 echo "custom_size 1920 1080" >> egregore_source_"$VERSION"_all/data/config.txt
 echo "custom_offset 100 30" >> egregore_source_"$VERSION"_all/data/config.txt
@@ -43,11 +44,11 @@ sudo rm -f egregore_source_"$VERSION"_all/*/*/.DS_Store
 sudo rm -f egregore_source_"$VERSION"_all/*/*/*/.DS_Store
 sudo rm -f egregore_source_"$VERSION"_all/*/*/*/*/.DS_Store
 sudo rm -f egregore_source_"$VERSION"_all/*/*/*/*/*/.DS_Store
-for FILE in egregore_source_"$VERSION"_all/src/presets/preset*.txt
+for FILE in egregore_source_"$VERSION"_all/data/presets/preset*.txt
 do
  echo "" > $FILE
 done
-
+sudo chmod -R 777 egregore_source_"$VERSION"_all/data
 #echo "///////////////// ZIP egregore_source_"$VERSION"_all"
 #zip -rq egregore_source_"$VERSION"_all.zip egregore_source_"$VERSION"_all
 
