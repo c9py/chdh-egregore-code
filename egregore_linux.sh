@@ -5,6 +5,12 @@
 # change to debug=1 to have informations in log.txt
 debug=0
 
+# add user command line option to start pd
+USER_OPTION=""
+# example :
+#USER_OPTION="-alsa"
+
+
 
 userpd=null
 # uncomment one of the next line to force a specific command to start pd
@@ -99,9 +105,9 @@ pid_loop=$!
 # start main patch
 if [[ $debug = 1 ]]; then
 echo "STARTING main pd">>../log.txt
-    $pdbin -noprefs -stderr -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 -send "debug "$debug"" -send "os linux" egregore.pd 2>>../log.txt
+    $pdbin -noprefs -stderr -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 $USER_OPTION -send "debug "$debug"" -send "os linux" egregore.pd 2>>../log.txt
 else
-    $pdbin -noprefs -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 -send "debug "$debug"" -send "os linux" egregore.pd
+    $pdbin -noprefs -lib Gem -r 48000 -noadc -audiobuf 50 -blocksize 128 -midiindev 0,1,2 $USER_OPTION -send "debug "$debug"" -send "os linux" egregore.pd
 fi
 
 
