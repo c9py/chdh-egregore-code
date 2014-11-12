@@ -49,7 +49,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 186 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 238 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 14 256;
+-1 -262144 -262144 15 256;
 #X obj 271 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
 10 -1 -262144 -262144 3 256;
 #X obj 123 57 f;
@@ -583,7 +583,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X connect 2 0 3 0;
 #X connect 3 0 0 0;
 #X restore 23 35 pd read_preset ______;
-#N canvas 567 196 453 377 list_preset 0;
+#N canvas 148 85 463 440 list_preset 0;
 #X obj 43 17 r lb4;
 #X obj 43 101 until;
 #X obj 43 48 t b b;
@@ -601,6 +601,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 43 274 t b;
 #X msg 43 199 read ../data/presets/preset\$1.txt \, rewind \, bang
 ;
+#X msg 181 328 \; preset\$1 color 21 0 0;
 #X connect 0 0 2 0;
 #X connect 1 0 4 0;
 #X connect 2 0 3 0;
@@ -615,6 +616,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X connect 11 0 4 1;
 #X connect 12 0 14 0;
 #X connect 12 1 7 1;
+#X connect 12 1 15 0;
 #X connect 12 2 11 0;
 #X connect 13 0 7 0;
 #X connect 14 0 6 0;
@@ -625,7 +627,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X restore 100 61 pd engine;
 #X msg 100 220 \; pd-engine vis 1;
 #X obj 100 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
--1 -1 1;
+-1 -1 0;
 #X obj 108 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 100 100 cnv 15 44 18 empty empty empty 20 12 0 14 -262144 -66577
@@ -916,7 +918,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #N canvas 50 417 604 324 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 4 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 109 100 hradio 18 1 0 4 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 100 100 cnv 15 81 18 empty empty empty 20 12 0 14 -262144 -66577
@@ -924,7 +926,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 101 101 cnv 15 79 16 empty empty USER_PRESET 5 9 0 10 -1 -228856
 0;
 #X msg 100 251 \; pd-user_preset vis 1;
-#N canvas 634 199 220 149 user_preset 0;
+#N canvas 952 201 220 149 user_preset 0;
 #X obj 9 8 cnv 15 200 130 empty empty empty 20 12 0 14 -1 -66577 0
 ;
 #X obj 18 18 cnv 15 180 50 empty empty READ_LOCAL_PRESET 10 10 0 12
@@ -933,31 +935,31 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 100 100 bng 15 250 50 0 empty preset0 empty 17 7 0 10 -166441
 -262144 -262144;
 #X msg 100 127 0;
-#X obj 115 100 bng 15 250 50 0 empty preset1 empty 17 7 0 10 -166441
+#X obj 115 100 bng 15 250 50 0 empty preset1 empty 17 7 0 10 -99865
 -262144 -262144;
 #X msg 115 147 1;
-#X obj 130 100 bng 15 250 50 0 empty preset2 empty 17 7 0 10 -166441
+#X obj 130 100 bng 15 250 50 0 empty preset2 empty 17 7 0 10 -99865
 -262144 -262144;
-#X obj 145 100 bng 15 250 50 0 empty preset3 empty 17 7 0 10 -166441
+#X obj 145 100 bng 15 250 50 0 empty preset3 empty 17 7 0 10 -99865
 -262144 -262144;
 #X msg 130 127 2;
 #X msg 145 147 3;
-#X obj 160 100 bng 15 250 50 0 empty preset4 empty 17 7 0 10 -166441
+#X obj 160 100 bng 15 250 50 0 empty preset4 empty 17 7 0 10 -99865
 -262144 -262144;
 #X obj 175 100 bng 15 250 50 0 empty preset5 empty 17 7 0 10 -99865
--1 -1;
+-262144 -262144;
 #X obj 190 100 bng 15 250 50 0 empty preset6 empty 17 7 0 10 -99865
--1 -1;
+-262144 -262144;
 #X obj 205 100 bng 15 250 50 0 empty preset7 empty 17 7 0 10 -99865
--1 -1;
+-262144 -262144;
 #X msg 160 127 4;
 #X msg 175 147 5;
 #X msg 190 127 6;
 #X msg 205 147 7;
 #X obj 220 100 bng 15 250 50 0 empty preset8 empty 17 7 0 10 -99865
--1 -1;
+-262144 -262144;
 #X obj 235 100 bng 15 250 50 0 empty preset9 empty 17 7 0 10 -99865
--1 -1;
+-262144 -262144;
 #X msg 220 127 8;
 #X msg 235 147 9;
 #X obj 102 197 s read_preset;
@@ -997,31 +999,31 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 100 100 bng 15 250 50 0 empty preset0 empty 17 7 0 10 -166441
 -262144 -262144;
 #X msg 100 127 0;
-#X obj 115 100 bng 15 250 50 0 empty preset1 empty 17 7 0 10 -166441
+#X obj 115 100 bng 15 250 50 0 empty preset1 empty 17 7 0 10 -99865
 -262144 -262144;
 #X msg 115 147 1;
-#X obj 130 100 bng 15 250 50 0 empty preset2 empty 17 7 0 10 -166441
+#X obj 130 100 bng 15 250 50 0 empty preset2 empty 17 7 0 10 -99865
 -262144 -262144;
-#X obj 145 100 bng 15 250 50 0 empty preset3 empty 17 7 0 10 -166441
+#X obj 145 100 bng 15 250 50 0 empty preset3 empty 17 7 0 10 -99865
 -262144 -262144;
 #X msg 130 127 2;
 #X msg 145 147 3;
-#X obj 160 100 bng 15 250 50 0 empty preset4 empty 17 7 0 10 -166441
+#X obj 160 100 bng 15 250 50 0 empty preset4 empty 17 7 0 10 -99865
 -262144 -262144;
 #X obj 175 100 bng 15 250 50 0 empty preset5 empty 17 7 0 10 -99865
--1 -1;
+-262144 -262144;
 #X obj 190 100 bng 15 250 50 0 empty preset6 empty 17 7 0 10 -99865
--1 -1;
+-262144 -262144;
 #X obj 205 100 bng 15 250 50 0 empty preset7 empty 17 7 0 10 -99865
--1 -1;
+-262144 -262144;
 #X msg 160 127 4;
 #X msg 175 147 5;
 #X msg 190 127 6;
 #X msg 205 147 7;
 #X obj 220 100 bng 15 250 50 0 empty preset8 empty 17 7 0 10 -99865
--1 -1;
+-262144 -262144;
 #X obj 235 100 bng 15 250 50 0 empty preset9 empty 17 7 0 10 -99865
--1 -1;
+-262144 -262144;
 #X msg 220 127 8;
 #X msg 235 147 9;
 #X obj 102 197 s write_preset;
