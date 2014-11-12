@@ -23,6 +23,7 @@ cp -r ../chdh-egregore egregore_source_"$VERSION"_all
 echo "///////////////// CLEAN in egregore_source_"$VERSION"_all"
 sudo rm -rf egregore_source_"$VERSION"_all/.git egregore_source_"$VERSION"_all/.gitignore
 sudo rm egregore_source_"$VERSION"_all/TODO.txt
+sudo rm egregore_source_"$VERSION"_all/duplicate_iso.txt
 sudo rm egregore_source_"$VERSION"_all/data/data*.txt
 sudo rm egregore_source_"$VERSION"_all/data/null.txt
 sudo rm egregore_source_"$VERSION"_all/data/config.txt
