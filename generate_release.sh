@@ -2,7 +2,7 @@
 # generate release
 # edit VERSION
 
-VERSION='1.0-RC2'
+VERSION='1.0-RC3'
 
 cd ../chdh-egregore-release
 
@@ -91,13 +91,15 @@ sudo rm egregore_source_"$VERSION"_linux/A.Egregore_software/LICENSE.txt
 sudo rm egregore_source_"$VERSION"_linux/A.Egregore_software/README.txt
 sudo rm egregore_source_"$VERSION"_linux/A.Egregore_software/egregore_windows.bat
 sudo rm egregore_source_"$VERSION"_linux/A.Egregore_software/egregore_osx.sh
-mv egregore_source_"$VERSION"_linux/A.Egregore_software/egregore_linux.sh egregore_source_"$VERSION"_linux/A.Egregore_software/egregore.sh
+mv egregore_source_"$VERSION"_linux/A.Egregore_software/egregore_linux.sh egregore_source_"$VERSION"_linux/A.Egregore_software/egregore_source.sh
 sudo rm -r egregore_source_"$VERSION"_linux/A.Egregore_software/src/bin/*
 sudo rm -r egregore_source_"$VERSION"_linux/A.Egregore_software/src/lib/Gem
 sudo rm egregore_source_"$VERSION"_linux/A.Egregore_software/src/lib/*/*.pd_darwin 
 sudo rm egregore_source_"$VERSION"_linux/A.Egregore_software/src/lib/*/*.dll
 sudo rm egregore_source_"$VERSION"_linux/A.Egregore_software/src/lib/*/*/*.pd_darwin 
 sudo rm egregore_source_"$VERSION"_linux/A.Egregore_software/src/lib/*/*/*.dll
+sudo chmod -R 777 egregore_source_"$VERSION"_linux/A.Egregore_software/data
+sudo chmod -R 777 egregore_source_"$VERSION"_linux/C.Sources/src/bin/Pd-*.app
 echo "///////////////// TAR egregore_source_"$VERSION"_linux"
 tar -zcf egregore_source_"$VERSION"_linux.tar.gz egregore_source_"$VERSION"_linux/ > /dev/null
 
@@ -111,7 +113,7 @@ sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/LICENSE.txt
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/README.txt
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/egregore_linux.sh
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/egregore_osx.sh
-mv egregore_source_"$VERSION"_windows/A.Egregore_software/egregore_windows.bat egregore_source_"$VERSION"_windows/A.Egregore_software/egregore.bat
+mv egregore_source_"$VERSION"_windows/A.Egregore_software/egregore_windows.bat egregore_source_"$VERSION"_windows/A.Egregore_software/egregore_source.bat
 sudo rm -rf egregore_source_"$VERSION"_windows/A.Egregore_software/src/bin/Pd-*.app
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/src/lib/*/*.pd_darwin 
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/src/lib/*/*.l_i386
@@ -119,6 +121,10 @@ sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/src/lib/*/*.l_ia6
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/src/lib/*/*/*.pd_darwin 
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/src/lib/*/*/*.l_i386
 sudo rm egregore_source_"$VERSION"_windows/A.Egregore_software/src/lib/*/*/*.l_ia64
+sudo chmod -R 777 egregore_source_"$VERSION"_windows/A.Egregore_software/data
+sudo chmod -R 777 egregore_source_"$VERSION"_windows/C.Sources/src/bin/Pd-*.app
+
+
 echo "///////////////// ZIP egregore_source_"$VERSION"_windows"
 zip -rq egregore_source_"$VERSION"_windows.zip egregore_source_"$VERSION"_windows
 
@@ -141,7 +147,7 @@ sudo rm egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/C
 sudo rm egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/src/lib/*/*/*.dll
 sudo rm egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/src/lib/*/*/*.l_i386
 sudo rm egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/src/lib/*/*/*.l_ia64
-#cp egregore_source_"$VERSION"_all/README.txt egregore_source_"$VERSION"_osx/
+sudo chmod -R 777 egregore_source_"$VERSION"_osx/A.Egregore_software/egregore_source.app/Contents/Resources/data
 cp egregore_source_"$VERSION"_all/manual.html egregore_source_"$VERSION"_osx/A.Egregore_software
 sed 's/src\/doc/egregore_source.app\/Contents\/Resources\/src\/doc/' egregore_source_"$VERSION"_osx/A.Egregore_software/manual.html > egregore_source_"$VERSION"_osx/A.Egregore_software/test.html
 rm egregore_source_"$VERSION"_osx/A.Egregore_software/manual.html
