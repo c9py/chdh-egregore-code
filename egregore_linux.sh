@@ -5,11 +5,8 @@
 # change to debug=1 to have informations in log.txt
 debug=0
 
-# add user command line option to start pd
-USER_OPTION=""
-# example :
-#USER_OPTION="-alsa"
-
+# add user command line option to start pd, change to -jack if needed
+USER_OPTION="-alsa"
 
 
 userpd=null
