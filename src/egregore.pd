@@ -1,4 +1,4 @@
-#N canvas 2070 123 581 583 10;
+#N canvas 276 184 581 583 10;
 #X declare -stdpath extra/Gem;
 #X declare -lib lib/backport/x_list;
 #X declare -lib lib/backport/x_net;
@@ -49,9 +49,9 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 180 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 232 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 22 256;
+-1 -262144 -262144 44 256;
 #X obj 265 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 7 256;
+10 -1 -262144 -262144 8 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -130,7 +130,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X restore 341 554 pd config_button;
 #N canvas 526 136 450 300 config_button 0;
 #X obj 100 148 t b;
-#N canvas 119 542 200 318 engine 0;
+#N canvas 209 714 200 318 engine 0;
 #N canvas 436 459 849 560 initialisation 0;
 #X obj 127 264 loadbang;
 #X obj 127 313 delay 100;
@@ -199,7 +199,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 4 89 egregore_server nusmuk ______;
 #X obj 4 69 egregore_metro ______________;
 #X obj 4 109 egregore_dac;
-#N canvas 295 451 450 300 instruments_______________ 0;
+#N canvas 293 456 450 300 instruments_______________ 0;
 #X obj 15 35 instruments/mouches/mouches mouches 1;
 #X obj 15 55 instruments/emergence/emergence emergence 2;
 #X obj 15 74 instruments/fluide/fluide fluide 3;
@@ -212,15 +212,13 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 4 191 param_down __________________;
 #X obj 4 211 param_read __________________;
 #X obj 4 231 text_display ________________;
-#N canvas 584 216 699 477 save_preset_old___________ 0;
-#X obj 16 34 vradio 15 1 0 6 empty empty empty 0 -6 0 8 -66577 -262144
--262144 0;
+#N canvas 823 525 699 477 save_preset_old___________ 0;
+#X obj 16 34 vradio 15 1 0 7 empty empty empty 0 -6 0 8 -66577 -262144
+-262144 5;
 #X text 36 32 1;
 #X text 36 48 2;
 #X text 36 64 3;
-#X text 36 78 4;
-#X text 36 93 5;
-#N canvas 698 305 499 287 store 0;
+#N canvas 696 310 499 287 store 0;
 #X obj 8 260 s chdh_pre;
 #X obj 8 13 inlet;
 #X obj 40 186 r \$0-nom_patch;
@@ -252,10 +250,9 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X connect 11 0 12 0;
 #X connect 12 0 14 0;
 #X connect 13 0 5 0;
-#X restore 16 144 pd store;
-#X text 50 110 default;
-#X obj 128 152 s \$0-not_save;
-#X obj 128 27 vradio 15 1 0 8 empty empty empty 0 -6 0 8 -66577 -262144
+#X restore 16 154 pd store;
+#X obj 138 152 s \$0-not_save;
+#X obj 138 27 vradio 15 1 0 8 empty empty empty 0 -6 0 8 -66577 -262144
 -262144 0;
 #X text 17 12 save preset;
 #X text 35 111 6;
@@ -273,24 +270,39 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X msg 403 150 0 1 0 0 0 0;
 #X msg 321 150 1 0 0 0 0 0;
 #X msg 239 149 0 0 0 0 0 1;
-#X connect 0 0 6 0;
-#X connect 9 0 8 0;
-#X connect 12 0 13 1;
-#X connect 13 0 14 0;
-#X connect 14 0 15 0;
-#X connect 15 0 16 0;
-#X connect 17 0 13 0;
-#X connect 18 0 25 0;
-#X connect 19 0 24 0;
-#X connect 20 0 23 0;
-#X connect 21 0 22 0;
-#X connect 22 0 17 0;
-#X connect 23 0 17 0;
-#X connect 24 0 17 0;
-#X connect 25 0 17 0;
+#X obj 28 302 s \$0-nom_patch;
+#X msg 38 215 symbol emergence;
+#X msg 28 195 symbol mouches;
+#X msg 48 235 symbol chaos;
+#X msg 58 255 symbol morphing;
+#X msg 68 275 symbol fluide;
+#X text 35 125 initialisation;
+#X text 50 110 0 (rien);
+#X text 36 78 not used;
+#X text 36 93 not used;
+#X connect 0 0 4 0;
+#X connect 6 0 5 0;
+#X connect 9 0 10 1;
+#X connect 10 0 11 0;
+#X connect 11 0 12 0;
+#X connect 12 0 13 0;
+#X connect 14 0 10 0;
+#X connect 15 0 22 0;
+#X connect 16 0 21 0;
+#X connect 17 0 20 0;
+#X connect 18 0 19 0;
+#X connect 19 0 14 0;
+#X connect 20 0 14 0;
+#X connect 21 0 14 0;
+#X connect 22 0 14 0;
+#X connect 24 0 23 0;
+#X connect 25 0 23 0;
+#X connect 26 0 23 0;
+#X connect 27 0 23 0;
+#X connect 28 0 23 0;
 #X restore 4 271 pd save_preset_old___________;
-#N canvas 262 462 243 133 presets 0;
-#N canvas 195 85 1113 554 write_preset 0;
+#N canvas 256 561 243 133 presets 0;
+#N canvas 189 100 1113 554 write_preset 0;
 #X obj 331 -60 r chdh_post;
 #X msg 399 303 \$2 \$1;
 #X obj 399 165 list trim;
@@ -431,7 +443,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X connect 51 4 48 0;
 #X connect 53 0 14 0;
 #X restore 23 15 pd write_preset _____;
-#N canvas 617 294 450 300 read_preset 0;
+#N canvas 613 304 450 300 read_preset 0;
 #X obj 38 124 textfile;
 #N canvas 0 50 756 456 parse_text_file 0;
 #X obj 96 32 inlet;
@@ -583,7 +595,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X connect 2 0 3 0;
 #X connect 3 0 0 0;
 #X restore 23 35 pd read_preset ______;
-#N canvas 148 85 463 440 list_preset 0;
+#N canvas 144 95 463 440 list_preset 0;
 #X obj 43 17 r lb4;
 #X obj 43 101 until;
 #X obj 43 48 t b b;
@@ -627,7 +639,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X restore 100 61 pd engine;
 #X msg 100 220 \; pd-engine vis 1;
 #X obj 100 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
--1 -1 0;
+-1 -1 1;
 #X obj 108 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 100 100 cnv 15 44 18 empty empty empty 20 12 0 14 -262144 -66577
