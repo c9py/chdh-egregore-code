@@ -12,6 +12,7 @@ PATCH CLIENT :
 --------------
 - tout verifier
 - faire selection sortie audio pour windows
+- check position fenetre quand double ecran branché
 
 PATCH SERVEUR :
 ---------------
