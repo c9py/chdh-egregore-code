@@ -1,12 +1,11 @@
 TODO
-20/04/2014
+04/01/2015
 
 
 
 GENERAL :
 ---------
-- mise en forme texte atau pr inclusion release numerique (jb)
-- mise en forme pdf carte (jb)
+- faire apt-get install pure-data plutot que install pd-extended
 
 PATCH CLIENT :
 --------------
