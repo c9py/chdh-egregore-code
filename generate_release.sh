@@ -2,7 +2,7 @@
 # generate release
 # edit VERSION
 
-VERSION='1.0-RC3'
+VERSION='1.0'
 
 cd ../chdh-egregore-release
 
@@ -70,13 +70,13 @@ mkdir egregore_source_"$VERSION"_template/A.Egregore_software
 
 # --
 mkdir egregore_source_"$VERSION"_template/B.Algorithm
-cp ../chdh-egregore/template/map.pdf egregore_source_"$VERSION"_template/B.Algorithm/map.pdf
+cp ../chdh-egregore/template/map.pdf egregore_source_"$VERSION"_template/B.Algorithm/"Algorithm map".pdf
 # -- 
 mkdir egregore_source_"$VERSION"_template/C.Sources
 cp -r egregore_source_"$VERSION"_all/* egregore_source_"$VERSION"_template/C.Sources
 # -- 
 mkdir egregore_source_"$VERSION"_template/D.Text
-cp ../chdh-egregore/template/open_models_by_atau_tanaka.pdf egregore_source_"$VERSION"_template/D.Text/Open_models_by_Atau_Tanaka.pdf
+cp ../chdh-egregore/template/open_models_by_atau_tanaka.pdf egregore_source_"$VERSION"_template/D.Text/"Open Models by Atau Tanaka".pdf
 
 # --
 #cp ../chdh-egregore/template/README.txt egregore_source_"$VERSION"/
