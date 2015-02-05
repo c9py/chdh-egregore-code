@@ -1,7 +1,7 @@
-#N canvas 705 371 735 323 10;
-#X obj -42 223 switch~;
-#X text -41 33 CONTROL INTERFACE;
-#X text -43 103 ALGORITHM;
+#N canvas 701 381 735 323 10;
+#X obj 28 223 switch~;
+#X text 29 33 CONTROL INTERFACE;
+#X text 27 103 ALGORITHM;
 #N canvas 77 421 637 346 control_interface 0;
 #X obj 20 9 route 0 1 2 3 4 5 6 7;
 #X obj 242 12 route 8 9 10 11 12 13 14 15;
@@ -574,7 +574,7 @@
 #X connect 17 0 19 0;
 #X connect 19 0 16 0;
 #X connect 24 0 23 0;
-#X restore -42 65 pd control_interface ____________;
+#X restore 28 65 pd control_interface ____________;
 #N canvas 223 276 269 231 physical_modeling 0;
 #X obj -72 103 table tab_speedX-\$2 377;
 #X obj -72 122 table tab_speedY-\$2 377;
@@ -1309,7 +1309,7 @@ massesForcesXT tab_forceX-\$1 \, massesForcesYT tab_forceY-\$1;
 #X connect 10 0 8 1;
 #X connect 11 0 0 0;
 #X restore -72 81 pd anti_denormal_______;
-#X restore -42 129 pd physical_modeling ____________;
+#X restore 28 129 pd physical_modeling ____________;
 #N canvas 172 272 475 421 sound_synthesis_______________ 0;
 #N canvas 44 50 1240 756 sound 0;
 #X obj 329 475 hip~ 11;
@@ -2301,18 +2301,18 @@ massesForcesXT tab_forceX-\$1 \, massesForcesYT tab_forceY-\$1;
 #X connect 23 0 24 0;
 #X connect 23 1 24 1;
 #X connect 24 0 20 0;
-#X restore -42 199 pd sound_synthesis_______________;
-#X text -43 170 SOUND SYNTHESIS;
+#X restore 28 199 pd sound_synthesis_______________;
+#X text 27 170 SOUND SYNTHESIS;
 #N canvas 204 436 450 300 particules_position 0;
 #X obj -35 109 list_to_pdtilde \$1 \$2 2;
 #X obj 100 64 r \$0-volume;
 #X obj 100 87 * 1.41111;
 #X connect 1 0 2 0;
 #X connect 2 0 0 1;
-#X restore -40 279 pd particules_position __________;
-#X text -40 254 PARTICULES POSITIONS;
-#X text 213 61 MORPHING - physical model morphing;
-#X text 214 84 FLUIDE is composed of a set of mobile mass all individually
+#X restore 30 279 pd particules_position __________;
+#X text 30 254 PARTICULES POSITIONS;
+#X text 283 61 MORPHING - physical model morphing;
+#X text 284 84 FLUIDE is composed of a set of mobile mass all individually
 linked to different fixed masses describing shapes. By controlling
 the rigidity of the different links \, we change the shapes. The souns
 synthesis is a wavetable synthesis based on the positions of the mobiles
