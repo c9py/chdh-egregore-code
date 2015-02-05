@@ -9,9 +9,9 @@ software edition
  * supported by : Césaré / iMAL / HS63 / DICREAM / AFIM
  * web site: http://www.chdh.net
  * source code: http://sourceforge.net/p/chdh-egregore/code
- * version: 1.0-RC3
+ * version: 1.0
  * reference : AKA 13
- * date: 2014-11-13
+ * date: 2015-02-05
 
 CONTENT
 -------
