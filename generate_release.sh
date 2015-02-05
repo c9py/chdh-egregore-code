@@ -70,7 +70,7 @@ mkdir egregore_source_"$VERSION"_template/A.Egregore_software
 
 # --
 mkdir egregore_source_"$VERSION"_template/B.Algorithm
-cp ../chdh-egregore/template/map.pdf egregore_source_"$VERSION"_template/B.Algorithm/map.pdf
+cp ../chdh-egregore/template/map.pdf egregore_source_"$VERSION"_template/B.Algorithm/"Algorithm map".pdf
 # -- 
 mkdir egregore_source_"$VERSION"_template/C.Sources
 cp -r egregore_source_"$VERSION"_all/* egregore_source_"$VERSION"_template/C.Sources
