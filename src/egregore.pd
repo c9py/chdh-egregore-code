@@ -1,4 +1,4 @@
-#N canvas 658 189 581 583 10;
+#N canvas 643 300 581 583 10;
 #X declare -stdpath extra/Gem;
 #X declare -lib lib/backport/x_list;
 #X declare -lib lib/backport/x_net;
@@ -48,9 +48,9 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 180 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 232 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 11 256;
+-1 -262144 -262144 9 256;
 #X obj 265 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 5 256;
+10 -1 -262144 -262144 3 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -835,11 +835,11 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 293 516 fader_interface fluide 13;
 #X obj 293 531 fader_interface fluide 14;
 #X obj 11 34 instrument_interface mouches 1;
-#N canvas 312 472 604 324 config_button 0;
+#N canvas 213 616 604 324 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
 -1 -1 1;
-#N canvas 536 466 379 109 live2 0;
+#N canvas 643 137 376 104 live2 0;
 #X obj 11 8 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0
 ;
 #X obj 13 31 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
@@ -855,7 +855,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X restore 333 206 pd live2;
 #X obj 175 80 r init_cfg_live;
 #X msg 100 251 \; pd-live\$1 vis 1;
-#N canvas 402 429 379 109 live3 0;
+#N canvas 643 137 376 104 live3 0;
 #X obj 11 9 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0
 ;
 #X obj 13 32 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
@@ -866,31 +866,30 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 22 69 hsl 300 15 0 127 0 0 replay_data_pos replay_data_pos_set
 empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X restore 333 226 pd live3;
-#N canvas 447 410 379 110 live1 0;
+#N canvas 643 137 376 104 live1 0;
 #X obj 10 7 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0
 ;
 #X obj 12 30 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
 #X text 15 34 A live is happening at the moment!!;
 #X restore 333 186 pd live1;
-#N canvas 630 258 376 104 live0 0;
-#X obj 10 8 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0
-;
-#X obj 12 31 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
+#N canvas 643 137 376 104 live0 0;
+#X obj 9 8 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
+#X obj 11 31 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#X obj 14 55 cnv 15 200 20 empty performance_date_display 27_5_2015_/_21:00_CET
+#X obj 13 55 cnv 15 200 20 empty performance_date_display 27_5_2015_/_21:00_CET
 2 5 0 10 -233017 -66577 0;
-#X text 15 35 A live will happen soon:;
-#X text 15 71 Stay connected to attend it;
+#X text 14 35 A live will happen soon:;
+#X text 14 71 Stay connected to attend it;
 #X restore 333 166 pd live0;
-#N canvas 769 376 374 112 live-1 0;
-#X obj 8 8 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
-#X obj 10 31 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
+#N canvas 643 137 376 104 live-1 0;
+#X obj 9 8 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
+#X obj 11 31 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
-#X obj 12 57 cnv 15 200 20 empty performance_date_display 27_5_2015_/_21:00_CET
+#X obj 13 57 cnv 15 200 20 empty performance_date_display 27_5_2015_/_21:00_CET
 2 5 0 10 -233017 -66577 0;
-#X text 13 36 A live performance will happen on the:;
-#X text 14 73 Run egregore at this time to attend it.;
+#X text 14 36 A live performance will happen on the:;
+#X text 15 73 Run egregore at this time to attend it.;
 #X restore 333 146 pd live-1;
 #X obj 424 100 r performance_date;
 #X obj 424 271 s performance_date_display;
@@ -898,7 +897,7 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X obj 424 221 list prepend label;
 #X obj 424 247 list trim;
 #X msg 424 164 \$1_\$2_\$3_/_\$4\$5:\$6\$7_CET;
-#N canvas 567 404 378 115 live-2 0;
+#N canvas 643 137 376 104 live-2 0;
 #X obj 9 8 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0;
 #X obj 11 31 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
 0;
