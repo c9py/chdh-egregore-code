@@ -1,5 +1,9 @@
 sudo dd if=/dev/sdd conv=sync,noerror bs=64K | gzip -v6 | dd of=/home/chnry/Bureau/egregore_source_iso.gz
 
+sudo dd if=/dev/sdd conv=sync bs=64K count=10000 of=/home/chnry/Bureau/egregore_source.iso
+
+
 sudo su
 zcat /home/chnry/Bureau/egregore_source_iso.gz | dd of=/dev/sdd
 
+sudo dd if=/home/chnry/Bureau/egregore_source.iso of=/dev/sdd
