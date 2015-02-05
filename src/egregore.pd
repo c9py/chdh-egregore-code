@@ -1,4 +1,4 @@
-#N canvas 140 137 581 583 10;
+#N canvas 658 189 581 583 10;
 #X declare -stdpath extra/Gem;
 #X declare -lib lib/backport/x_list;
 #X declare -lib lib/backport/x_net;
@@ -6,8 +6,7 @@
 ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem -path abs
 -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path
 lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab
--path lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/binfile
-;
+-path lib/gemvertexbuffer -path lib/mrpeach;
 #X obj 5 4 cnv 15 570 575 empty empty egregore 5 8 0 14 -1 -228856
 0;
 #X obj 292 299 cnv 15 277 248 empty empty empty 20 12 0 14 -191407
@@ -49,9 +48,9 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 180 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 232 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 20 256;
+-1 -262144 -262144 11 256;
 #X obj 265 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 9 256;
+10 -1 -262144 -262144 5 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -131,7 +130,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #N canvas 526 136 450 300 config_button 0;
 #X obj 100 148 t b;
 #N canvas 99 443 200 318 engine 0;
-#N canvas 434 464 849 560 initialisation 0;
+#N canvas 432 469 849 560 initialisation 0;
 #X obj 127 264 loadbang;
 #X obj 127 313 delay 100;
 #X obj 48 235 s gemwin;
@@ -172,8 +171,7 @@ symbol chaos \;;
 -lib ../../../../src/lib/Gem/Gem -lib ../../../../../lib/Gem/Gem -path
 abs -path lib/nusmuk-audio -path lib/nusmuk-utils -path lib/pmpd -path
 lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_tab
--path lib/gemvertexbuffer -path lib/mrpeach -path lib/mrpeach/binfile
-;
+-path lib/gemvertexbuffer -path lib/mrpeach;
 #X connect 0 0 1 0;
 #X connect 0 0 23 0;
 #X connect 1 0 24 0;
