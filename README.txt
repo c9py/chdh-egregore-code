@@ -25,7 +25,7 @@ INTRODUCTION
 This is an adaptation of the software used by chdh for the performance 
 egregore in 2011-2013. It is based on five different audiovisual 
 instruments that you can directly control. They will also be played by 
-chdh live for a one time only performance.
+chdh live for a one time only performance the 27 may 2015.
 
 INFORMATIONS
 ------------
@@ -43,12 +43,11 @@ or contact us directly by mail:
 
 THANKS
 ------
-This work use sofware developed by all Pd community and more specially: 
-  Miller Puckette, Iohannes M Zmoelnig, Hans Christoph Steiner, 
-  Martin Peach, Thomas Musil, Antoine Villeret.
+This work is based on the pure data software:
+  http://puredata.info
 
-LICENSE
--------
+LICENSES
+--------
 Directory A & C are under the GNU GENERAL PUBLIC LICENSE Version 3
   http://www.gnu.org/licenses/gpl-3.0.txt
 
