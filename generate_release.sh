@@ -76,7 +76,7 @@ mkdir egregore_source_"$VERSION"_template/C.Sources
 cp -r egregore_source_"$VERSION"_all/* egregore_source_"$VERSION"_template/C.Sources
 # -- 
 mkdir egregore_source_"$VERSION"_template/D.Text
-cp ../chdh-egregore/template/open_models_by_atau_tanaka.pdf egregore_source_"$VERSION"_template/D.Text/Open_models_by_Atau_Tanaka.pdf
+cp ../chdh-egregore/template/open_models_by_atau_tanaka.pdf egregore_source_"$VERSION"_template/D.Text/"Open Models by Atau Tanaka".pdf
 
 # --
 #cp ../chdh-egregore/template/README.txt egregore_source_"$VERSION"/
