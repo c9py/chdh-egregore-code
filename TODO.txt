@@ -5,11 +5,10 @@ TODO
 
 GENERAL :
 ---------
-- faire apt-get install pure-data plutot que install pd-extended
 
 PATCH CLIENT :
 --------------
-- tout verifier
+- faire selection sortie son pour linux
 - faire selection sortie audio pour windows
 - check position fenetre quand double ecran branché
 
@@ -20,28 +19,4 @@ SCRIPT :
 ---------------
 
 
-test caractere speciaux ds le path pour windows
-
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-OLD
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-
-faire une application mac:
--------------------
-- explications:
-http://developer.apple.com/library/mac/documentation/General/Conceptual/MOSXAppProgrammingGuide/BuildTimeConfiguration/BuildTimeConfiguration.html#//apple_ref/doc/uid/TP40010543-CH8-SW2
-- faire une icone transparente avec pic2icon
-- remplacer l'icone pd.icns
-- faire un dmg avec dmgcreator
-http://margopowell.wordpress.com/2012/04/25/using-dmgcreator-to-package-air-apps-on-mac/
-
--------------------
-- configuration ecran
---> plein ecran info en tcl : pdsend "pd [winfo screenheight .]"
---> background noir : set ::canvas_fill "black"
-
-erreur ubuntu:
-intel_do_flush_locked failed : no such file
-
-kiosk plugin?
 
