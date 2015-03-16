@@ -8,6 +8,7 @@ GENERAL :
 
 PATCH CLIENT :
 --------------
+- enlever cursor 0
 - faire selection sortie son pour linux
 - faire selection sortie audio pour windows
 - check position fenetre quand double ecran branché
