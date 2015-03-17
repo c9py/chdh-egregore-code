@@ -29,7 +29,9 @@ cd $DIR
 
 # PREVENT RESUME
 defaults write org.puredata NSQuitAlwaysKeepsWindows -int 0
+defaults write org.puredata NSQuitAlwaysKeepsWindows -bool false
 defaults write org.puredata.pd.wish NSQuitAlwaysKeepsWindows -int 0
+defaults write org.puredata.pd.wish NSQuitAlwaysKeepsWindows -bool false
 
 # PRINT HARDWARE INFO TO LOG
 if [[ $debug = 1 ]]; then
