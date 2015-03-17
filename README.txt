@@ -9,9 +9,9 @@ software edition
  * supported by : Césaré / iMAL / HS63 / DICREAM / AFIM
  * web site: http://www.chdh.net
  * source code: http://sourceforge.net/p/chdh-egregore/code
- * version: 1.0
+ * version: 1.01
  * reference : AKA 13
- * date: 2015-02-05
+ * date: 2015-03-17
 
 CONTENT
 -------
@@ -45,6 +45,10 @@ THANKS
 ------
 This work is based on the pure data software:
   http://puredata.info
+
+CHANGELOG
+---------
+1.01: Mouse cursor is displayed at startup
 
 LICENSES
 --------

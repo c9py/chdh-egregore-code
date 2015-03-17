@@ -541,7 +541,7 @@ cr;
 #X obj 291 -11 cnv 15 50 12 empty empty image_best_quality 0 7 0 14
 -262144 -1 0;
 #X obj 271 -48 r window_fsaa_ext;
-#X msg 83 140 title egregore \, topmost 1 \, cursor 0;
+#X msg 83 140 title egregore \, topmost 1;
 #X connect 0 0 8 0;
 #X connect 1 0 8 0;
 #X connect 2 0 8 0;
