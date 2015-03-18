@@ -28,6 +28,7 @@ DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 cd $DIR
 
 # PREVENT RESUME
+rm -Rf ~/Library/Saved\ Application\ State/org.puredata*
 defaults write org.puredata NSQuitAlwaysKeepsWindows -int 0
 defaults write org.puredata NSQuitAlwaysKeepsWindows -bool false
 defaults write org.puredata.pd.wish NSQuitAlwaysKeepsWindows -int 0
