@@ -2,7 +2,7 @@
 # generate release
 # edit VERSION
 
-VERSION='1.01'
+VERSION='1.02'
 
 cd ../chdh-egregore-release
 

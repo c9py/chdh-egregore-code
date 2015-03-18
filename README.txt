@@ -9,7 +9,7 @@ software edition
  * supported by : Césaré / iMAL / HS63 / DICREAM / AFIM
  * web site: http://www.chdh.net
  * source code: http://sourceforge.net/p/chdh-egregore/code
- * version: 1.01
+ * version: 1.02
  * reference : AKA 13
  * date: 2015-03-17
 
@@ -49,6 +49,7 @@ This work is based on the pure data software:
 CHANGELOG
 ---------
 1.01: Mouse cursor is displayed at startup
+1.02: Remove saved state for osx
 
 LICENSES
 --------
