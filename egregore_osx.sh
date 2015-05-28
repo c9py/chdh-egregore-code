@@ -43,8 +43,8 @@ if [[ $debug = 1 ]]; then
 fi
 
 # LAUNCH DONWLOAD PATCH
-do_loop_download &
-pid_loop=$!
+# do_loop_download &
+# pid_loop=$!
 
 # LAUNCH MAIN PATCH
 if [[ $debug = 1 ]]; then
@@ -55,7 +55,7 @@ else
 fi
 
 # KILLALL WHEN FINISH
-kill $pid_loop
+# kill $pid_loop
 pid_pd=`ps ax | grep abs/param_down_sub | grep -v grep | awk '{print $1}'`
 kill $pid_pd
 killall egregore_source

@@ -96,8 +96,8 @@ fi
 cd src
 
 # start a background loop on a part that may crash
-do_loop_download &
-pid_loop=$!
+# do_loop_download &
+# pid_loop=$!
 
 # start main patch
 if [[ $debug = 1 ]]; then
@@ -109,8 +109,8 @@ fi
 
 
 # end background loop when man patch exit
-kill $pid_loop
-pkill -f abs/param_down_sub.pd
+# kill $pid_loop
+# pkill -f abs/param_down_sub.pd
 
 if [[ $debug = 1 ]]; then
     echo "////////////////////////////// STOP: $(date)" >>../log.txt

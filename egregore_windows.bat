@@ -9,7 +9,7 @@ cd src
 cd bin
 
 IF %debug%=="1" echo START on windows %date% %time% >> ../../log.txt
-start egregore_windows2.bat %debug%
+# start egregore_windows2.bat %debug%
 
 cd Pd-0.46-2.win
 cd bin
