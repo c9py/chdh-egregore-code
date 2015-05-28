@@ -1,4 +1,4 @@
-#N canvas 109 476 191 181 10;
+#N canvas 105 542 191 181 10;
 #N canvas 50 50 1202 675 window_size_position 0;
 #X obj 60 536 pack f f;
 #X msg 60 136 320 240;
@@ -199,7 +199,7 @@
 #X connect 79 0 78 0;
 #X connect 81 0 80 0;
 #X restore 13 34 pd window_size_position;
-#N canvas 472 128 1278 686 savefile____________ 0;
+#N canvas 460 365 1278 686 savefile____________ 0;
 #X obj 33 537 textfile;
 #X obj 33 69 r save_window_settings;
 #X obj 401 145 textfile;
@@ -262,14 +262,14 @@ LIVE mode is unavailable;
 #X msg 443 117 read ../../data/config.txt cr \, rewind;
 #X msg 858 110 read ../../data/config.txt cr \, rewind \, bang;
 #X msg 487 143 read ../../data/config.txt cr \, rewind \, bang;
-#X msg 903 209 clear \, add custom_size 1920 1200 \, add custom_offset
-100 30 \, add size 1 \, add position 0 \, add fps 0 \, add fsaa 1 \,
-add completed 0 \, add nb_file 100 \, write ../../data/config.txt cr
-;
 #X msg 33 474 clear \, add custom_size \$3 \$4 \, add custom_offset
 \$5 \$6 \, add size \$1 \, add position \$2 \, add fps \$7 \, add fsaa
 \$8 \, add completed \$9 \, add nb_file \$10 \, write ../../data/config.txt
 cr;
+#X msg 903 208 clear \, add custom_size 1920 1200 \, add custom_offset
+100 30 \, add size 1 \, add position 0 \, add fps 0 \, add fsaa 1 \,
+add completed 1 \, add nb_file 241 \, write ../../data/config.txt cr
+;
 #X connect 1 0 9 0;
 #X connect 2 0 36 0;
 #X connect 2 0 50 0;
@@ -298,7 +298,7 @@ cr;
 #X connect 28 0 34 6;
 #X connect 29 0 34 7;
 #X connect 33 0 34 8;
-#X connect 34 0 61 0;
+#X connect 34 0 60 0;
 #X connect 35 0 34 9;
 #X connect 36 0 6 0;
 #X connect 36 1 14 0;
@@ -310,7 +310,7 @@ cr;
 #X connect 36 7 37 0;
 #X connect 36 8 53 0;
 #X connect 38 1 41 0;
-#X connect 38 1 60 0;
+#X connect 38 1 61 0;
 #X connect 39 0 56 0;
 #X connect 41 0 54 0;
 #X connect 42 0 3 0;
@@ -327,9 +327,9 @@ cr;
 #X connect 57 0 2 0;
 #X connect 58 0 38 0;
 #X connect 59 0 43 0;
-#X connect 60 0 40 0;
-#X connect 61 0 0 0;
-#X connect 61 0 55 0;
+#X connect 60 0 0 0;
+#X connect 60 0 55 0;
+#X connect 61 0 40 0;
 #X restore 13 13 pd savefile____________;
 #N canvas 1 83 450 300 GPU_optimisation____ 0;
 #X obj 31 -51 gemhead 1;
