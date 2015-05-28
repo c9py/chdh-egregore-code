@@ -1,5 +1,4 @@
 *.o
 *.a
-data/data-*.txt
 data/config.txt
 log.txt
