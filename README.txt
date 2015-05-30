@@ -9,9 +9,9 @@ software edition
  * supported by : Césaré / iMAL / HS63 / DICREAM / AFIM
  * web site: http://www.chdh.net
  * source code: http://sourceforge.net/p/chdh-egregore/code
- * version: 1.02
+ * version: 2
  * reference : AKA 13
- * date: 2015-03-17
+ * date: 2015-06-01
 
 CONTENT
 -------
@@ -24,8 +24,8 @@ INTRODUCTION
 ------------
 This is an adaptation of the software used by chdh for the performance 
 egregore in 2011-2013. It is based on five different audiovisual 
-instruments that you can directly control. They will also be played by 
-chdh live for a one time only performance the 27 may 2015.
+instruments that you can directly control. They have be used for a 
+online live performance the 27th may 2015.
 
 INFORMATIONS
 ------------
@@ -50,6 +50,8 @@ CHANGELOG
 ---------
 1.01: Mouse cursor is displayed at startup
 1.02: Remove saved state for osx
+1.03: change CET to CEST for the performance data
+2: include the performance data
 
 LICENSES
 --------
