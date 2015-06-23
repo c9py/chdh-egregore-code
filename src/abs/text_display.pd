@@ -1,4 +1,4 @@
-#N canvas 556 153 1132 814 10;
+#N canvas 552 163 1132 814 10;
 #X obj 144 585 scaleXYZ 0.05 0.05 1;
 #X obj 832 708 loadbang;
 #X obj 167 650 list prepend text;
@@ -51,7 +51,7 @@
 #X msg 27 339 \$2;
 #X obj 27 273 list split 2;
 #X obj 27 297 list trim;
-#N canvas 379 270 592 633 receive_config 0;
+#N canvas 725 258 592 633 receive_config 0;
 #X obj 32 17 r init_cfg_live;
 #X obj 32 42 sel -1 0 1 2 3;
 #X obj 53 77 r performance_date;
@@ -82,7 +82,6 @@ performance started \$1 min ago;
 #X connect 1 1 10 0;
 #X connect 1 2 7 0;
 #X connect 1 3 12 0;
-#X connect 1 4 14 0;
 #X connect 2 0 3 1;
 #X connect 3 0 18 0;
 #X connect 7 0 16 0;
