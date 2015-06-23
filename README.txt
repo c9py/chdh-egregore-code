@@ -25,8 +25,8 @@ INTRODUCTION
 This is an adaptation of the software used by chdh for the performance 
 egregore in 2011-2013. It is based on five different audiovisual 
 instruments made of chaotic and physical modeling algorithms that you 
-can directly control. They have been used for a remote live 
-performance the 27th may 2015.
+can directly control. They have been remotely controlled live by chdh
+the 27th may 2015.
 
 INFORMATIONS
 ------------
