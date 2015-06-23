@@ -202,7 +202,7 @@ The main patch is composed of several parts:<br>
  * render : displays the particules displacements.<br>
  * internet reception : manage the data from Internet for live performance.<br>
  <br>
-Due to some minor instabilities, the downloading part of the patch has been isolated. The startup script start this part in -nogui mode and restart it if it close. All the pure data patchs are in the "src" folder. The main patch is egregore.pd and the downloading patch is abs/param_down_sub.pd.
+
 
 
 
@@ -210,7 +210,6 @@ Due to some minor instabilities, the downloading part of the patch has been isol
 <h2 id="7.trouble">7.TROUBLESHOOTING</h2>
 
 * If you have problem with your video settings and can't launch the application anymore, you can delete the config.txt file in the src folder. A new one with basic value will be generated. <br>
-* To watch the live performance the application need to be connected to Internet. If you see a message in the rendering window announcing the show everything is ok, otherwise check your firewall settings.<br>
 * There is a known problem in some version of Gem/Ubuntu where the window can't recreate itself. This doesn't allow you to easily modify the video settings. To do that, choose your settings, click save and relaunch the software.<br>
 * If you have another Linux distribution than Ubuntu, you may need to recompile the sources. To do that do<br>
   <pre>  $  cd $PATH/egregore_source_X.X/src/lib
