@@ -1,4 +1,4 @@
-#N canvas 640 195 581 583 10;
+#N canvas 83 90 581 581 10;
 #X declare -stdpath extra/Gem;
 #X declare -lib lib/backport/x_list;
 #X declare -lib lib/backport/x_net;
@@ -48,9 +48,9 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X obj 180 102 nbx 2 14 -1e+37 1e+37 0 0 empty empty fps -20 7 0 10
 -1 -262144 -262144 50 256;
 #X obj 232 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty cpu -20 7 0 10
--1 -262144 -262144 15 256;
+-1 -262144 -262144 22 256;
 #X obj 265 102 nbx 3 14 -1e+37 1e+37 0 0 empty empty empty -20 7 0
-10 -1 -262144 -262144 4 256;
+10 -1 -262144 -262144 7 256;
 #X obj 123 57 f;
 #X msg 123 78 set \$1;
 #X obj 123 126 t b;
@@ -129,7 +129,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X restore 341 554 pd config_button;
 #N canvas 526 136 450 300 config_button 0;
 #X obj 100 148 t b;
-#N canvas 99 443 200 318 engine 0;
+#N canvas 16 737 200 318 engine 0;
 #N canvas 432 469 849 560 initialisation 0;
 #X obj 127 264 loadbang;
 #X obj 127 313 delay 100;
@@ -299,7 +299,7 @@ lib/rendu_egregore -path lib/share_mem -path lib/iem_tab -lib lib/iem_tab/iem_ta
 #X connect 27 0 23 0;
 #X connect 28 0 23 0;
 #X restore 4 271 pd save_preset_old___________;
-#N canvas 252 627 243 133 presets 0;
+#N canvas 250 660 243 133 presets 0;
 #N canvas 187 105 1113 554 write_preset 0;
 #X obj 331 -60 r chdh_post;
 #X msg 399 303 \$2 \$1;
@@ -835,7 +835,7 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X obj 293 516 fader_interface fluide 13;
 #X obj 293 531 fader_interface fluide 14;
 #X obj 11 34 instrument_interface mouches 1;
-#N canvas 213 616 604 324 config_button 0;
+#N canvas 312 592 588 448 config_button 0;
 #X obj 100 148 t b;
 #X obj 100 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
 -1 -1 1;
@@ -855,16 +855,20 @@ empty 0 -6 0 8 -262144 -33289 -33289 0;
 #X restore 333 206 pd live2;
 #X obj 175 80 r init_cfg_live;
 #X msg 100 251 \; pd-live\$1 vis 1;
-#N canvas 643 137 376 104 live3 0;
-#X obj 11 9 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0
-;
-#X obj 13 32 cnv 15 350 60 empty empty empty 20 12 0 14 -233017 -66577
+#N canvas 269 722 397 184 live3 1;
+#X obj 11 11 cnv 15 376 150 empty empty LIVE 10 12 0 14 -1 -228856
 0;
-#X obj 20 39 tgl 15 0 replay_data_live replay_data_live_set empty 17
-7 0 10 -262144 -1 -1 0 1;
-#X text 39 38 replay the live !;
-#X obj 22 69 hsl 300 15 0 127 0 0 replay_data_pos replay_data_pos_set
-empty -2 -8 0 10 -262144 -1 -1 0 1;
+#X obj 14 37 cnv 15 370 120 empty empty empty 20 12 0 14 -233017 -66577
+0;
+#X obj 22 104 tgl 15 0 replay_data_live replay_data_live_set empty
+17 7 0 10 -262144 -1 -1 0 1;
+#X obj 24 127 hsl 350 15 0 127 0 0 replay_data_pos replay_data_pos_set
+27:20/40:20 -2 22 0 10 -262144 -45076 -45076 0 1;
+#X text 19 40 This instrument have been remotely controlled by chdh
+for a one time only performance the 27th may 2015;
+#X text 18 70 Remote data have been recorded so this performance can
+be re-played.;
+#X text 41 103 play;
 #X restore 333 226 pd live3;
 #N canvas 643 137 376 104 live1 0;
 #X obj 10 7 cnv 15 355 90 empty empty LIVE 10 12 0 14 -1 -228856 0
@@ -905,14 +909,15 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X restore 333 126 pd live-2;
 #X obj 100 175 f -2;
 #X obj 175 103 t f b;
-#X msg 202 179 \; pd-live\$1 vis 0;
-#X msg 202 154 -2 \, -1 \, 0 \, 1 \, 2 \, 3;
+#X msg 202 199 \; pd-live\$1 vis 0;
 #X obj 108 100 hradio 18 1 0 2 empty empty empty 0 -8 0 10 -262144
 -1 -1 0;
 #X obj 100 100 cnv 15 44 18 empty empty empty 20 12 0 14 -262144 -66577
 0;
 #X obj 101 101 cnv 15 42 16 empty empty LIVE 9 9 0 10 -1 -228856 0
 ;
+#X msg 202 174 -2 \, -1 \, 0 \, 1 \, 2;
+#X msg 219 134 \; pd-live3 vis 1;
 #X connect 0 0 16 0;
 #X connect 1 0 0 0;
 #X connect 3 0 17 0;
@@ -923,9 +928,10 @@ empty -2 -8 0 10 -262144 -1 -1 0 1;
 #X connect 14 0 12 0;
 #X connect 16 0 4 0;
 #X connect 17 0 16 1;
-#X connect 17 1 19 0;
-#X connect 19 0 18 0;
-#X connect 20 0 0 0;
+#X connect 17 1 22 0;
+#X connect 17 1 23 0;
+#X connect 19 0 0 0;
+#X connect 22 0 18 0;
 #X coords 0 -1 1 1 44 18 2 100 100;
 #X restore 390 554 pd config_button;
 #N canvas 50 417 604 324 config_button 0;
