@@ -24,7 +24,7 @@ echo "///////////////// CLEAN in egregore_source_"$VERSION"_all"
 sudo rm -rf egregore_source_"$VERSION"_all/.git egregore_source_"$VERSION"_all/.gitignore
 sudo rm egregore_source_"$VERSION"_all/TODO.txt
 sudo rm egregore_source_"$VERSION"_all/duplicate_iso.txt
-sudo rm egregore_source_"$VERSION"_all/data/data*.txt
+# sudo rm egregore_source_"$VERSION"_all/data/data*.txt
 sudo rm egregore_source_"$VERSION"_all/data/null.txt
 sudo rm egregore_source_"$VERSION"_all/data/config.txt
 echo "custom_size 1920 1080" >> egregore_source_"$VERSION"_all/data/config.txt
@@ -33,8 +33,8 @@ echo "size 1" >> egregore_source_"$VERSION"_all/data/config.txt
 echo "position 0" >> egregore_source_"$VERSION"_all/data/config.txt
 echo "fps 0" >> egregore_source_"$VERSION"_all/data/config.txt
 echo "fsaa 1" >> egregore_source_"$VERSION"_all/data/config.txt
-echo "completed 0" >> egregore_source_"$VERSION"_all/data/config.txt
-echo "nb_file 100" >> egregore_source_"$VERSION"_all/data/config.txt
+echo "completed 1" >> egregore_source_"$VERSION"_all/data/config.txt
+echo "nb_file 241" >> egregore_source_"$VERSION"_all/data/config.txt
 sudo rm -f egregore_source_"$VERSION"_all/log.txt
 sudo rm -f egregore_source_"$VERSION"_all/*~
 sudo rm -rf egregore_source_"$VERSION"_all/template
