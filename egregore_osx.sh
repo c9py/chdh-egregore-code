@@ -1,13 +1,14 @@
 #!/bin/bash
-# egregore source
-# launching script
-# chdh - 2014
+# Egregore source
+# Launching script
+# chdh - 2015
+# v2.0
 
 
 # CHANGE TO DEBUG=1 TO HAVE INFORMATIONS IN LOG.TXT
 debug=0
 
-# DOWNLOAD PATCH FUNCTION
+# DOWNLOAD PATCH FUNCTION - NOT USED IN V2.0
 function do_loop_download {
     if [[ $debug = 0 ]]; then
         while [ 0 ]; do
@@ -56,8 +57,8 @@ fi
 
 # KILLALL WHEN FINISH
 # kill $pid_loop
-pid_pd=`ps ax | grep abs/param_down_sub | grep -v grep | awk '{print $1}'`
-kill $pid_pd
+# pid_pd=`ps ax | grep abs/param_down_sub | grep -v grep | awk '{print $1}'`
+# kill $pid_pd
 killall egregore_source
 if [[ $debug = 1 ]]; then
     echo "////////////////////////////// STOP: $(date)" >>../log.txt
