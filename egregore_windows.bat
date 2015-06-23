@@ -1,5 +1,6 @@
 REM egregore launching script
-REM chdh - 2013
+REM chdh - 2015
+REM v2.0
 
 @ECHO OFF
 
@@ -8,8 +9,8 @@ set debug="0"
 cd src
 cd bin
 
-IF %debug%=="1" echo START on windows %date% %time% >> ../../log.txt
-# start egregore_windows2.bat %debug%
+REM IF %debug%=="1" echo START on windows %date% %time% >> ../../log.txt
+REM start egregore_windows2.bat %debug%
 
 cd Pd-0.46-2.win
 cd bin
